@@ -1,0 +1,1024 @@
+{
+"gebiet": "",
+"hinweis": "Valeurs indicatives pour l'Europe centrale. Dans les régions rudes, tout deux à trois semaines plus tard. Ce qui craint le gel ne sort sans protection qu'après la mi-mai. Dans des climats plus doux, comme autour de la Méditerranée, les dates sont différentes.",
+"quellen": "Dates et distances en grande partie du tableau de semis du Centre fédéral allemand de l'alimentation (BZfE), complétées par des fiches du DLR Rheinland-Pfalz et de l'Académie de jardinage de Bavière. Quelques récoltes sont calculées d'après la durée de culture. Les dates pour poire, cerise et quetsche et les conseils d'entretien n'ont en partie pas de source propre, vérifiez-les vous-même. Sources : [BZfE: Tabelle Aussaat und Pflanzzeiten](https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf), [DLR Rheinland-Pfalz: Gemüsearten für den Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf), [Bayerische Gartenakademie: Ideale Pflanzzeit](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_ideale_pflanzzeit.pdf), [Winterschnitt bei Apfelbäumen](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/winterschnitt_apfel_infoschrift_3164.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Obstanbau im Hausgarten](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Sommerschnitt](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Sommerschnitt.pdf), [Schnitt von Beerenobst](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/SchnittvonBeerenobst.pdf), [Verband Wohneigentum: Erfolgreicher Gemüseanbau](https://www.verband-wohneigentum.de/sg-rheinfelden/downloadmime/213261/4.01+Erfolgreicher+Gem%C3%BCseanbau.pdf)",
+"pflanzen": [
+{
+"name": "Chou-fleur",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+8,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+23
+]
+],
+"ernten": [
+[
+18,
+33
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Beaucoup d'eau et de compost. Pliez les feuilles sur la tête pour qu'elle reste blanche. Filet contre la piéride."
+},
+{
+"name": "Brocoli",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+8,
+18
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+21
+]
+],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Coupez la tête avant la floraison. Ensuite de petites têtes repoussent."
+},
+{
+"name": "Haricots nains",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+12,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "45 × 7 cm",
+"pflege": "Craignent le gel. Semez seulement en terre chaude. Cueillez souvent, il en vient plus longtemps. Les haricots crus sont toxiques, cuisez-les toujours."
+},
+{
+"name": "Haricots à rames",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+13,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+21,
+27
+]
+],
+"abstand": "80 × 80 cm, 6 à 8 graines par perche",
+"pflege": "Mettez la perche avant de semer. Les haricots crus sont toxiques, cuisez-les toujours."
+},
+{
+"name": "Pois",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+7,
+16
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+14,
+24
+]
+],
+"abstand": "40 × 4 cm",
+"pflege": "Donnez-leur de quoi grimper. Par chaleur ils donnent peu, semez donc tôt."
+},
+{
+"name": "Concombres",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Chaud et abrité du vent. Arrosez régulièrement, sinon ils deviennent amers. Ne mangez pas de concombres amers."
+},
+{
+"name": "Pommes de terre",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+10,
+14
+]
+],
+"ernten": [
+[
+17,
+26
+]
+],
+"abstand": "60 × 30 cm",
+"pflege": "À 15 à 20 cm, buttez la terre. Celles à garder se récoltent quand le feuillage est mort, dès mi-août. Seuls les tubercules se mangent."
+},
+{
+"name": "Chou-rave",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+6,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+16
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Arrosez régulièrement, sinon il éclate."
+},
+{
+"name": "Courge",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+23,
+29
+]
+],
+"abstand": "150 × 150 cm",
+"pflege": "Beaucoup de compost et d'eau. Mûre quand la queue est ligneuse. Récoltez avant le gel. Les fruits amers sont toxiques."
+},
+{
+"name": "Poireau d'été",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+1,
+5
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+13
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Plantez profond et buttez, ainsi le fût devient long et blanc."
+},
+{
+"name": "Carottes",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+6,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+15,
+29
+]
+],
+"abstand": "25 × 4 cm, tardives 25 × 7 cm",
+"pflege": "Lèvent après deux à trois semaines, gardez humide jusque-là. Éclaircissez. Filet contre la mouche de la carotte."
+},
+{
+"name": "Poivrons",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+20,
+26
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Demandent beaucoup de chaleur, au mieux en serre ou contre un mur au sud."
+},
+{
+"name": "Panais",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+6,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+8
+]
+],
+"abstand": "35 × 20 cm",
+"pflege": "Prenez des graines fraîches. Le gel les rend plus doux, ils peuvent rester en terre."
+},
+{
+"name": "Radis",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+4,
+22
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+11,
+26
+]
+],
+"abstand": "10 × 5 cm",
+"pflege": "Semez une ligne toutes les deux semaines. Prêts après quatre à six semaines."
+},
+{
+"name": "Choux de Bruxelles",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+15
+]
+],
+"ernten": [
+[
+27,
+5
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Récoltez de bas en haut. Supportent le gel."
+},
+{
+"name": "Betterave rouge",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+7,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+16,
+32
+]
+],
+"abstand": "30 × 10 cm",
+"pflege": "Ne la blessez pas à la récolte, sinon elle saigne. Se garde bien."
+},
+{
+"name": "Céleri-rave",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+14,
+14
+]
+],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Plantez peu profond, beaucoup d'eau et de compost. Récoltez avant un fort gel."
+},
+{
+"name": "Tomates",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Protégez de la pluie. Enlevez les gourmands, attachez, arrosez au pied. Tomates vertes et feuillage sont toxiques."
+},
+{
+"name": "Chou blanc",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+2,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+17
+]
+],
+"ernten": [
+[
+18,
+32
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Beaucoup de compost. Filet contre la piéride. Les variétés tardives se gardent bien et vont pour la choucroute."
+},
+{
+"name": "Chou de Milan",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+3,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+6,
+14
+]
+],
+"ernten": [
+[
+15,
+8
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Les variétés tardives supportent le gel et restent en place."
+},
+{
+"name": "Courgettes",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+20,
+29
+]
+],
+"abstand": "1 à 2 m² par plant",
+"pflege": "Récoltez petites, il en vient toujours. Les fruits amers sont toxiques. Deux plants suffisent pour une famille."
+},
+{
+"name": "Maïs doux",
+"gruppe": "Légumes",
+"vorziehen": [
+[
+9,
+11
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+12,
+14
+]
+],
+"ernten": [
+[
+21,
+26
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Plantez en bloc, pas sur une ligne, sinon il est mal pollinisé."
+},
+{
+"name": "Oignons semés",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+6,
+9
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "25 × 8 cm",
+"pflege": "Enlevez les mauvaises herbes. Récoltez quand le feuillage tombe et séchez deux semaines."
+},
+{
+"name": "Oignons à planter",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+6,
+11
+]
+],
+"ernten": [
+[
+18,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Plantez en laissant voir la pointe. Pas de fumier frais."
+},
+{
+"name": "Salsifis noirs",
+"gruppe": "Légumes",
+"vorziehen": [],
+"saeen": [
+[
+6,
+8
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+32
+]
+],
+"abstand": "25 × 7 cm",
+"pflege": "Terre profonde et légère. Déterrez avec soin, ils cassent facilement."
+},
+{
+"name": "Chou chinois",
+"gruppe": "Salades et feuilles",
+"vorziehen": [],
+"saeen": [
+[
+19,
+21
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+35
+]
+],
+"abstand": "40 × 35 cm",
+"pflege": "Semez seulement en été, sinon il monte en graines."
+},
+{
+"name": "Mâche",
+"gruppe": "Salades et feuilles",
+"vorziehen": [],
+"saeen": [
+[
+20,
+24
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+30,
+8
+]
+],
+"abstand": "15 × 2 cm",
+"pflege": "Supporte le gel. Un voile aide à récolter en hiver."
+},
+{
+"name": "Chou frisé",
+"gruppe": "Salades et feuilles",
+"vorziehen": [
+[
+12,
+17
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+15,
+21
+]
+],
+"ernten": [
+[
+29,
+5
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Très résistant au froid et nourrissant. Récoltez les feuilles du bas."
+},
+{
+"name": "Laitue",
+"gruppe": "Salades et feuilles",
+"vorziehen": [
+[
+6,
+20
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+23
+]
+],
+"ernten": [
+[
+14,
+29
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Plantez peu profond. Remettez-en toutes les deux semaines pour en avoir toujours."
+},
+{
+"name": "Bettes",
+"gruppe": "Salades et feuilles",
+"vorziehen": [],
+"saeen": [
+[
+10,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Récoltez les feuilles extérieures, laissez le cœur."
+},
+{
+"name": "Épinards de printemps",
+"gruppe": "Salades et feuilles",
+"vorziehen": [],
+"saeen": [
+[
+6,
+11
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+17
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Montent en graines quand les jours sont longs, récoltez vite."
+},
+{
+"name": "Épinards d'automne",
+"gruppe": "Salades et feuilles",
+"vorziehen": [],
+"saeen": [
+[
+21,
+25
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Vont bien après pommes de terre ou haricots."
+},
+{
+"name": "Basilic",
+"gruppe": "Herbes",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+15,
+26
+]
+],
+"abstand": "25 × 25 cm",
+"pflege": "Très sensible au froid. Récoltez les pointes."
+},
+{
+"name": "Ciboulette",
+"gruppe": "Herbes",
+"vorziehen": [],
+"saeen": [
+[
+9,
+11
+],
+[
+21,
+23
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+32
+]
+],
+"abstand": "25 × 20 cm",
+"pflege": "Vit de nombreuses années. Coupez souvent."
+},
+{
+"name": "Thym",
+"gruppe": "Herbes",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+9,
+14
+],
+[
+24,
+29
+]
+],
+"ernten": [
+[
+12,
+23
+]
+],
+"abstand": "20 × 20 cm",
+"pflege": "Sec et ensoleillé. Presque pas d'engrais."
+},
+{
+"name": "Pomme",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "300 × 130 cm à 500 × 500 cm, selon le porte-greffe",
+"pflege": "Taillez en hiver, de janvier à mars. Demande une autre variété proche. Mûre quand elle se détache facilement en tournant."
+},
+{
+"name": "Poire",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "comme la pomme",
+"pflege": "Taillez en hiver. Demande une autre variété. Beaucoup se cueillent dures et mûrissent ensuite."
+},
+{
+"name": "Cerise douce",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "grand arbre, 5 m et plus",
+"pflege": "Taillez après la récolte. Demande en général une autre variété. Filet contre les oiseaux."
+},
+{
+"name": "Quetsche",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "environ 4 à 5 m",
+"pflege": "Éclaircissez après la récolte. Mûre quand la peau se plisse un peu à la queue."
+},
+{
+"name": "Fraises",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+18,
+23
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "90 × 30 cm",
+"pflege": "Mettez de la paille dessous. Coupez les stolons ou gardez-les comme jeunes plants. Renouvelez après trois ans."
+},
+{
+"name": "Framboises d'été",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+12,
+17
+]
+],
+"ernten": [
+[
+16,
+20
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Coupez au sol après la récolte les tiges qui ont donné."
+},
+{
+"name": "Framboises d'automne",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+21,
+30
+]
+],
+"abstand": "200 × 40 cm",
+"pflege": "En hiver, coupez toutes les tiges au sol."
+},
+{
+"name": "Groseilles",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+18,
+22
+]
+],
+"abstand": "150 × 100 cm",
+"pflege": "Après la récolte, enlevez au sol les tiges les plus vieilles."
+},
+{
+"name": "Groseilles à maquereau",
+"gruppe": "Fruits et petits fruits",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+17,
+20
+]
+],
+"abstand": "150 × 200 cm",
+"pflege": "Éclaircissez pour que l'air passe, cela évite l'oïdium."
+}
+]
+}

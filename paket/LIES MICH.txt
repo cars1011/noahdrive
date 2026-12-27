@@ -1,0 +1,111 @@
+NOAHDRIVE
+
+KEINE HAFTUNG. NUTZUNG AUF EIGENE GEFAHR.
+NoahDrive ist ein privates, kostenloses Projekt. Der Autor übernimmt
+keine Verantwortung und keine Haftung für Schäden, die durch die Nutzung
+entstehen, soweit das Gesetz dies zulässt. Die Ratgeber fassen
+öffentlich zugängliche Dokumente zusammen, die in jedem Ratgeber
+verlinkt sind. Themen ohne öffentliche Quelle sind dort genannt. Keine
+Fachstelle und kein Arzt hat die Texte geprüft, sie können Fehler
+enthalten. Sie ersetzen keinen Arzt, keinen Erste-Hilfe-Kurs und keinen
+Fachbetrieb. Prüfe Angaben immer an der Quelle. Im Notfall rufe 112.
+
+NO LIABILITY. USE AT YOUR OWN RISK.
+NoahDrive is a private, free project. The author accepts no
+responsibility and no liability for damage resulting from its use, as
+far as the law allows. The guides summarise publicly available
+documents, which are linked in each guide. Topics without a public
+source are named there. No doctor or professional body has reviewed the
+texts, and they may contain errors. They do not replace a doctor, a
+first aid course or a qualified tradesperson. Always check the source.
+In an emergency, call 112 (Europe) or your local number.
+
+
+Deine Offline-Bibliothek auf dem USB-Stick: Wikipedia, Medizinwissen,
+Handbücher, Karten, eigene Dateien und ein KI-Assistent. Alles läuft im
+Browser, ohne Internet und ohne Installation.
+
+
+1. STICK VORBEREITEN
+   Formatiere den Stick als exFAT. Mit FAT32 passen keine Dateien ab 4 GB
+   darauf. Achtung: Formatieren löscht alles auf dem Stick.
+   Kopiere dann den ganzen Ordner "NoahDrive" auf den Stick.
+
+2. STARTEN
+   Windows:  Doppelklick auf "Start Windows.bat". Falls Windows warnt:
+             "Weitere Informationen", dann "Trotzdem ausführen". Fragt
+             die Firewall, erlaube den Zugriff für private Netze. Sonst
+             erreichen Handys den Stick nicht.
+   macOS:    Öffne das Programm "Terminal", tippe  bash  und ein
+             Leerzeichen, ziehe "Start Mac.command" ins Fenster und
+             drücke die Eingabetaste. Das ist nur beim ersten Mal nötig,
+             danach reicht ein Doppelklick. (Das Programm ist nicht bei
+             Apple registriert, darum blockiert macOS den ersten
+             Doppelklick.)
+   Linux:    "Start Linux.sh" im Terminal ausführen.
+
+   Der Browser öffnet sich von selbst. Wenn nicht: http://127.0.0.1:8480
+
+3. INHALTE LADEN (einmal mit Internet)
+   Unter "Inhalte laden" wählst du ein Paket passend zur Größe des
+   Sticks. Danach läuft alles ohne Netz. Vorhandene .zim-Dateien kannst
+   du auch nach Inhalte/Archive kopieren, eigene PDFs nach
+   Inhalte/Dateien.
+
+4. EINMAL IM JAHR AKTUALISIEREN
+   "Inhalte laden", dann "Aktualisieren": NoahDrive sucht nach neueren
+   Fassungen und lädt sie auf Wunsch alle zusammen.
+
+5. LINUX
+   Unter "Linux" lädst du Linux Mint, Ubuntu, Lubuntu, Debian, Fedora oder
+   Arch und schreibst es auf einen ZWEITEN USB-Stick. Dieser zweite Stick
+   wird dabei vollständig gelöscht. Dein System fragt nach dem Passwort
+   eines Administrators. Livesysteme starten direkt vom Stick und ändern
+   nichts am Rechner. Installieren kannst du sie von dort.
+   Unter "Paketquellen" lädst du alle Programme einer Distribution, meist
+   100 bis 250 GB. Damit installierst du später ohne Internet. Auf dem
+   Linux-Rechner öffnest du den Ordner Inhalte/Paketquellen/... und tippst
+   im Terminal: sudo sh einrichten.sh
+
+6. ANLEITUNGEN
+   Unter "Anleitungen" findest du 20 Ratgeber mit Zeichnungen:
+   Erste Hilfe, Rettung und Krankentransport, Notgepäck, Gefahren zu
+   Hause, Notsignale, Feuer und Unterschlupf, Himmelsrichtung und
+   Uhrzeit, Knoten, unterwegs zu Fuß, Wasser, Einwecken, Marmelade,
+   Brot, Herd und Ofen, Heilpflanzen, Hausmittel, Garten, Tiere, Fallen
+   und Solarstrom, dazu einen Aussaat- und Erntekalender. Sie sind immer
+   dabei und lassen sich drucken. Jeder verlinkt seine öffentlichen
+   Quellen und nennt die Themen, für die keine Quelle gefunden wurde.
+   Sie ersetzen keinen Erste-Hilfe-Kurs.
+   Es gibt sie auf Deutsch, Englisch, Spanisch, Französisch, Türkisch,
+   Ukrainisch, Arabisch, Hindi und Chinesisch. Die Sprache wählst du oben
+   auf der Seite "Anleitungen". Die Übersetzungen sind maschinell
+   erstellt und nicht von Muttersprachlern geprüft. Der Kalender gilt in
+   jeder Sprache nur für Mitteleuropa.
+   Eigene Texte und weitere Sprachen: Lege Markdown-Dateien (.md) in
+   Inhalte/Anleitungen/de, für Englisch in Inhalte/Anleitungen/en.
+   Eigene Bilder kommen nach Inhalte/Anleitungen/bilder und stehen im
+   Text als eigene Zeile: ![Bildtext](name.svg)
+
+7. ASSISTENT
+   Lade unter "Assistent" oder mit einem Paket ein KI-Modell. Er schlägt
+   in Anleitungen, Archiven und PDFs nach und nennt die Quellen. Am schnellsten
+   läuft er in Chrome oder Edge. KI macht Fehler: Prüfe bei Medizin und
+   Gefahr immer die Quelle.
+
+8. HANDY UND TABLET
+   Verbinde das Gerät mit demselben WLAN oder dem Hotspot des Rechners
+   und scanne den QR-Code unter "Stick". Der Rechner muss dabei laufen.
+   Jeder in diesem Netz kann alles auf dem Stick lesen. In fremden Netzen
+   schalte die Freigabe dort aus.
+
+9. BEENDEN
+   Unter "Stick" auf "Programm beenden" klicken, dann den Stick auswerfen.
+
+
+QUELLEN
+   Archive: Kiwix/openZIM und die jeweiligen Projekte. Karten:
+   (c) OpenStreetMap-Mitwirkende (ODbL), aufbereitet von Protomaps.
+   KI: Qwen3.5 (Apache 2.0), ausgeführt mit wllama und llama.cpp (MIT).
+   Beiliegende Handbücher: Werke von US-Behörden (US Army FM 21-76 in
+   gekürzter Fassung, FEMA P-2064).

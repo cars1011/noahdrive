@@ -1,0 +1,17 @@
+Açık kaynağı yok, lütfen kendin kontrol et
+01 bebeklerde boğaza kaçma, gözü yıkama yönü
+02 sırtta taşıma
+04 yatağın üstüne çadır, az suyla yıkanma, üçer kez vurma
+06 Almanya'da 112 için SIM kart, telefonu sıcak tutma, helikopterin yanında davranış, çekmiyorsa yükseğe çıkma
+08 yıldız saatinin hesabı (kendimiz hesapladık), doğadaki işaretler, alacakaranlığın süresi
+08b günlük mesafe, molalar, çift adım sayısı, içme miktarı
+09 düğümlerin ipi zayıflatması, ip bakımı
+10 ekim derinliği, yaprak bitleri
+21 jöle şekeri olmadan pişirme süresi
+22 tencerede pişirme süreleri, ekşi mayayı kurutma, unun ve kurutulmuş ekmeğin dayanma süresi
+23 kapak ve rüzgârlıkla odun tasarrufu, kil fırının yalıtımı, ısıtma süresi ve un denemesi, pişirme sandığının süreleri
+30 kışın panel eğimi, kablo kesiti için pratik kural, kurşun aküler
+40 kabuk toplama, ot kurutma ve saklama, küçük baldıran
+45 gaz ve uyku için çaylar, göğse patates sargısı, çatlak eller, nefes alıştırması
+50 kutu tuzağın ölçüleri, en küçük fare deliği olarak 6 mm
+60 kişi başına tavuk sayısı, ot kurutma günleri, kışlık ot ihtiyacı, mazı, orman gülü ve karayemiş

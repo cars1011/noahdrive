@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>NoahDrive</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312324a'/%3E%3Cpath d='M16 5v12h8zM14 8v9H8zM5 19h22c-1 5-4 7-7 7h-8c-3 0-6-2-7-7z' fill='%23f28c4b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marke" href="#/">NoahDrive</a>
+  <nav aria-label="Bereiche">
+    <a href="#/" data-nav="start">Bibliothek</a>
+    <a href="#/anleitungen" data-nav="anleitungen">Anleitungen</a>
+    <a href="#/ki" data-nav="ki">Assistent</a>
+    <a href="#/karte" data-nav="karte">Karte</a>
+    <a href="#/dateien" data-nav="dateien">Dateien</a>
+    <a href="#/laden" data-nav="laden" class="nur-lokal">Inhalte laden</a>
+    <a href="#/linux" data-nav="linux" class="nur-lokal">Linux</a>
+    <a href="#/stick" data-nav="stick">Stick</a>
+  </nav>
+  <form id="suche" role="search">
+    <input id="q" type="search" placeholder="Artikel und Dateien suchen" aria-label="Artikel und Dateien suchen" autocomplete="off" spellcheck="false">
+  </form>
+</header>
+<div id="auftraege" aria-live="polite" hidden></div>
+<main id="haupt" tabindex="-1"></main>
+<footer id="haftung"><strong>Keine Haftung, Nutzung auf eigene Gefahr.</strong> <a href="#/haftung">Hinweis lesen / Disclaimer</a></footer>
+<div id="meldung" role="status" hidden></div>
+<noscript>Diese Oberfläche braucht JavaScript.</noscript>
+<script src="vendor/pmtiles.js"></script>
+<script src="vendor/basemaps.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

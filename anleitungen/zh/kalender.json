@@ -1,0 +1,1024 @@
+{
+"gebiet": "",
+"hinweis": "适用于中欧的参考值。条件严酷的地方一切晚两到三周。怕霜的植物到五月中旬以后才能不加保护地种到室外。其他气候（例如中国各地）时间不适用。",
+"quellen": "时间和间距大多来自德国联邦营养中心（BZfE）的播种表，并用 DLR Rheinland-Pfalz 和巴伐利亚园艺学院的资料补充。部分收获时间由生长期推算。梨、樱桃、李子的时间和部分照料提示没有单独来源，请自行核实。来源： [BZfE: Tabelle Aussaat und Pflanzzeiten](https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf), [DLR Rheinland-Pfalz: Gemüsearten für den Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf), [Bayerische Gartenakademie: Ideale Pflanzzeit](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_ideale_pflanzzeit.pdf), [Winterschnitt bei Apfelbäumen](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/winterschnitt_apfel_infoschrift_3164.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Obstanbau im Hausgarten](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Sommerschnitt](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Sommerschnitt.pdf), [Schnitt von Beerenobst](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/SchnittvonBeerenobst.pdf), [Verband Wohneigentum: Erfolgreicher Gemüseanbau](https://www.verband-wohneigentum.de/sg-rheinfelden/downloadmime/213261/4.01+Erfolgreicher+Gem%C3%BCseanbau.pdf)",
+"pflanzen": [
+{
+"name": "花椰菜",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+8,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+23
+]
+],
+"ernten": [
+[
+18,
+33
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "多浇水，多用堆肥。把叶子折过来盖住花球，保持白色。盖网防菜粉蝶。"
+},
+{
+"name": "西兰花",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+8,
+18
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+21
+]
+],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "开花前割下花球。之后侧面还会长小花球。"
+},
+{
+"name": "矮生菜豆",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+12,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "45 × 7 cm",
+"pflege": "怕霜。土壤变暖后再播种。勤摘，结得更久。生豆有毒，一定要煮熟。"
+},
+{
+"name": "蔓生菜豆",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+13,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+21,
+27
+]
+],
+"abstand": "80 × 80 厘米，每根杆 6 到 8 粒",
+"pflege": "播种前先立杆。生豆有毒，一定要煮熟。"
+},
+{
+"name": "豌豆",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+7,
+16
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+14,
+24
+]
+],
+"abstand": "40 × 4 cm",
+"pflege": "给它攀爬的支架。天热结得差，所以要早播。"
+},
+{
+"name": "黄瓜",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "温暖避风。浇水要均匀，否则会苦。苦黄瓜不要吃。"
+},
+{
+"name": "土豆",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+10,
+14
+]
+],
+"ernten": [
+[
+17,
+26
+]
+],
+"abstand": "60 × 30 cm",
+"pflege": "长到 15 到 20 厘米高时培土。储存用的要等叶子枯死后再收，约从八月中旬起。只有块茎能吃。"
+},
+{
+"name": "苤蓝",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+6,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+16
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "浇水要均匀，否则会裂开。"
+},
+{
+"name": "南瓜",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+23,
+29
+]
+],
+"abstand": "150 × 150 cm",
+"pflege": "多用堆肥，多浇水。瓜柄变木质就熟了。霜前收。苦的果实有毒。"
+},
+{
+"name": "夏韭葱",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+1,
+5
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+13
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "种深并培土，葱白就又长又白。"
+},
+{
+"name": "胡萝卜",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+6,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+15,
+29
+]
+],
+"abstand": "25 × 4 厘米，晚熟 25 × 7 厘米",
+"pflege": "两三周后才出苗，在那之前保持湿润。间苗。盖网防胡萝卜蝇。"
+},
+{
+"name": "甜椒",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+20,
+26
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "需要很多热量，最好在温室或南墙边。"
+},
+{
+"name": "欧防风",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+6,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+8
+]
+],
+"abstand": "35 × 20 cm",
+"pflege": "用新鲜种子。霜打后更甜，可以留在地里。"
+},
+{
+"name": "小萝卜",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+4,
+22
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+11,
+26
+]
+],
+"abstand": "10 × 5 cm",
+"pflege": "每两周播一行。四到六周就能收。"
+},
+{
+"name": "抱子甘蓝",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+15
+]
+],
+"ernten": [
+[
+27,
+5
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "从下往上收。耐霜。"
+},
+{
+"name": "甜菜根",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+7,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+16,
+32
+]
+],
+"abstand": "30 × 10 cm",
+"pflege": "收获时不要碰伤，否则会流汁。耐储存。"
+},
+{
+"name": "根芹",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+14,
+14
+]
+],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "浅栽，多浇水，多用堆肥。严霜前收。"
+},
+{
+"name": "番茄",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "挡雨。掐掉侧芽，绑好，浇在根部。青番茄和叶子有毒。"
+},
+{
+"name": "卷心菜",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+2,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+17
+]
+],
+"ernten": [
+[
+18,
+32
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "多用堆肥。盖网防菜粉蝶。晚熟品种耐储存，可做酸菜。"
+},
+{
+"name": "皱叶甘蓝",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+3,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+6,
+14
+]
+],
+"ernten": [
+[
+15,
+8
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "晚熟品种耐霜，可以留在地里。"
+},
+{
+"name": "西葫芦",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+20,
+29
+]
+],
+"abstand": "每棵 1 到 2 m²",
+"pflege": "趁小收，就会一直结。苦的果实有毒。一家人两棵就够。"
+},
+{
+"name": "甜玉米",
+"gruppe": "蔬菜",
+"vorziehen": [
+[
+9,
+11
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+12,
+14
+]
+],
+"ernten": [
+[
+21,
+26
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "种成方块，不要只种一行，否则授粉不好。"
+},
+{
+"name": "洋葱，播种",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+6,
+9
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "25 × 8 cm",
+"pflege": "除草。叶子倒伏后收，再晾两周。"
+},
+{
+"name": "洋葱，种球",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+6,
+11
+]
+],
+"ernten": [
+[
+18,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "种到尖端露出来。不要用新鲜粪肥。"
+},
+{
+"name": "黑婆罗门参",
+"gruppe": "蔬菜",
+"vorziehen": [],
+"saeen": [
+[
+6,
+8
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+32
+]
+],
+"abstand": "25 × 7 cm",
+"pflege": "土要深而松。小心挖，容易断。"
+},
+{
+"name": "大白菜",
+"gruppe": "生菜和叶菜",
+"vorziehen": [],
+"saeen": [
+[
+19,
+21
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+35
+]
+],
+"abstand": "40 × 35 cm",
+"pflege": "夏天才播，否则会抽薹。"
+},
+{
+"name": "野苣",
+"gruppe": "生菜和叶菜",
+"vorziehen": [],
+"saeen": [
+[
+20,
+24
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+30,
+8
+]
+],
+"abstand": "15 × 2 cm",
+"pflege": "耐霜。冬天盖无纺布更好收。"
+},
+{
+"name": "羽衣甘蓝",
+"gruppe": "生菜和叶菜",
+"vorziehen": [
+[
+12,
+17
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+15,
+21
+]
+],
+"ernten": [
+[
+29,
+5
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "非常耐霜，营养丰富。从下面开始摘叶。"
+},
+{
+"name": "生菜",
+"gruppe": "生菜和叶菜",
+"vorziehen": [
+[
+6,
+20
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+23
+]
+],
+"ernten": [
+[
+14,
+29
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "浅栽。每两周补种一次，就一直有新鲜的。"
+},
+{
+"name": "牛皮菜",
+"gruppe": "生菜和叶菜",
+"vorziehen": [],
+"saeen": [
+[
+10,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "摘外面的叶子，留下菜心。"
+},
+{
+"name": "菠菜，春",
+"gruppe": "生菜和叶菜",
+"vorziehen": [],
+"saeen": [
+[
+6,
+11
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+17
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "白天长时会抽薹，要赶快收。"
+},
+{
+"name": "菠菜，秋",
+"gruppe": "生菜和叶菜",
+"vorziehen": [],
+"saeen": [
+[
+21,
+25
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "适合种在土豆或菜豆之后。"
+},
+{
+"name": "罗勒",
+"gruppe": "香草",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+15,
+26
+]
+],
+"abstand": "25 × 25 cm",
+"pflege": "非常怕霜。摘嫩尖。"
+},
+{
+"name": "细香葱",
+"gruppe": "香草",
+"vorziehen": [],
+"saeen": [
+[
+9,
+11
+],
+[
+21,
+23
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+32
+]
+],
+"abstand": "25 × 20 cm",
+"pflege": "多年留在原处。勤割。"
+},
+{
+"name": "百里香",
+"gruppe": "香草",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+9,
+14
+],
+[
+24,
+29
+]
+],
+"ernten": [
+[
+12,
+23
+]
+],
+"abstand": "20 × 20 cm",
+"pflege": "干燥向阳。几乎不用施肥。"
+},
+{
+"name": "苹果",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "300 × 130 厘米到 500 × 500 厘米，看砧木",
+"pflege": "冬天修剪，一月到三月。附近需要第二个品种。轻轻一拧就掉就是熟了。"
+},
+{
+"name": "梨",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "与苹果相近",
+"pflege": "冬天修剪。需要第二个品种。许多品种要硬时采收，再放熟。"
+},
+{
+"name": "甜樱桃",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "大树，5 米以上",
+"pflege": "采收后修剪。多半需要第二个品种。盖网防鸟。"
+},
+{
+"name": "李子",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "约 4 到 5 米",
+"pflege": "采收后疏枝。果柄处的皮稍微起皱就熟了。"
+},
+{
+"name": "草莓",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+18,
+23
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "90 × 30 cm",
+"pflege": "下面铺稻草。剪掉匍匐茎或用来做新苗。每三年重新种。"
+},
+{
+"name": "树莓，夏果",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+12,
+17
+]
+],
+"ernten": [
+[
+16,
+20
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "结过果的枝条采收后贴地剪掉。"
+},
+{
+"name": "树莓，秋果",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+21,
+30
+]
+],
+"abstand": "200 × 40 cm",
+"pflege": "冬天把所有枝条贴地剪掉。"
+},
+{
+"name": "醋栗",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+18,
+22
+]
+],
+"abstand": "150 × 100 cm",
+"pflege": "采收后贴地去掉最老的枝条。"
+},
+{
+"name": "鹅莓",
+"gruppe": "水果和浆果",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+17,
+20
+]
+],
+"abstand": "150 × 200 cm",
+"pflege": "疏枝让空气流通，可防白粉病。"
+}
+]
+}

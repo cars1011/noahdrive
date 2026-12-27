@@ -1,0 +1,1024 @@
+{
+"gebiet": "",
+"hinweis": "Valores orientativos para Europa central. En zonas duras todo dos o tres semanas más tarde. Lo sensible a las heladas sale fuera sin protección solo después de mediados de mayo. En climas más cálidos, como el Mediterráneo, las fechas son otras.",
+"quellen": "Fechas y distancias casi todas de la tabla de siembra del Centro Federal Alemán de Nutrición (BZfE), completadas con hojas del DLR Rheinland-Pfalz y la Academia de Jardinería de Baviera. Algunas cosechas están calculadas con la duración del cultivo. Las fechas de pera, cereza y ciruela y los cuidados no tienen en parte fuente propia, compruébalos tú mismo. Fuentes: [BZfE: Tabelle Aussaat und Pflanzzeiten](https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf), [DLR Rheinland-Pfalz: Gemüsearten für den Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf), [Bayerische Gartenakademie: Ideale Pflanzzeit](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_ideale_pflanzzeit.pdf), [Winterschnitt bei Apfelbäumen](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/winterschnitt_apfel_infoschrift_3164.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Obstanbau im Hausgarten](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Sommerschnitt](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Sommerschnitt.pdf), [Schnitt von Beerenobst](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/SchnittvonBeerenobst.pdf), [Verband Wohneigentum: Erfolgreicher Gemüseanbau](https://www.verband-wohneigentum.de/sg-rheinfelden/downloadmime/213261/4.01+Erfolgreicher+Gem%C3%BCseanbau.pdf)",
+"pflanzen": [
+{
+"name": "Coliflor",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+8,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+23
+]
+],
+"ernten": [
+[
+18,
+33
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Mucha agua y compost. Dobla las hojas sobre la cabeza para que quede blanca. Malla contra la mariposa de la col."
+},
+{
+"name": "Brócoli",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+8,
+18
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+21
+]
+],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Corta la cabeza antes de que florezca. Después salen cabezas pequeñas."
+},
+{
+"name": "Judías de mata baja",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+12,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "45 × 7 cm",
+"pflege": "Sin heladas. Siembra solo con la tierra caliente. Recoge a menudo, así da más tiempo. Las judías crudas son venenosas, cuécelas siempre."
+},
+{
+"name": "Judías de enrame",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+13,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+21,
+27
+]
+],
+"abstand": "80 × 80 cm, 6 a 8 semillas por palo",
+"pflege": "Pon el palo antes de sembrar. Las judías crudas son venenosas, cuécelas siempre."
+},
+{
+"name": "Guisantes",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+7,
+16
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+14,
+24
+]
+],
+"abstand": "40 × 4 cm",
+"pflege": "Ponles algo para trepar. Con calor dan poco, por eso siembra pronto."
+},
+{
+"name": "Pepinos",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Cálido y sin viento. Riega de forma regular o amargan. No comas pepinos amargos."
+},
+{
+"name": "Patatas",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+10,
+14
+]
+],
+"ernten": [
+[
+17,
+26
+]
+],
+"abstand": "60 × 30 cm",
+"pflege": "Cuando midan 15 a 20 cm, amontona tierra. Las de guardar se cosechan cuando la planta ha muerto, desde mediados de agosto. Solo se comen los tubérculos."
+},
+{
+"name": "Colinabo",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+6,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+16
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Riega de forma regular o se raja."
+},
+{
+"name": "Calabaza",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+23,
+29
+]
+],
+"abstand": "150 × 150 cm",
+"pflege": "Mucho compost y agua. Madura cuando el rabo es leñoso. Cosecha antes de las heladas. Los frutos amargos son venenosos."
+},
+{
+"name": "Puerro de verano",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+1,
+5
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+13
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Planta hondo y amontona tierra, así el tallo sale largo y blanco."
+},
+{
+"name": "Zanahorias",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+6,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+15,
+29
+]
+],
+"abstand": "25 × 4 cm, tardías 25 × 7 cm",
+"pflege": "Brotan a las dos o tres semanas, mantén húmedo hasta entonces. Aclara. Malla contra la mosca de la zanahoria."
+},
+{
+"name": "Pimientos",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+20,
+26
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Necesitan mucho calor, mejor invernadero o pared al sur."
+},
+{
+"name": "Chirivías",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+6,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+8
+]
+],
+"abstand": "35 × 20 cm",
+"pflege": "Usa semilla fresca. La helada las endulza, pueden quedarse en la tierra."
+},
+{
+"name": "Rábanos",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+4,
+22
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+11,
+26
+]
+],
+"abstand": "10 × 5 cm",
+"pflege": "Siembra una fila cada dos semanas. Listos en cuatro a seis semanas."
+},
+{
+"name": "Coles de Bruselas",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+15
+]
+],
+"ernten": [
+[
+27,
+5
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Cosecha de abajo arriba. Aguantan heladas."
+},
+{
+"name": "Remolacha",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+7,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+16,
+32
+]
+],
+"abstand": "30 × 10 cm",
+"pflege": "No la dañes al cosechar o se desangra. Se guarda bien."
+},
+{
+"name": "Apio nabo",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+14,
+14
+]
+],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Planta poco hondo, mucha agua y compost. Cosecha antes de heladas fuertes."
+},
+{
+"name": "Tomates",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Protege de la lluvia. Quita brotes laterales, ata, riega abajo. Los tomates verdes y las hojas son venenosos."
+},
+{
+"name": "Col blanca",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+2,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+17
+]
+],
+"ernten": [
+[
+18,
+32
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Mucho compost. Malla contra la mariposa de la col. Las tardías se guardan bien y sirven para chucrut."
+},
+{
+"name": "Col de Milán",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+3,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+6,
+14
+]
+],
+"ernten": [
+[
+15,
+8
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Las variedades tardías aguantan heladas y se quedan en el bancal."
+},
+{
+"name": "Calabacín",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+20,
+29
+]
+],
+"abstand": "1 a 2 m² por planta",
+"pflege": "Cosecha pequeño, así sigue dando. Los frutos amargos son venenosos. Dos plantas bastan para una familia."
+},
+{
+"name": "Maíz dulce",
+"gruppe": "Verduras",
+"vorziehen": [
+[
+9,
+11
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+12,
+14
+]
+],
+"ernten": [
+[
+21,
+26
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Planta en bloque, no en una fila, o se poliniza mal."
+},
+{
+"name": "Cebollas de semilla",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+6,
+9
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "25 × 8 cm",
+"pflege": "Quita malas hierbas. Cosecha cuando la planta se tumba y seca dos semanas."
+},
+{
+"name": "Cebollas de bulbillo",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+6,
+11
+]
+],
+"ernten": [
+[
+18,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Planta dejando ver la punta. No uses estiércol fresco."
+},
+{
+"name": "Salsifí negro",
+"gruppe": "Verduras",
+"vorziehen": [],
+"saeen": [
+[
+6,
+8
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+32
+]
+],
+"abstand": "25 × 7 cm",
+"pflege": "Tierra honda y suelta. Saca con cuidado, se rompe fácil."
+},
+{
+"name": "Col china",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [],
+"saeen": [
+[
+19,
+21
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+35
+]
+],
+"abstand": "40 × 35 cm",
+"pflege": "Siembra solo en verano o se sube a flor."
+},
+{
+"name": "Canónigos",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [],
+"saeen": [
+[
+20,
+24
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+30,
+8
+]
+],
+"abstand": "15 × 2 cm",
+"pflege": "Aguantan heladas. Un velo ayuda a cosechar en invierno."
+},
+{
+"name": "Col rizada",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [
+[
+12,
+17
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+15,
+21
+]
+],
+"ernten": [
+[
+29,
+5
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Muy resistente al frío y nutritiva. Cosecha las hojas de abajo."
+},
+{
+"name": "Lechuga",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [
+[
+6,
+20
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+23
+]
+],
+"ernten": [
+[
+14,
+29
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Planta poco hondo. Pon nuevas cada dos semanas y siempre habrá fresca."
+},
+{
+"name": "Acelgas",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [],
+"saeen": [
+[
+10,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Cosecha las hojas de fuera, deja el corazón."
+},
+{
+"name": "Espinacas de primavera",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [],
+"saeen": [
+[
+6,
+11
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+17
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Con días largos se suben a flor, cosecha rápido."
+},
+{
+"name": "Espinacas de otoño",
+"gruppe": "Lechuga y hojas",
+"vorziehen": [],
+"saeen": [
+[
+21,
+25
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Van bien después de patatas o judías."
+},
+{
+"name": "Albahaca",
+"gruppe": "Hierbas",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+15,
+26
+]
+],
+"abstand": "25 × 25 cm",
+"pflege": "Muy sensible al frío. Cosecha las puntas."
+},
+{
+"name": "Cebollino",
+"gruppe": "Hierbas",
+"vorziehen": [],
+"saeen": [
+[
+9,
+11
+],
+[
+21,
+23
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+32
+]
+],
+"abstand": "25 × 20 cm",
+"pflege": "Dura muchos años. Corta a menudo."
+},
+{
+"name": "Tomillo",
+"gruppe": "Hierbas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+9,
+14
+],
+[
+24,
+29
+]
+],
+"ernten": [
+[
+12,
+23
+]
+],
+"abstand": "20 × 20 cm",
+"pflege": "Seco y con sol. Casi sin abono."
+},
+{
+"name": "Manzana",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "300 × 130 cm a 500 × 500 cm, según el portainjerto",
+"pflege": "Poda en invierno, de enero a marzo. Necesita otra variedad cerca. Madura cuando se suelta fácil al girarla."
+},
+{
+"name": "Pera",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "parecido a la manzana",
+"pflege": "Poda en invierno. Necesita otra variedad. Muchas se cosechan duras y maduran después."
+},
+{
+"name": "Cereza dulce",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "árbol grande, 5 m y más",
+"pflege": "Poda después de la cosecha. Casi siempre necesita otra variedad. Malla contra pájaros."
+},
+{
+"name": "Ciruela",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "unos 4 a 5 m",
+"pflege": "Aclara después de la cosecha. Madura cuando la piel se arruga un poco junto al rabo."
+},
+{
+"name": "Fresas",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+18,
+23
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "90 × 30 cm",
+"pflege": "Pon paja debajo. Corta los estolones o úsalos como plantas nuevas. Renueva cada tres años."
+},
+{
+"name": "Frambuesas de verano",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+12,
+17
+]
+],
+"ernten": [
+[
+16,
+20
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Corta a ras de suelo tras la cosecha las cañas que ya dieron fruto."
+},
+{
+"name": "Frambuesas de otoño",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+21,
+30
+]
+],
+"abstand": "200 × 40 cm",
+"pflege": "En invierno corta todas las cañas a ras de suelo."
+},
+{
+"name": "Grosellas",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+18,
+22
+]
+],
+"abstand": "150 × 100 cm",
+"pflege": "Tras la cosecha quita a ras de suelo los brotes más viejos."
+},
+{
+"name": "Uva espina",
+"gruppe": "Fruta y bayas",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+17,
+20
+]
+],
+"abstand": "150 × 200 cm",
+"pflege": "Aclara para que pase el aire, eso evita el oídio."
+}
+]
+}

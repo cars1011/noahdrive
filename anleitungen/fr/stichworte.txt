@@ -1,0 +1,130 @@
+01-erste-hilfe/1 premiers secours|appel d'urgence|accident
+01-erste-hilfe/2 sans connaissance|inconscient|evanoui|ne reagit pas|ne repond plus|perdu connaissance
+01-erste-hilfe/3 position laterale|inconscient
+01-erste-hilfe/4 reanim|ne respire pas|ne respire plus|arret cardiaque|defibrillat|massage cardiaque
+01-erste-hilfe/5 bebe ne respire|enfant ne respire|reanimer un bebe|reanimation du bebe
+01-erste-hilfe/6 etouff|avale de travers|heimlich
+01-erste-hilfe/7 sang|perd+sang|hemorragie|saigne|saignement|pansement compressif|plaie profonde
+01-erste-hilfe/8 garrot
+01-erste-hilfe/9 etat de choc
+01-erste-hilfe/10 mal+poitrine|du mal à respirer|infarctus|crise cardiaque|douleur dans la poitrine|asthme|manque d'air
+01-erste-hilfe/11 avc|attaque cerebrale
+01-erste-hilfe/12 allergi|anaphyla|piqure|guepe|abeille
+01-erste-hilfe/13 brulure|brule|ebouillant
+01-erste-hilfe/14 casse+jambe|casse+bras|casse+cheville|casse+poignet|casse+os|fracture|os casse|bras casse|jambe cassee|entorse|luxation|foulure
+01-erste-hilfe/15 coup sur la tete|commotion|blessure au ventre|blessure a la poitrine
+01-erste-hilfe/16 amput|doigt coupe|dent cassee|dent tombee|objet plante
+01-erste-hilfe/17 saignement de nez|saigne du nez|tique|tetanos|petite plaie|nettoyer une plaie
+01-erste-hilfe/18 coup de chaleur|insolation
+01-erste-hilfe/19 hypotherm|gelure
+01-erste-hilfe/20 intoxication|empoison|poison|javel|brulure chimique
+01-erste-hilfe/21 choc electrique|electrocut|electrise
+01-erste-hilfe/22 convulsion|epilep|diabet|hypoglyc|septicem|sepsis
+02-rettung/2 prise de sauvetage|degager quelqu'un
+02-rettung/4 casque
+02-rettung/5 porter une personne|porter un blesse
+02-rettung/7 brancard|civiere
+02-rettung/8 transporter un blesse|transport du blesse|transporter
+02-rettung/10 se noie|noyade
+02-rettung/11 tombe dans la glace|glace a casse|sauvetage sur la glace
+03-notgepaeck/3 sac d'urgence|sac a dos|kit d'urgence|quoi emporter
+03-notgepaeck/7 evacu
+04-gefahren/1 sirene
+04-gefahren/2 radiation|radioacti|nucleaire|chimique|fuite de gaz|bombarde|explosion|bombe
+04-gefahren/3 panne de courant|coupure de courant|sans electricite|plus de courant
+04-gefahren/4 chauffage
+04-gefahren/5 monoxyde
+04-gefahren/6 huile en feu|feu d'huile|incendie|fumee|eteindre un feu|friteuse
+04-gefahren/7 inondation|forte pluie
+04-gefahren/8 tremblement de terre|seisme|tempete|ouragan
+04-gefahren/9 decombres|enseveli
+04-gefahren/10 toilette
+04-gefahren/11 hygiene|laver les mains
+04-gefahren/12 peur|panique|angoisse
+05-wasser/1 combien d'eau|stocker de l'eau|stocker l'eau|reserve d'eau
+05-wasser/2 potable|eau de riviere|eau de pluie|eau de puits|bouillir l'eau|purifier
+05-wasser/3 filtre a eau|filtrer l'eau|sans faire bouillir|sodis
+05-wasser/4 deshydrat
+06-notsignale/2 signal de detresse|signaux de detresse|appeler au secours
+06-notsignale/3 sos
+06-notsignale/4 miroir
+06-notsignale/6 signes pour avion|avion
+06-notsignale/7 helicoptere
+07-feuer-unterschlupf/1 bois de feu|amadou
+07-feuer-unterschlupf/2 faire du feu|allumer un feu|allume un feu|feu de camp|sans allumettes
+07-feuer-unterschlupf/5 bache
+07-feuer-unterschlupf/6 abri|cabane
+07-feuer-unterschlupf/8 grotte de neige|igloo
+08-orientierung/2 trouver le nord|trouve le nord|orienter|boussole|points cardinaux|direction
+08-orientierung/3 avec une montre
+08-orientierung/4 etoile polaire
+08-orientierung/5 croix du sud
+08-orientierung/8 quelle heure|connaitre l'heure|sans montre|cadran solaire
+08-orientierung/10 heure la nuit|horloge des etoiles
+08b-unterwegs/1 marcher loin|longue marche|randonnee
+08b-unterwegs/2 lire une carte|perdu en foret|perdu dans
+08b-unterwegs/4 ampoule au pied|ampoules aux pieds|ampoule
+08b-unterwegs/6 prevoir le temps|nuage
+08b-unterwegs/7 orage|foudre
+08b-unterwegs/8 traverser une riviere
+08b-unterwegs/9 serpent|vipere|sanglier
+09-knoten/1 quel noeud|noeud
+09-knoten/2 noeud de chaise
+09-knoten/3 noeud en huit
+09-knoten/4 cabestan
+09-knoten/6 relier deux cordes|noeud d'ecoute
+09-knoten/7 noeud plat
+09-knoten/8 noeud tendeur
+09-knoten/9 prusik
+09-knoten/10 brelage
+10-garten/1 potager|quoi cultiver
+10-garten/2 rotation
+10-garten/3 semer|planter
+10-garten/4 arroser|arrosage
+10-garten/5 ravageur|limace|puceron|mildiou
+10-garten/6 arbre fruitier|planter un arbre
+10-garten/7 tailler|taille d
+10-garten/8 garder les pommes de terre|garder la recolte|conserver les pommes
+20-einwecken/3 conserves de fruits|faire des conserves|steriliser
+20-einwecken/4 conserves de viande|conserves de legumes|haricots en bocal|bocaux de haricots|conserves de haricots|botulisme
+20-einwecken/5 sterilisateur a pression|autoclave
+20-einwecken/6 couvercle bombe|gate
+20-einwecken/7 choucroute|ferment
+20-einwecken/8 secher des fruits|secher des herbes
+21-marmelade/2 confiture
+21-marmelade/4 gelee
+22-brot/1 pain|levure
+22-brot/2 pain sans four|pain en cocotte
+22-brot/3 pain plat|galette
+22-brot/5 levain
+23-herd-ofen/3 feu dans un trou
+23-herd-ofen/4 rechaud|cuisiner dehors
+23-herd-ofen/6 four en argile|four a pain|four a bois
+23-herd-ofen/8 caisse a cuire|marmite norvegienne
+30-solar/2 panneau solaire|panneaux solaires|regulateur de charge|photovolta
+30-solar/3 fusible|section du cable
+30-solar/6 lithium
+40-heilpflanzen/1 ecorce de saule
+40-heilpflanzen/2 camomille
+40-heilpflanzen/3 thym
+40-heilpflanzen/9 ail des ours
+45-hausmittel/1 fievre
+45-hausmittel/2 toux|tousse|miel
+45-hausmittel/3 rhume|nez bouche
+45-hausmittel/4 mal de gorge|mal a la gorge
+45-hausmittel/6 diarrhee|vomi
+45-hausmittel/7 nausee|constipation|mal de ventre|mal au ventre|ballonnement
+45-hausmittel/8 mal de tete|mal a la tete|mal de dents|mal de dos|mal au dos
+45-hausmittel/9 coup de soleil|moustique|echarde
+45-hausmittel/10 insomnie|dormir
+50-fallen/1 souris|rats
+50-fallen/3 piege
+50-fallen/4 collet
+50-fallen/5 pecher|peche a la ligne|poisson
+50-fallen/6 gibier|vider un animal
+60-tiere/2 poulailler|poules
+60-tiere/3 oeufs|nourrir les poules
+60-tiere/5 poussin|couver
+60-tiere/6 lapin
+60-tiere/7 chevre
+60-tiere/9 foin

@@ -1,0 +1,1024 @@
+{
+"gebiet": "",
+"hinweis": "Guide values for Central Europe. In harsh places everything two to three weeks later. Frost-tender plants go outside unprotected only after mid-May. In other climates the times do not fit.",
+"quellen": "Times and spacing mostly from the sowing table of the German Federal Centre for Nutrition (BZfE), supplemented from leaflets of DLR Rheinland-Pfalz and the Bavarian Garden Academy. Some harvest times are calculated from growing time. The times for pear, cherry and plum and the care notes have no source of their own in part, please check them yourself. Sources: [BZfE: Tabelle Aussaat und Pflanzzeiten](https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf), [DLR Rheinland-Pfalz: Gemüsearten für den Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf), [Bayerische Gartenakademie: Ideale Pflanzzeit](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_ideale_pflanzzeit.pdf), [Winterschnitt bei Apfelbäumen](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/winterschnitt_apfel_infoschrift_3164.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Obstanbau im Hausgarten](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Sommerschnitt](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Sommerschnitt.pdf), [Schnitt von Beerenobst](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/SchnittvonBeerenobst.pdf), [Verband Wohneigentum: Erfolgreicher Gemüseanbau](https://www.verband-wohneigentum.de/sg-rheinfelden/downloadmime/213261/4.01+Erfolgreicher+Gem%C3%BCseanbau.pdf)",
+"pflanzen": [
+{
+"name": "Cauliflower",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+8,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+23
+]
+],
+"ernten": [
+[
+18,
+33
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Plenty of water and compost. Bend the leaves over the head to keep it white. Net against cabbage white."
+},
+{
+"name": "Broccoli",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+8,
+18
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+21
+]
+],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Cut the head before it flowers. Small side heads grow afterwards."
+},
+{
+"name": "Bush beans",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+12,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "45 × 7 cm",
+"pflege": "No frost. Sow only when the soil is warm. Pick often, then they bear longer. Raw beans are poisonous, always cook them."
+},
+{
+"name": "Runner and pole beans",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+13,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+21,
+27
+]
+],
+"abstand": "80 × 80 cm, 6 to 8 seeds per pole",
+"pflege": "Set the pole before sowing. Raw beans are poisonous, always cook them."
+},
+{
+"name": "Peas",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+7,
+16
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+14,
+24
+]
+],
+"abstand": "40 × 4 cm",
+"pflege": "Give them something to climb. They bear badly in heat, so sow early."
+},
+{
+"name": "Cucumbers",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Warm and sheltered from wind. Water evenly or they turn bitter. Do not eat bitter cucumbers."
+},
+{
+"name": "Potatoes",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+10,
+14
+]
+],
+"ernten": [
+[
+17,
+26
+]
+],
+"abstand": "60 × 30 cm",
+"pflege": "Earth up when 15 to 20 cm high. Harvest storing potatoes only when the leaves have died, from about mid-August. Only the tubers are edible."
+},
+{
+"name": "Kohlrabi",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+6,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+16
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Water evenly or it splits."
+},
+{
+"name": "Pumpkin",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+23,
+29
+]
+],
+"abstand": "150 × 150 cm",
+"pflege": "Plenty of compost and water. Ripe when the stalk turns woody. Harvest before frost. Bitter fruits are poisonous."
+},
+{
+"name": "Leek, summer",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+1,
+5
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+13
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Plant deep and earth up, then the shaft grows long and white."
+},
+{
+"name": "Carrots",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+6,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+15,
+29
+]
+],
+"abstand": "25 × 4 cm, late 25 × 7 cm",
+"pflege": "They come up only after two to three weeks, keep moist until then. Thin out. Net against carrot fly."
+},
+{
+"name": "Peppers",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+20,
+26
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Need a lot of warmth, best in a greenhouse or by a south wall."
+},
+{
+"name": "Parsnips",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+6,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+8
+]
+],
+"abstand": "35 × 20 cm",
+"pflege": "Use fresh seed. Frost makes them sweeter, they can stay in the ground."
+},
+{
+"name": "Radishes",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+4,
+22
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+11,
+26
+]
+],
+"abstand": "10 × 5 cm",
+"pflege": "Sow a row every two weeks. Ready after four to six weeks."
+},
+{
+"name": "Brussels sprouts",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+15
+]
+],
+"ernten": [
+[
+27,
+5
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Harvest from bottom to top. Tolerates frost."
+},
+{
+"name": "Beetroot",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+7,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+16,
+32
+]
+],
+"abstand": "30 × 10 cm",
+"pflege": "Do not damage when harvesting or it bleeds. Stores well."
+},
+{
+"name": "Celeriac",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+14,
+14
+]
+],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Plant shallow, plenty of water and compost. Harvest before hard frost."
+},
+{
+"name": "Tomatoes",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Shelter from rain. Pinch out side shoots, tie up, water at the base. Green tomatoes and leaves are poisonous."
+},
+{
+"name": "White cabbage",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+2,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+17
+]
+],
+"ernten": [
+[
+18,
+32
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Plenty of compost. Net against cabbage white. Late varieties store well and make sauerkraut."
+},
+{
+"name": "Savoy cabbage",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+3,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+6,
+14
+]
+],
+"ernten": [
+[
+15,
+8
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Late varieties tolerate frost and stay in the bed."
+},
+{
+"name": "Courgettes",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+20,
+29
+]
+],
+"abstand": "1 to 2 m² per plant",
+"pflege": "Harvest small, then they keep bearing. Bitter fruits are poisonous. Two plants are enough for a family."
+},
+{
+"name": "Sweetcorn",
+"gruppe": "Vegetables",
+"vorziehen": [
+[
+9,
+11
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+12,
+14
+]
+],
+"ernten": [
+[
+21,
+26
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Plant in a block, not in one row, or it is poorly pollinated."
+},
+{
+"name": "Onions, sown",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+6,
+9
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "25 × 8 cm",
+"pflege": "Weed. Harvest when the leaves fall over, then dry for two weeks."
+},
+{
+"name": "Onions, sets",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+6,
+11
+]
+],
+"ernten": [
+[
+18,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Plant so that the tip shows. Do not use fresh manure."
+},
+{
+"name": "Black salsify",
+"gruppe": "Vegetables",
+"vorziehen": [],
+"saeen": [
+[
+6,
+8
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+32
+]
+],
+"abstand": "25 × 7 cm",
+"pflege": "Deep, loose soil. Dig up carefully, it breaks easily."
+},
+{
+"name": "Chinese cabbage",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [],
+"saeen": [
+[
+19,
+21
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+35
+]
+],
+"abstand": "40 × 35 cm",
+"pflege": "Sow only in summer or it bolts."
+},
+{
+"name": "Lamb's lettuce",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [],
+"saeen": [
+[
+20,
+24
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+30,
+8
+]
+],
+"abstand": "15 × 2 cm",
+"pflege": "Tolerates frost. A fleece helps with harvesting in winter."
+},
+{
+"name": "Kale",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [
+[
+12,
+17
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+15,
+21
+]
+],
+"ernten": [
+[
+29,
+5
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Very frost-hardy and nutritious. Harvest leaves from the bottom."
+},
+{
+"name": "Lettuce",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [
+[
+6,
+20
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+23
+]
+],
+"ernten": [
+[
+14,
+29
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Plant shallow. Plant again every two weeks, then there is always fresh lettuce."
+},
+{
+"name": "Chard",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [],
+"saeen": [
+[
+10,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Harvest the outer leaves, leave the heart."
+},
+{
+"name": "Spinach, spring",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [],
+"saeen": [
+[
+6,
+11
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+17
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Bolts when days are long, then harvest quickly."
+},
+{
+"name": "Spinach, autumn",
+"gruppe": "Salad and leaf vegetables",
+"vorziehen": [],
+"saeen": [
+[
+21,
+25
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Good after potatoes or beans."
+},
+{
+"name": "Basil",
+"gruppe": "Herbs",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+15,
+26
+]
+],
+"abstand": "25 × 25 cm",
+"pflege": "Very sensitive to frost. Harvest the shoot tips."
+},
+{
+"name": "Chives",
+"gruppe": "Herbs",
+"vorziehen": [],
+"saeen": [
+[
+9,
+11
+],
+[
+21,
+23
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+32
+]
+],
+"abstand": "25 × 20 cm",
+"pflege": "Stay in place for many years. Cut often."
+},
+{
+"name": "Thyme",
+"gruppe": "Herbs",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+9,
+14
+],
+[
+24,
+29
+]
+],
+"ernten": [
+[
+12,
+23
+]
+],
+"abstand": "20 × 20 cm",
+"pflege": "Dry and sunny. Hardly any feeding."
+},
+{
+"name": "Apple",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "300 × 130 cm to 500 × 500 cm, depending on rootstock",
+"pflege": "Prune in winter, January to March. Needs a second variety nearby. Ripe when it comes off easily with a twist."
+},
+{
+"name": "Pear",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "similar to apple",
+"pflege": "Prune in winter. Needs a second variety. Harvest many varieties hard and let them ripen."
+},
+{
+"name": "Sweet cherry",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "large tree, 5 m and more",
+"pflege": "Prune after the harvest. Usually needs a second variety. Net against birds."
+},
+{
+"name": "Plum",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "about 4 to 5 m",
+"pflege": "Thin out after the harvest. Ripe when the skin at the stalk wrinkles slightly."
+},
+{
+"name": "Strawberries",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+18,
+23
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "90 × 30 cm",
+"pflege": "Put straw underneath. Cut off runners or use them as new plants. Replant every three years."
+},
+{
+"name": "Raspberries, summer",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+12,
+17
+]
+],
+"ernten": [
+[
+16,
+20
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Cut canes that have fruited at the ground after the harvest."
+},
+{
+"name": "Raspberries, autumn",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+21,
+30
+]
+],
+"abstand": "200 × 40 cm",
+"pflege": "Cut all canes at the ground in winter."
+},
+{
+"name": "Currants",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+18,
+22
+]
+],
+"abstand": "150 × 100 cm",
+"pflege": "After the harvest remove the oldest shoots at the ground."
+},
+{
+"name": "Gooseberries",
+"gruppe": "Fruit and berries",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+17,
+20
+]
+],
+"abstand": "150 × 200 cm",
+"pflege": "Thin out so that air gets through, this prevents mildew."
+}
+]
+}

@@ -1,0 +1,136 @@
+01-erste-hilfe/1 first aid|emergency call|accident
+01-erste-hilfe/2 collapsed|loses consciousness|lost consciousness|unconscious|passed out|fainted|not responding|check breathing
+01-erste-hilfe/3 recovery position|unconscious
+01-erste-hilfe/4 cpr|resuscitat|not breathing|stopped breathing|cardiac arrest|heart stopped|defibrillator|aed|chest compression
+01-erste-hilfe/5 baby not breathing|child not breathing|infant cpr|baby cpr|child cpr
+01-erste-hilfe/6 chok*|heimlich|swallowed an object
+01-erste-hilfe/7 stop+blood|losing+blood|blood everywhere|bleed|pressure bandage|blood loss|deep wound|deep cut
+01-erste-hilfe/8 tourniquet|severe bleeding
+01-erste-hilfe/9 in shock|shock|circulation
+01-erste-hilfe/10 chest+hurts|can't breathe|cannot breathe|heart attack|chest pain|asthma|short of breath|breathing trouble
+01-erste-hilfe/11 stroke|face droop|slurred
+01-erste-hilfe/12 allerg|anaphyla|bee sting|wasp sting|insect sting|epipen|sting
+01-erste-hilfe/13 boiling water+skin|burned|burnt|burn*|scald
+01-erste-hilfe/14 broke+leg|broke+arm|broken+leg|broken+arm|broke+wrist|broke+ankle|broke+bone|broken+wrist|broken+finger|fracture|broken bone|broken arm|broken leg|sprain|dislocat|broken ankle
+01-erste-hilfe/15 head injury|concussion|belly injury|chest wound|abdominal
+01-erste-hilfe/16 amputat|cut off finger|severed|knocked out tooth|object in wound|impaled
+01-erste-hilfe/17 nosebleed|nose bleed|tick|small wound|clean a wound|tetanus
+01-erste-hilfe/18 heat stroke|heatstroke|sunstroke|heat exhaustion
+01-erste-hilfe/19 hypotherm|frostbite|frozen
+01-erste-hilfe/20 poison|overdose|acid|chemical burn|bleach
+01-erste-hilfe/21 electric shock|electrocut
+01-erste-hilfe/22 seizure|epilep|diabet|low blood sugar|hypoglyc|sepsis|blood poisoning
+02-rettung/2 rescue grip|drag|pull someone out|rautek
+02-rettung/4 helmet
+02-rettung/5 carry someone|carry a person|carry an injured
+02-rettung/7 stretcher
+02-rettung/8 transport|carry an injured|carry a stretcher
+02-rettung/10 drown|rescue from water
+02-rettung/11 fell through ice|through the ice|ice rescue
+03-notgepaeck/3 emergency bag|go bag|bug out bag|packing list|grab bag|rucksack
+03-notgepaeck/5 documents
+03-notgepaeck/7 evacuat
+04-gefahren/1 siren
+04-gefahren/2 radiation|radioactive|nuclear|fallout|chemical|gas leak|shelling|bomb|explosion|where is safe
+04-gefahren/3 power cut|blackout|power outage|power failure
+04-gefahren/4 no heating|heating|stay warm
+04-gefahren/5 carbon monoxide
+04-gefahren/6 fat fire|grease fire|oil fire|house fire|kitchen fire|put out a fire|smoke
+04-gefahren/7 flood|heavy rain
+04-gefahren/8 earthquake|storm|hurricane|tornado
+04-gefahren/9 buried|rubble|trapped
+04-gefahren/10 toilet
+04-gefahren/11 hygiene|wash hands|stay clean
+04-gefahren/12 fear|anxious|panic|calm
+05-wasser/1 how much water|store water|water supply|water storage
+05-wasser/2 dirty water|water+drink|purify|drinkable|safe to drink|river water|rainwater|rain water|well water|boil water|clean water
+05-wasser/3 water filter|filter water|sodis|without boiling|purification tablet
+05-wasser/4 dehydrat|thirst
+06-notsignale/2 distress signal|signal for help|alpine
+06-notsignale/3 sos
+06-notsignale/4 signal mirror
+06-notsignale/6 ground sign|signal aircraft|signal a plane
+06-notsignale/7 helicopter
+07-feuer-unterschlupf/2 light a fire|make a fire|make fire|start a fire|campfire|without matches|build a fire
+07-feuer-unterschlupf/1 firewood|tinder|kindling
+07-feuer-unterschlupf/5 tarp|shelter
+07-feuer-unterschlupf/6 debris hut|shelter without|build a shelter|leaf hut
+07-feuer-unterschlupf/8 snow cave|snow shelter
+08-orientierung/2 find north|direction|compass|shadow stick
+08-orientierung/3 wristwatch|with a watch
+08-orientierung/4 pole star|north star|polaris
+08-orientierung/5 southern cross
+08-orientierung/8 tell the time|what time|without a clock|without a watch|sundial
+08-orientierung/9 until dark|until sunset
+08-orientierung/10 star clock|time at night
+08b-unterwegs/1 walk far|hiking|how far
+08b-unterwegs/2 read a map|lost
+08b-unterwegs/4 blister|foot care
+08b-unterwegs/6 weather
+08b-unterwegs/7 thunderstorm|lightning
+08b-unterwegs/8 cross a river|cross a stream|river crossing
+08b-unterwegs/9 snakebite|snake bite|wild boar|snake|adder
+09-knoten/1 which knot|knot
+09-knoten/2 bowline|rescue loop
+09-knoten/3 figure eight
+09-knoten/4 clove hitch
+09-knoten/5 half hitch|round turn
+09-knoten/6 sheet bend|join two ropes|tie two ropes
+09-knoten/7 reef knot|square knot
+09-knoten/8 taut line|guy line
+09-knoten/9 prusik
+09-knoten/10 lashing
+10-garten/1 vegetable garden|start a garden|what to grow
+10-garten/2 crop rotation
+10-garten/3 sow*|planting|seedling
+10-garten/4 watering
+10-garten/5 pest|slug|aphid|blight
+10-garten/6 fruit tree|plant a tree
+10-garten/7 prun*
+10-garten/8 store potatoes|store vegetables|store apples|root cellar
+20-einwecken/3 can fruit|canning|water bath
+20-einwecken/4 can beans|can vegetables|can meat|canning meat|canning vegetables|canning beans|botulism
+20-einwecken/5 pressure cann
+20-einwecken/6 spoiled|bulging lid
+20-einwecken/7 sauerkraut|ferment
+20-einwecken/8 dry fruit|drying fruit|dehydrate food|dry mushrooms
+21-marmelade/2 jam|marmalade
+21-marmelade/4 jelly
+22-brot/1 bread|yeast
+22-brot/2 bread without an oven|dutch oven|bake in a pot
+22-brot/3 flatbread|flat bread
+22-brot/4 stick bread
+22-brot/5 sourdough
+23-herd-ofen/2 three stone
+23-herd-ofen/3 dakota|fire hole
+23-herd-ofen/4 rocket stove|outdoor stove
+23-herd-ofen/6 clay oven|pizza oven|earth oven|outdoor oven|cob oven
+23-herd-ofen/8 hay box|without fuel
+30-solar/2 solar panel|connect a panel|charge controller|photovolt
+30-solar/3 fuse|cable size
+30-solar/4 how big|battery size
+30-solar/6 lithium|lead battery
+40-heilpflanzen/1 willow bark
+40-heilpflanzen/2 chamomile
+40-heilpflanzen/3 thyme
+40-heilpflanzen/9 wild garlic|lily of the valley
+45-hausmittel/1 fever|calf wrap
+45-hausmittel/2 cough|honey
+45-hausmittel/3 runny nose|blocked nose|stuffy nose|a cold
+45-hausmittel/4 sore throat
+45-hausmittel/6 diarrh|vomit|rehydrat
+45-hausmittel/7 nausea|constipat|stomach ache|bloating|stomach pain
+45-hausmittel/8 headache|toothache|back pain|pain
+45-hausmittel/9 sunburn|mosquito|splinter
+45-hausmittel/10 cannot sleep|insomnia
+50-fallen/1 mice|mouse|rats
+50-fallen/3 box trap|live trap|trap
+50-fallen/4 snare
+50-fallen/5 fishing|catch fish
+50-fallen/6 gut an animal|game meat
+60-tiere/2 chicken coop|keep chickens|raise chickens
+60-tiere/3 feed chickens|lay eggs|eggs
+60-tiere/5 chicks|hatch
+60-tiere/6 rabbit
+60-tiere/7 goat
+60-tiere/9 hay

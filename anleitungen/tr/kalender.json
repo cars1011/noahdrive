@@ -1,0 +1,1024 @@
+{
+"gebiet": "",
+"hinweis": "Orta Avrupa için yaklaşık değerlerdir. Sert yerlerde her şey iki üç hafta geç. Dona duyarlı olanlar ancak mayıs ortasından sonra korumasız dışarı çıkar. Akdeniz ve Ege gibi daha sıcak iklimlerde tarihler farklıdır.",
+"quellen": "Tarihler ve aralıklar çoğunlukla Alman Federal Beslenme Merkezi'nin (BZfE) ekim tablosundan, DLR Rheinland-Pfalz ve Bavyera Bahçe Akademisi'nin yapraklarıyla tamamlandı. Bazı hasat zamanları yetişme süresinden hesaplandı. Armut, kiraz ve erik tarihleri ile bakım bilgilerinin bir kısmının kendi kaynağı yok, lütfen kendin kontrol et. Kaynaklar: [BZfE: Tabelle Aussaat und Pflanzzeiten](https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf), [DLR Rheinland-Pfalz: Gemüsearten für den Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf), [Bayerische Gartenakademie: Ideale Pflanzzeit](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_ideale_pflanzzeit.pdf), [Winterschnitt bei Apfelbäumen](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/winterschnitt_apfel_infoschrift_3164.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Obstanbau im Hausgarten](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Obstanbau-im-Hausgarten.pdf), [Gartenbauvereine Mecklenburg-Vorpommern: Sommerschnitt](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/Sommerschnitt.pdf), [Schnitt von Beerenobst](https://mv.gartenbauvereine.org/wp-content/uploads/2020/05/SchnittvonBeerenobst.pdf), [Verband Wohneigentum: Erfolgreicher Gemüseanbau](https://www.verband-wohneigentum.de/sg-rheinfelden/downloadmime/213261/4.01+Erfolgreicher+Gem%C3%BCseanbau.pdf)",
+"pflanzen": [
+{
+"name": "Karnabahar",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+8,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+23
+]
+],
+"ernten": [
+[
+18,
+33
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Bol su ve kompost. Baş beyaz kalsın diye yaprakları üstüne kır. Lahana kelebeğine karşı ağ."
+},
+{
+"name": "Brokoli",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+8,
+18
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+12,
+21
+]
+],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Başı çiçek açmadan kes. Sonra küçük başlar çıkar."
+},
+{
+"name": "Bodur fasulye",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+12,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "45 × 7 cm",
+"pflege": "Dona duyarlı. Ancak toprak ısınınca ek. Sık topla, daha uzun verir. Çiğ fasulye zehirlidir, hep pişir."
+},
+{
+"name": "Sırık fasulye",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+13,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+21,
+27
+]
+],
+"abstand": "80 × 80 cm, sırık başına 6 ila 8 tohum",
+"pflege": "Sırığı ekimden önce dik. Çiğ fasulye zehirlidir, hep pişir."
+},
+{
+"name": "Bezelye",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+7,
+16
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+14,
+24
+]
+],
+"abstand": "40 × 4 cm",
+"pflege": "Tırmanacak bir şey ver. Sıcakta az verir, bu yüzden erken ek."
+},
+{
+"name": "Salatalık",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+18,
+26
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Sıcak ve rüzgârsız. Düzenli sula, yoksa acılaşır. Acı salatalığı yeme."
+},
+{
+"name": "Patates",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+10,
+14
+]
+],
+"ernten": [
+[
+17,
+26
+]
+],
+"abstand": "60 × 30 cm",
+"pflege": "15 ila 20 cm olunca toprak çek. Saklamalık olanı yaprağı kuruyunca, ağustos ortasından itibaren hasat et. Sadece yumruları yenir."
+},
+{
+"name": "Alabaş",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+6,
+13
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+16
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Düzenli sula, yoksa çatlar."
+},
+{
+"name": "Bal kabağı",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+23,
+29
+]
+],
+"abstand": "150 × 150 cm",
+"pflege": "Bol kompost ve su. Sapı odunlaşınca olgundur. Dondan önce hasat et. Acı meyve zehirlidir."
+},
+{
+"name": "Yazlık pırasa",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+1,
+5
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+13
+]
+],
+"ernten": [
+[
+17,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Derin dik ve toprak çek, gövdesi uzun ve beyaz olur."
+},
+{
+"name": "Havuç",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+6,
+19
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+15,
+29
+]
+],
+"abstand": "25 × 4 cm, geççi olanlar 25 × 7 cm",
+"pflege": "İki üç haftada çimlenir, o zamana kadar nemli tut. Seyrelt. Havuç sineğine karşı ağ."
+},
+{
+"name": "Biber",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+20,
+26
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Çok sıcak ister, en iyisi sera veya güney duvarı."
+},
+{
+"name": "Yaban havucu",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+6,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+8
+]
+],
+"abstand": "35 × 20 cm",
+"pflege": "Taze tohum al. Don onu tatlılaştırır, toprakta kalabilir."
+},
+{
+"name": "Kırmızı turp",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+4,
+22
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+11,
+26
+]
+],
+"abstand": "10 × 5 cm",
+"pflege": "İki haftada bir bir sıra ek. Dört altı haftada hazır."
+},
+{
+"name": "Brüksel lahanası",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+7,
+10
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+11,
+15
+]
+],
+"ernten": [
+[
+27,
+5
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Aşağıdan yukarı hasat et. Dona dayanır."
+},
+{
+"name": "Kırmızı pancar",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+7,
+18
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+16,
+32
+]
+],
+"abstand": "30 × 10 cm",
+"pflege": "Hasatta yaralama, yoksa suyu akar. İyi saklanır."
+},
+{
+"name": "Kök kereviz",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+14,
+14
+]
+],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "40 × 40 cm",
+"pflege": "Sığ dik, bol su ve kompost. Sert dondan önce hasat et."
+},
+{
+"name": "Domates",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+15
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "60 × 60 cm",
+"pflege": "Yağmurdan koru. Koltukları al, bağla, dipten sula. Yeşil domates ve yaprağı zehirlidir."
+},
+{
+"name": "Beyaz lahana",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+2,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+17
+]
+],
+"ernten": [
+[
+18,
+32
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Bol kompost. Lahana kelebeğine karşı ağ. Geççi çeşitler iyi saklanır ve turşuya uygundur."
+},
+{
+"name": "Kıvırcık lahana (Milano)",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+3,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+6,
+14
+]
+],
+"ernten": [
+[
+15,
+8
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Geççi çeşitler dona dayanır ve tarhta kalır."
+},
+{
+"name": "Sakız kabağı",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+10,
+12
+]
+],
+"saeen": [
+[
+13,
+14
+]
+],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+20,
+29
+]
+],
+"abstand": "bitki başına 1 ila 2 m²",
+"pflege": "Küçükken hasat et, hep yenisi gelir. Acı meyve zehirlidir. Bir aileye iki bitki yeter."
+},
+{
+"name": "Tatlı mısır",
+"gruppe": "Sebze",
+"vorziehen": [
+[
+9,
+11
+]
+],
+"saeen": [
+[
+13,
+15
+]
+],
+"pflanzen": [
+[
+12,
+14
+]
+],
+"ernten": [
+[
+21,
+26
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Tek sıra değil blok halinde dik, yoksa iyi döllenmez."
+},
+{
+"name": "Tohumdan soğan",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+6,
+9
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "25 × 8 cm",
+"pflege": "Yabani otu temizle. Yaprağı yatınca hasat et ve iki hafta kurut."
+},
+{
+"name": "Arpacık soğan",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+6,
+11
+]
+],
+"ernten": [
+[
+18,
+23
+]
+],
+"abstand": "25 × 10 cm",
+"pflege": "Ucu görünecek kadar dik. Taze gübre verme."
+},
+{
+"name": "Siyah teke sakalı",
+"gruppe": "Sebze",
+"vorziehen": [],
+"saeen": [
+[
+6,
+8
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+32
+]
+],
+"abstand": "25 × 7 cm",
+"pflege": "Derin, gevşek toprak. Dikkatle çıkar, kolay kırılır."
+},
+{
+"name": "Çin lahanası",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [],
+"saeen": [
+[
+19,
+21
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+27,
+35
+]
+],
+"abstand": "40 × 35 cm",
+"pflege": "Ancak yazın ek, yoksa çiçeğe kalkar."
+},
+{
+"name": "Kuzu gevreği",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [],
+"saeen": [
+[
+20,
+24
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+30,
+8
+]
+],
+"abstand": "15 × 2 cm",
+"pflege": "Dona dayanır. Örtü kış hasadına yardım eder."
+},
+{
+"name": "Kara lahana (kıvırcık yapraklı)",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [
+[
+12,
+17
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+15,
+21
+]
+],
+"ernten": [
+[
+29,
+5
+]
+],
+"abstand": "50 × 50 cm",
+"pflege": "Soğuğa çok dayanıklı ve besleyici. Alt yaprakları hasat et."
+},
+{
+"name": "Marul",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [
+[
+6,
+20
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+9,
+23
+]
+],
+"ernten": [
+[
+14,
+29
+]
+],
+"abstand": "30 × 25 cm",
+"pflege": "Sığ dik. İki haftada bir yenisini dik, hep taze olur."
+},
+{
+"name": "Pazı",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [],
+"saeen": [
+[
+10,
+14
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+18,
+29
+]
+],
+"abstand": "40 × 30 cm",
+"pflege": "Dış yaprakları al, göbeğini bırak."
+},
+{
+"name": "İlkbahar ıspanağı",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [],
+"saeen": [
+[
+6,
+11
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+17
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Uzun günlerde çiçeğe kalkar, çabuk hasat et."
+},
+{
+"name": "Sonbahar ıspanağı",
+"gruppe": "Salata ve yapraklı",
+"vorziehen": [],
+"saeen": [
+[
+21,
+25
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+26,
+29
+]
+],
+"abstand": "15 × 10 cm",
+"pflege": "Patates veya fasulyeden sonra iyi gider."
+},
+{
+"name": "Fesleğen",
+"gruppe": "Otlar",
+"vorziehen": [
+[
+6,
+11
+]
+],
+"saeen": [],
+"pflanzen": [
+[
+13,
+14
+]
+],
+"ernten": [
+[
+15,
+26
+]
+],
+"abstand": "25 × 25 cm",
+"pflege": "Soğuğa çok duyarlı. Sürgün uçlarını al."
+},
+{
+"name": "Frenk soğanı",
+"gruppe": "Otlar",
+"vorziehen": [],
+"saeen": [
+[
+9,
+11
+],
+[
+21,
+23
+]
+],
+"pflanzen": [],
+"ernten": [
+[
+12,
+32
+]
+],
+"abstand": "25 × 20 cm",
+"pflege": "Uzun yıllar yaşar. Sık kes."
+},
+{
+"name": "Kekik",
+"gruppe": "Otlar",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+9,
+14
+],
+[
+24,
+29
+]
+],
+"ernten": [
+[
+12,
+23
+]
+],
+"abstand": "20 × 20 cm",
+"pflege": "Kuru ve güneşli. Neredeyse gübre istemez."
+},
+{
+"name": "Elma",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "300 × 130 cm ila 500 × 500 cm, anaca göre",
+"pflege": "Kışın, ocaktan marta kadar buda. Yakında başka çeşit ister. Çevirince kolay kopuyorsa olgundur."
+},
+{
+"name": "Armut",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+10
+]
+],
+"ernten": [
+[
+21,
+29
+]
+],
+"abstand": "elmaya benzer",
+"pflege": "Kışın buda. Başka çeşit ister. Birçok çeşit sert toplanır ve sonra olgunlaşır."
+},
+{
+"name": "Kiraz",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "büyük ağaç, 5 m ve üstü",
+"pflege": "Hasattan sonra buda. Çoğunlukla başka çeşit ister. Kuşlara karşı ağ."
+},
+{
+"name": "Mürdüm eriği",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+26,
+33
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+22,
+26
+]
+],
+"abstand": "yaklaşık 4 ila 5 m",
+"pflege": "Hasattan sonra seyrelt. Sapın yanındaki kabuk hafif buruşunca olgundur."
+},
+{
+"name": "Çilek",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+18,
+23
+]
+],
+"ernten": [
+[
+15,
+20
+]
+],
+"abstand": "90 × 30 cm",
+"pflege": "Altına saman koy. Kolları kes veya yeni bitki olarak kullan. Üç yıl sonra yenile."
+},
+{
+"name": "Yaz ahududusu",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+12,
+17
+]
+],
+"ernten": [
+[
+16,
+20
+]
+],
+"abstand": "150 × 40 cm",
+"pflege": "Hasattan sonra meyve vermiş çubukları dipten kes."
+},
+{
+"name": "Sonbahar ahududusu",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+21,
+30
+]
+],
+"abstand": "200 × 40 cm",
+"pflege": "Kışın bütün çubukları dipten kes."
+},
+{
+"name": "Frenk üzümü",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+],
+[
+6,
+8
+]
+],
+"ernten": [
+[
+18,
+22
+]
+],
+"abstand": "150 × 100 cm",
+"pflege": "Hasattan sonra en yaşlı sürgünleri dipten al."
+},
+{
+"name": "Bektaşi üzümü",
+"gruppe": "Meyve ve üzümsüler",
+"vorziehen": [],
+"saeen": [],
+"pflanzen": [
+[
+27,
+32
+]
+],
+"ernten": [
+[
+17,
+20
+]
+],
+"abstand": "150 × 200 cm",
+"pflege": "Hava geçsin diye seyrelt, küllemeyi önler."
+}
+]
+}

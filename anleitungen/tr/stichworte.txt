@@ -1,0 +1,131 @@
+01-erste-hilfe/1 ilk yardım*|acil numara|kaza geçir
+01-erste-hilfe/2 kendinden geçti|bilinci kapalı|bilincini kaybet|bayıl|baygın|tepki vermiyor
+01-erste-hilfe/3 yan yatış|koma pozisyonu|baygın
+01-erste-hilfe/4 kalp masajı|nefes almıyor|nefesi durdu|kalbi durdu|kalp durması|suni teneffüs|defibril|canlandır
+01-erste-hilfe/5 bebek nefes almıyor|bebeğe kalp masajı|çocuk nefes almıyor|bebekte kalp masajı
+01-erste-hilfe/6 boğazına|boğuluyor|boğazında kaldı|heimlich|nefes borusu
+01-erste-hilfe/7 kan+durdur|kan kaybı|kan akıyor|kanama|kanıyor|basınçlı sargı|derin yara
+01-erste-hilfe/8 turnike
+01-erste-hilfe/9 şok*
+01-erste-hilfe/10 göğüs+ağrı|göğsüm ağrıyor|göğsü+ağrı|nefes alamıyor|kalp krizi|göğüs ağrısı|göğsü ağrıyor|astım|nefes darlığı
+01-erste-hilfe/11 inme|felç|beyin kanaması
+01-erste-hilfe/12 alerji|anafila|arı soktu|arı sokması|böcek sokması
+01-erste-hilfe/13 yanık|haşlan|yandı
+01-erste-hilfe/14 kırdı|kırıldı|kırık|kırıldı|çıkık|burkul|kırılmış
+01-erste-hilfe/15 başını çarp|beyin sarsıntısı|kafa travması|karın yaralanması|göğüs yaralanması
+01-erste-hilfe/16 kopmuş|koptu|kopan|diş düştü|dişi kırıldı|saplan
+01-erste-hilfe/17 burun kanaması|burnu kanıyor|burnum kanıyor|kene*|tetanos|küçük yara|yara temizle
+01-erste-hilfe/18 sıcak çarpması|güneş çarpması
+01-erste-hilfe/19 hipotermi|donma tehlikesi|soğuk ısırması|donmuş|üşüdü
+01-erste-hilfe/20 zehirlen|zehir|çamaşır suyu|kimyasal yanık
+01-erste-hilfe/21 elektrik çarp
+01-erste-hilfe/22 nöbet|sara|epilep|şeker hastası|kan şekeri|şekeri düştü|sepsis|kan zehirlenmesi
+02-rettung/2 kurtarma tutuşu|çekip çıkar
+02-rettung/4 kask*
+02-rettung/5 yaralıyı taşı|yaralı taşıma|insan taşı
+02-rettung/7 sedye
+02-rettung/8 taşınır|yaralı nakli
+02-rettung/10 suda boğul|denizde boğul|boğulan
+02-rettung/11 buza düş|buz kırıldı|buzdan kurtar
+03-notgepaeck/3 acil çanta|deprem çantası|afet çantası|sırt çantası
+03-notgepaeck/7 tahliye
+04-gefahren/1 siren
+04-gefahren/2 radyasyon|radyoaktif|nükleer|kimyasal saldırı|gaz kaçağı|bomba|patlama
+04-gefahren/3 elektrik kesintisi|elektrik kesil|elektrik yok|elektrikler kes
+04-gefahren/4 ısıtma|kalorifer
+04-gefahren/5 karbonmonoksit|soba zehir
+04-gefahren/6 yanan yağ|yağ yangını|yağ yanıyor|yağ alev|yangın|duman
+04-gefahren/7 sel bas|su baskını|şiddetli yağmur|sel
+04-gefahren/8 deprem|fırtına|kasırga
+04-gefahren/9 enkaz|göçük
+04-gefahren/10 tuvalet
+04-gefahren/11 hijyen|el yıka|ellerini yıka
+04-gefahren/12 korku|panik|kaygı
+05-wasser/1 ne kadar su|su depola|su sakla|su stok
+05-wasser/2 içme suyu|içilebilir|içilir|nehir suyu|yağmur suyu|kuyu suyu|su kaynat|suyu arıt
+05-wasser/3 su filtresi|suyu süz|kaynatmadan|sodis
+05-wasser/4 susuz kal|susuzluk
+06-notsignale/2 imdat
+06-notsignale/3 sos
+06-notsignale/4 ayna
+06-notsignale/6 uçağa işaret|uçak*
+06-notsignale/7 helikopter
+07-feuer-unterschlupf/1 yakacak odun|odun topla
+07-feuer-unterschlupf/2 ateş yak|kamp ateşi|kibritsiz|kibrit olmadan
+07-feuer-unterschlupf/5 branda
+07-feuer-unterschlupf/6 barınak|sığınak yap
+07-feuer-unterschlupf/8 kar mağarası
+08-orientierung/2 kuzeyi bul|yön bul|pusula|yönümü|hangi yön
+08-orientierung/3 kol saati
+08-orientierung/4 kutup yıldızı
+08-orientierung/5 güney haçı
+08-orientierung/8 saat kaç|saati bul|saati nasıl|saat olmadan|güneş saati
+08-orientierung/10 yıldız saati|gece saat
+08b-unterwegs/1 uzun yürü|yürüyüş
+08b-unterwegs/2 harita|kayboldu
+08b-unterwegs/4 su topla|ayağım
+08b-unterwegs/6 hava tahmini|bulut
+08b-unterwegs/7 yıldırım|gök gürültü|şimşek
+08b-unterwegs/8 nehir geç|nehirden geç|dereyi geç
+08b-unterwegs/9 yılan|yaban domuzu|engerek
+09-knoten/1 düğüm|hangi düğüm
+09-knoten/2 izbarço
+09-knoten/3 sekiz düğümü
+09-knoten/4 kazık bağı
+09-knoten/6 iki ipi|ıskota
+09-knoten/7 camadan
+09-knoten/8 gerdirme
+09-knoten/9 prusik
+09-knoten/10 kare bağlama
+10-garten/1 sebze bahçesi|ne yetiştir
+10-garten/2 ekim nöbeti
+10-garten/3 tohum ek|ekim|fide*|nasıl ekilir
+10-garten/4 sulama|sulamalı
+10-garten/5 salyangoz|yaprak biti|mildiyö|zararlı
+10-garten/6 meyve ağacı|ağaç dik
+10-garten/7 buda*
+10-garten/8 patates sakla|patatesi sakla|elma sakla|hasadı sakla
+20-einwecken/3 konserve|kavanoz
+20-einwecken/4 et konservesi|sebze konservesi|fasulye konservesi|botulizm
+20-einwecken/5 basınçlı kazan|düdüklü
+20-einwecken/6 bombeli kapak|kapağı şiş|bozulmuş
+20-einwecken/7 lahana turşusu|turşu
+20-einwecken/8 meyve kurut|kurutulur
+21-marmelade/2 reçel|marmelat
+21-marmelade/4 jöle
+22-brot/1 ekmek|maya*
+22-brot/2 fırınsız ekmek|tencerede ekmek
+22-brot/3 yassı ekmek|yufka|bazlama
+22-brot/5 ekşi maya
+23-herd-ofen/3 çukurda ateş
+23-herd-ofen/4 roket ocak|ocak yap
+23-herd-ofen/6 kil fırın|taş fırın|odun fırını
+23-herd-ofen/8 pişirme sandığı
+30-solar/2 güneş paneli|güneş enerjisi|şarj regülatörü|solar
+30-solar/3 sigorta|kablo kesiti
+30-solar/6 lityum
+40-heilpflanzen/1 söğüt kabuğu
+40-heilpflanzen/2 papatya
+40-heilpflanzen/3 kekik
+40-heilpflanzen/5 adaçayı
+40-heilpflanzen/9 ayı sarımsağı
+45-hausmittel/1 ateşi var|ateşim var|yüksek ateş|ateş düşür|ateşi nasıl düş
+45-hausmittel/2 öksür|bal|balgam
+45-hausmittel/3 nezle|burun tıkan|soğuk algın|grip
+45-hausmittel/4 boğaz ağrısı|boğazım ağrıyor
+45-hausmittel/6 ishal|kus*
+45-hausmittel/7 bulantı|kabız|karın ağrısı|karnım ağrıyor|mide
+45-hausmittel/8 baş ağrısı|başım ağrıyor|diş ağrısı|dişim ağrıyor|sırt ağrısı|bel ağrısı
+45-hausmittel/9 güneş yanığı|sivrisinek|kıymık
+45-hausmittel/10 uykusuz|uyuyamıyorum
+50-fallen/1 fare*|sıçan
+50-fallen/3 tuzak
+50-fallen/4 ilmek
+50-fallen/5 balık tut|balık
+50-fallen/6 av eti
+60-tiere/2 kümes|tavuk
+60-tiere/3 yumurta
+60-tiere/5 civciv|kuluçka
+60-tiere/6 tavşan
+60-tiere/7 keçi*
+60-tiere/9 kuru ot

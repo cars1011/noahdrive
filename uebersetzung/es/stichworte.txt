@@ -1,0 +1,130 @@
+01-erste-hilfe/1 primeros auxilios|llamada de emergencia|accidente
+01-erste-hilfe/2 perdio el conocimiento|sin conocimiento|inconsciente|desmay|no reacciona|no responde|comprobar la respiracion
+01-erste-hilfe/3 posicion de recuperacion|posicion lateral|inconsciente
+01-erste-hilfe/4 reanima|rcp|no respira|dejo de respirar|paro cardiaco|desfibrilador|masaje cardiaco
+01-erste-hilfe/5 bebe no respira|nino no respira|rcp en bebe|rcp bebe|reanimar a un bebe
+01-erste-hilfe/6 atragant|asfixia|se ahoga con|heimlich
+01-erste-hilfe/7 parar+sangre|hemorragia|sangra|sangrado|vendaje compresivo|herida profunda|sangre
+01-erste-hilfe/8 torniquete
+01-erste-hilfe/9 estado de shock|shock
+01-erste-hilfe/10 duele+pecho|no puede respirar bien|infarto|dolor en el pecho|dolor de pecho|asma|falta de aire
+01-erste-hilfe/11 ictus|derrame cerebral|apoplejia
+01-erste-hilfe/12 alergi|anafila|picadura|avispa|abeja
+01-erste-hilfe/13 quemadura|quemado|quemo|escald
+01-erste-hilfe/14 rompio+pierna|rompio+brazo|roto+pierna|roto+brazo|roto+hueso|rompio+hueso|rompio+tobillo|fractura|hueso roto|brazo roto|pierna rota|esguince|luxacion|torcedura
+01-erste-hilfe/15 golpe en la cabeza|conmocion|herida en el vientre|herida en el pecho
+01-erste-hilfe/16 amputa|dedo cortado|diente roto|objeto clavado
+01-erste-hilfe/17 sangra la nariz|hemorragia nasal|sangrado de nariz|garrapata|tetanos|herida pequena|limpiar una herida
+01-erste-hilfe/18 golpe de calor|insolacion
+01-erste-hilfe/19 hipotermia|congelacion|congelado
+01-erste-hilfe/20 intoxica|envenena|veneno|lejia|quemadura quimica
+01-erste-hilfe/21 descarga electrica|electrocut|accidente electrico
+01-erste-hilfe/22 convulsion|epilep|diabet|bajada de azucar|hipogluc|sepsis
+02-rettung/2 agarre de rescate|sacar a alguien
+02-rettung/4 casco
+02-rettung/5 llevar a una persona|cargar a una persona
+02-rettung/7 camilla
+02-rettung/8 trasladar|transportar|traslado de
+02-rettung/10 se ahoga en el agua|ahogamiento|ahogando|ahogarse
+02-rettung/11 rescate en el hielo|cae en el hielo|roto el hielo
+03-notgepaeck/3 mochila de emergencia|mochila|kit de emergencia|que llevar
+03-notgepaeck/7 evacua
+04-gefahren/1 sirena
+04-gefahren/2 radiacion|radiactiv|nuclear|quimico|fuga de gas|bombarde|explosion|bomba
+04-gefahren/3 apagon|corte de luz|sin luz|sin electricidad
+04-gefahren/4 calefaccion
+04-gefahren/5 monoxido
+04-gefahren/6 aceite ardiendo|fuego de aceite|incendio|humo|apagar un fuego|apagar el fuego en
+04-gefahren/7 inundacion|lluvia fuerte
+04-gefahren/8 terremoto|sismo|huracan|vendaval
+04-gefahren/9 escombros|sepultad
+04-gefahren/10 inodoro|bano sin agua|retrete
+04-gefahren/11 higiene|lavarse las manos|lavar las manos
+04-gefahren/12 miedo|panico|ansiedad
+05-wasser/1 cuanta agua|guardar agua|almacenar agua|reserva de agua
+05-wasser/2 potabl|agua de rio|agua de lluvia|agua de pozo|hervir agua|purificar
+05-wasser/3 filtro de agua|filtrar agua|sin hervir|sodis
+05-wasser/4 deshidrata
+06-notsignale/2 senal de socorro|senales de socorro|pedir auxilio
+06-notsignale/3 sos
+06-notsignale/4 espejo
+06-notsignale/6 senales para aviones|avion
+06-notsignale/7 helicoptero
+07-feuer-unterschlupf/1 lena|yesca
+07-feuer-unterschlupf/2 hacer fuego|hago fuego|encender fuego|enciendo un fuego|encender un fuego|hoguera|sin cerillas
+07-feuer-unterschlupf/5 lona
+07-feuer-unterschlupf/6 refugio|cabana
+07-feuer-unterschlupf/8 cueva de nieve
+08-orientierung/2 encontrar el norte|encuentro el norte|orientar|brujula|puntos cardinales|direccion
+08-orientierung/3 con el reloj
+08-orientierung/4 estrella polar
+08-orientierung/5 cruz del sur
+08-orientierung/8 que hora es|saber la hora|sin reloj|reloj de sol
+08-orientierung/10 hora de noche|reloj de estrellas
+08b-unterwegs/1 caminar mucho|andar lejos|caminata
+08b-unterwegs/2 leer un mapa|perdido
+08b-unterwegs/4 ampolla
+08b-unterwegs/6 el tiempo que hara|nubes
+08b-unterwegs/7 tormenta|rayo
+08b-unterwegs/8 cruzar un rio
+08b-unterwegs/9 serpiente|vibora|jabali
+09-knoten/1 que nudo|nudo
+09-knoten/2 as de guia
+09-knoten/3 nudo de ocho
+09-knoten/4 ballestrinque
+09-knoten/6 unir dos cuerdas|vuelta de escota
+09-knoten/7 nudo llano
+09-knoten/8 nudo tensor
+09-knoten/9 prusik
+09-knoten/10 amarre
+10-garten/1 huerto|que cultivar
+10-garten/2 rotacion
+10-garten/3 sembrar|siembro|plantar
+10-garten/4 regar|riego
+10-garten/5 plaga|babosa|pulgon|mildiu
+10-garten/6 frutal|plantar un arbol
+10-garten/7 podar|podo un|poda
+10-garten/8 guardar patatas|guardar la cosecha|conservar manzanas
+20-einwecken/3 conservas de fruta|hacer conservas|conservar fruta
+20-einwecken/4 conservas de carne|conservas de verdura|conservar judias|conservas de judias|botulismo
+20-einwecken/5 conservar a presion|olla a presion
+20-einwecken/6 tapa abombada|estropead
+20-einwecken/7 chucrut|ferment
+20-einwecken/8 secar fruta|deshidratar
+21-marmelade/2 mermelada
+21-marmelade/4 jalea
+22-brot/1 pan|levadura
+22-brot/2 pan sin horno|pan en olla
+22-brot/3 pan plano|tortas
+22-brot/5 masa madre
+23-herd-ofen/3 fuego en un hoyo
+23-herd-ofen/4 estufa cohete|cocina al aire libre
+23-herd-ofen/6 horno de barro|horno de lena|horno exterior
+23-herd-ofen/8 caja de coccion
+30-solar/2 placa solar|panel solar|regulador de carga|fotovolta
+30-solar/3 fusible|seccion del cable
+30-solar/6 litio
+40-heilpflanzen/1 corteza de sauce
+40-heilpflanzen/2 manzanilla
+40-heilpflanzen/3 tomillo
+40-heilpflanzen/9 ajo de oso
+45-hausmittel/1 fiebre
+45-hausmittel/2 tos|miel
+45-hausmittel/3 resfriado|nariz tapada|mocos
+45-hausmittel/4 dolor de garganta|garganta
+45-hausmittel/6 diarrea|vomit
+45-hausmittel/7 nauseas|estrenimiento|dolor de estomago|dolor de barriga|gases
+45-hausmittel/8 dolor de cabeza|dolor de muelas|dolor de espalda
+45-hausmittel/9 quemadura del sol|mosquito|astilla
+45-hausmittel/10 insomnio|no puedo dormir
+50-fallen/1 raton|ratones|ratas
+50-fallen/3 trampa
+50-fallen/4 lazos
+50-fallen/5 pescar|peces
+50-fallen/6 carne de caza|destripar
+60-tiere/2 gallinero|gallinas|criar gallinas
+60-tiere/3 huevos|comida para gallinas
+60-tiere/5 pollitos|incuba
+60-tiere/6 conejo
+60-tiere/7 cabra
+60-tiere/9 heno
