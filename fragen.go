@@ -17,6 +17,7 @@ type frage struct {
 	ID           string          `json:"id"`
 	Frage        string          `json:"frage"`
 	Fruehere     string          `json:"fruehere"`
+	Sprache      string          `json:"sprache"`
 	Nachschlagen bool            `json:"nachschlagen"`
 	Text         string          `json:"text"`
 	Stand        string          `json:"stand"`
@@ -69,7 +70,7 @@ func (a *App) hAsk(w http.ResponseWriter, r *http.Request) {
 	}
 	b := make([]byte, 12)
 	rand.Read(b)
-	x := &frage{ID: hex.EncodeToString(b), Frage: clip(in.Frage, 2000), Fruehere: clip(in.Fruehere, 300), Nachschlagen: in.Nachschlagen, Stand: "Wartet auf den Rechner …", Quellen: json.RawMessage("[]"), zeit: time.Now()}
+	x := &frage{ID: hex.EncodeToString(b), Frage: clip(in.Frage, 2000), Fruehere: clip(in.Fruehere, 300), Nachschlagen: in.Nachschlagen, Sprache: clip(in.Sprache, 10), Quellen: json.RawMessage("[]"), zeit: time.Now()}
 	f.all = append(f.all, x)
 	select {
 	case f.neu <- struct{}{}:

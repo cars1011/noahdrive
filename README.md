@@ -19,7 +19,7 @@ Wissen, wenn das Netz weg ist: NoahDrive macht aus einem USB-Stick eine Offline-
 
 - **Nachschlagewerke:** Wikipedia, medizinisches Wissen und weitere Archive von Kiwix, die du im Programm auswählst und lädst
 - **20 Ratgeber mit Zeichnungen:** Erste Hilfe, Rettung, Notgepäck, Wasser, Feuer, Orientierung, Knoten, Einwecken, Brot, Garten, Solarstrom und mehr, dazu ein Aussaat- und Erntekalender. Es gibt sie auf Deutsch, Englisch, Spanisch, Französisch, Türkisch, Ukrainisch, Arabisch, Hindi und Chinesisch.
-- **KI-Assistent im Browser:** läuft auf deinem Rechner, ohne Cloud und ohne API, und zeigt die Quellen zu seinen Antworten
+- **KI-Assistent im Browser:** läuft auf deinem Rechner, ohne Cloud und ohne API, zeigt die Quellen zu seinen Antworten und antwortet in der Sprache der Frage (dieselben neun Sprachen)
 - **Karten** auf Basis von OpenStreetMap
 - **Handbücher:** US Army Survival Manual (gekürzte Fassung) und der FEMA-Leitfaden „Are You Ready?“
 - **Linux:** Images laden, auf einen zweiten Stick schreiben und Paketquellen für die Installation ohne Internet mitnehmen
@@ -39,9 +39,9 @@ Wissen, wenn das Netz weg ist: NoahDrive macht aus einem USB-Stick eine Offline-
 ## Wichtig zu wissen
 
 - Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft. Der Kalender gilt nur für Mitteleuropa.
-- Die Menüs außerhalb der Ratgeber gibt es bisher nur auf Deutsch.
+- Die Menüs außerhalb von Ratgebern und Assistent gibt es bisher nur auf Deutsch.
 - Getestet ist NoahDrive bisher nur unter Linux. Berichte zu Windows und macOS sind willkommen.
-- Die KI macht Fehler. Prüfe bei Medizin und Gefahr immer die Quelle.
+- Die KI macht Fehler. Ohne passendes Archiv erfindet sie auch Dinge. Prüfe bei Medizin und Gefahr immer die Quelle.
 - Jeder im selben WLAN kann alles auf dem Stick lesen. In fremden Netzen schaltest du die Freigabe unter „Stick“ aus.
 - Der Linux-Bereich löscht den Zielstick vollständig.
 
@@ -58,7 +58,7 @@ Das fertige Paket liegt danach in `dist/NoahDrive`.
 
 ## Lizenz und Quellen
 
-Die Quellen der Ratgeber stehen in [QUELLEN.md](QUELLEN.md). Die Lizenz von NoahDrive steht in der Datei `LICENSE`. Gibt es sie nicht, gilt das normale Urheberrecht. Für Fremdes gelten eigene Bedingungen:
+Die Quellen der Ratgeber stehen in [QUELLEN.md](QUELLEN.md). NoahDrive steht unter der GPL 3, siehe `LICENSE`. Für Fremdes gelten eigene Bedingungen:
 
 - Lizenzen der enthaltenen Bibliotheken liegen in `lizenzen/`. Das fertige Paket enthält zusätzlich die der Go-Module.
 - Die beiden Handbücher in `handbuecher/` sind Werke von US-Behörden und nicht Teil der NoahDrive-Lizenz.
@@ -89,7 +89,7 @@ Knowledge for when the network is gone: NoahDrive turns a USB stick into an offl
 
 - **Reference works:** Wikipedia, medical knowledge and other Kiwix archives that you pick and download inside the program
 - **20 illustrated guides:** first aid, rescue, emergency bag, water, fire, finding your way, knots, canning, bread, gardening, solar power and more, plus a sowing and harvest calendar. They come in German, English, Spanish, French, Turkish, Ukrainian, Arabic, Hindi and Chinese.
-- **AI assistant in the browser:** runs on your computer with no cloud and no API, and shows the sources for its answers
+- **AI assistant in the browser:** runs on your computer with no cloud and no API, shows the sources for its answers and replies in the language of the question (the same nine languages)
 - **Maps** based on OpenStreetMap
 - **Manuals:** US Army Survival Manual (abridged) and the FEMA guide "Are You Ready?"
 - **Linux:** download images, write them to a second stick, and take package repositories along for installing without internet
@@ -109,9 +109,9 @@ Knowledge for when the network is gone: NoahDrive turns a USB stick into an offl
 ## Good to know
 
 - The translations were made by machine and have not been checked by native speakers. The calendar applies to Central Europe only.
-- Menus outside the guides are in German only for now.
+- Menus outside the guides and the assistant are in German only for now.
 - NoahDrive has only been tested on Linux so far. Reports from Windows and macOS are welcome.
-- The AI makes mistakes. For medical or dangerous matters, always check the source.
+- The AI makes mistakes. Without a matching archive it also makes things up. For medical or dangerous matters, always check the source.
 - Anyone on the same Wi-Fi can read everything on the stick. On networks you don't trust, turn sharing off under "Stick".
 - The Linux section completely erases the target stick.
 
@@ -128,7 +128,7 @@ The finished package ends up in `dist/NoahDrive`.
 
 ## License and sources
 
-The sources of the guides are listed in [QUELLEN.md](QUELLEN.md#english). NoahDrive's license is in the `LICENSE` file. If there is none, standard copyright applies. Third-party material has its own terms:
+The sources of the guides are listed in [QUELLEN.md](QUELLEN.md#english). NoahDrive is licensed under the GPL 3, see `LICENSE`. Third-party material has its own terms:
 
 - Licenses of the bundled libraries are in `lizenzen/`. The finished package also contains those of the Go modules.
 - The two manuals in `handbuecher/` are works of US government agencies and are not covered by NoahDrive's license.

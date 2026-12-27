@@ -337,3 +337,22 @@ fr|01-erste-hilfe/14|Il s'est cassé la jambe
 tr|01-erste-hilfe/14|Bacağı kırıldı
 uk|01-erste-hilfe/14|Він зламав ногу
 `
+
+func TestFrageWoerter(t *testing.T) {
+	for _, x := range [][3]string{{"en", "Who was Alexander von Humboldt?", "alexander humboldt"}, {"de", "Was war die Pest?", "pest"}, {"hi", "महात्मा गांधी कौन थे?", "महात्मा गांधी"}, {"tr", "Atatürk kimdir?", "atatuerk"}, {"es", "¿Quién fue Simón Bolívar?", "simon bolivar"},
+		{"fr", "Qu'est-ce qu'un volcan ?", "volcan"}, {"uk", "Хто такий Тарас Шевченко?", "тарас шевченко"}, {"ar", "ما هو البركان؟", "البركان"}, {"zh", "孔子是谁？", "孔子"}, {"zh", "圣雄甘地是谁？", "圣雄甘地 圣雄 雄甘 甘地"}} {
+		if got := strings.Join(frageWoerter(x[1], x[0]), " "); got != x[2] {
+			t.Errorf("%s: %q statt %q", x[1], got, x[2])
+		}
+		if s := frageSprache(x[1], ""); s != x[0] || !erklaerfrage.MatchString(fold(x[1])) {
+			t.Errorf("%s: Sprache %s oder nicht als Erklärfrage erkannt", x[1], s)
+		}
+	}
+	// Zu einer Person gehören keine Abschnitte über Knoten.
+	a := &App{anleitungen: t.TempDir(), archive: t.TempDir(), dateien: t.TempDir(), index: t.TempDir()}
+	for _, f := range []string{"महात्मा गांधी कौन थे?", "Wer war Alexander von Humboldt?", "Wer war Robert Koch?", "Atatürk kimdir?", "من هو صلاح الدين الأيوبي؟", "孔子是谁？"} {
+		if ps := a.lookup(f, "", nil, 3800); len(ps) > 0 {
+			t.Errorf("%s: %s", f, ps[0].Titel)
+		}
+	}
+}

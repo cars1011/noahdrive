@@ -2,6 +2,7 @@ package main
 
 import (
 	"cmp"
+	"regexp"
 	"slices"
 	"strings"
 	"unicode"
@@ -15,11 +16,64 @@ import (
 // Das ist einfach genug, um es zu prüfen, und zeigt nie eine erfundene Antwort.
 
 var spracheWoerter = map[string][]string{
-	"de": {"der", "die", "das", "und", "ist", "wie", "was", "ich", "ein", "eine", "einen", "einem", "mit", "bei", "tun", "fuer", "gegen", "man", "wann", "nicht", "zu"},
-	"en": {"the", "and", "of", "to", "is", "how", "what", "do", "does", "with", "for", "my", "when", "can", "not", "a", "are", "without", "he", "she", "her", "his", "has", "i", "it", "someone", "there"},
+	"de": {"der", "die", "das", "und", "ist", "wie", "was", "ich", "ein", "eine", "einen", "einem", "mit", "bei", "tun", "fuer", "gegen", "man", "wann", "nicht", "zu", "wer", "war", "warum", "wo", "welche"},
+	"en": {"the", "and", "of", "to", "is", "how", "what", "do", "does", "with", "for", "my", "when", "can", "not", "a", "are", "without", "he", "she", "her", "his", "has", "i", "it", "someone", "there", "who", "was", "were", "where", "why", "which", "in", "by"},
 	"es": {"el", "la", "los", "las", "que", "como", "una", "un", "para", "con", "si", "por", "mi", "cuando", "es", "hacer", "hago", "sin", "de", "del", "se"},
 	"fr": {"le", "la", "les", "que", "comment", "une", "un", "pour", "avec", "si", "mon", "ma", "quand", "est", "faire", "je", "sans", "de", "des", "du", "en", "cas", "faut", "il", "elle", "a", "mal", "au"},
-	"tr": {"ne", "nasil", "icin", "bir", "ve", "ile", "mi", "mu", "yapmaliyim", "yapilir", "nedir", "zaman", "var", "olmadan", "durumunda", "yaparim", "gerekir"},
+	"tr": {"ne", "nasil", "icin", "bir", "ve", "ile", "mi", "mu", "yapmaliyim", "yapilir", "nedir", "zaman", "var", "olmadan", "durumunda", "yaparim", "gerekir", "kim", "kimdir", "kimdi", "hangi", "neden", "nerede"},
+}
+
+// Füllwörter, die nichts über das Thema sagen. Sie gelten nur in ihrer Sprache: "hay" ist auf
+// Spanisch "es gibt", auf Englisch Heu. Deutsch, Englisch und Hindi stehen zum Teil schon in stop.
+var fuellwoerter = func() map[string]map[string]bool {
+	out := map[string]map[string]bool{}
+	for s, liste := range map[string]string{
+		"de": `lange sich haelt halten`,
+		"en": `long time`,
+		"es": `el la los las lo un una unos unas que quien quienes como cual cuales cuando cuanto cuanta cuantos cuantas donde porque por para con sin de del al en es son era eran fue fueron ser esta estan hay si no se me te mi mis tu tus su sus y o hacer hago hace hacen puedo puede debo tengo tiene significa explica explicame sobre entre muy mas`,
+		"fr": `le la les un une des du de que qui quoi quel quelle quels quelles comment combien quand ou pourquoi pour avec sans dans sur est sont etait etaient fut etre ce cette ces cela se si ne pas je tu il elle on nous vous ils elles mon ma mes ton ta tes son sa ses et au aux en faire fait fais faut peut puis dois signifie explique expliquez moi entre plus tres`,
+		"tr": `ne nasil neden nicin niye nerede nereye nereden hangi hangisi kim kimdir kimdi kac kadar bir bu su o ve ile icin mi mi mu mudur midir da de ki var yok nedir ne zaman oldu olur olan olarak yapmaliyim yapilir yaparim yapar gerekir gerek ben benim bana sen anlat acikla hakkinda en cok daha`,
+		"uk": `що хто як який яка яке які коли де куди звідки чому навіщо скільки чи і й та а але або у в на з із зі до від для про при без під над за по не є був була було були бути це цей ця ці той та те ті мій моя моє мені мене я ти він вона воно вони ми ви робити зробити можна треба потрібно такий така таке такі поясни розкажи дуже`,
+		"ar": `ما ماذا من هو هي هم كيف متى أين لماذا كم أي هل في على إلى عن مع بلا دون بدون كان كانت هذا هذه ذلك تلك التي الذي و أو أن إن إذا لا لم لن قد كل بين بعد قبل عند أنا لي يمكن يمكنني يجب أفعل اشرح`,
+		"hi": `कौन था थे थी हूँ हैं है हो हुआ हुई हुए किस किसे किसने किसका किसकी क्या कहा कहां जब तब जो वह वे यह ये इस उस इन उन ने को से में पर का के की और या एक भी ही तो नहीं मत लिए साथ बारे बताओ बताइए बताएं समझाओ करना करते करता करती करें किया गया गई जाता जाती जाते चाहिए सकता सकते सकती मैं मुझे हम आप अपने बहुत क्यों कैसे कैसा कितने कितना कब`,
+	} {
+		out[s] = map[string]bool{}
+		for _, w := range strings.Fields(liste) {
+			out[s][schlicht(w)] = true
+		}
+	}
+	return out
+}()
+
+// Chinesisch trennt keine Wörter. An diesen Fragewörtern lässt sich die Frage dennoch zerlegen.
+var chinesischeFueller = regexp.MustCompile(`为什么|是什么|什么|怎么办|怎么样|怎么|怎样|如何|哪里|哪儿|哪些|哪个|多少|多久|多长|几个|可以|能不能|需要|应该|告诉我|请问|解释|介绍|时候|是谁|谁是|谁|是|的|了|吗|呢|吧|我|你|他|她|它|在|和|与|有|会|能|要|把|被|就|都|很|请`)
+
+// ohneFuellwoerter lässt die Wörter übrig, um die es in der Frage geht.
+func ohneFuellwoerter(woerter []string, sprache string) []string {
+	if sprache != "zh" {
+		if rest := slices.DeleteFunc(slices.Clone(woerter), func(w string) bool { return fuellwoerter[sprache][schlicht(w)] }); len(rest) > 0 {
+			return rest
+		}
+		return woerter
+	}
+	out := []string{} // bleibt leer, wenn nur Fragewörter da sind
+	neu := func(w string) {
+		if !slices.Contains(out, w) {
+			out = append(out, w)
+		}
+	}
+	for _, w := range woerter {
+		for _, teil := range strings.Fields(chinesischeFueller.ReplaceAllString(w, " ")) {
+			r := []rune(teil)
+			if len(r) > 1 {
+				neu(teil)
+			}
+			for i := 0; len(r) > 2 && i+2 <= len(r); i++ { // auch Teile finden: 圣雄甘地 enthält 甘地
+				neu(string(r[i : i+2]))
+			}
+		}
+	}
+	return out
 }
 
 // frageSprache erkennt die Schrift oder zählt häufige kleine Wörter. Im Zweifel gilt die in der

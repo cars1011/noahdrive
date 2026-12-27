@@ -13,15 +13,20 @@ import (
 type direkteAntwort struct {
 	Ernst   bool      `json:"ernst"` // Gesundheit oder Gefahr: Es gibt keine Zusammenfassung dazu
 	Stellen []passage `json:"stellen"`
-	Liest   bool      `json:"liest"` // Handbücher werden noch eingelesen, später gibt es vielleicht mehr
+	Sprache string    `json:"sprache"` // in dieser Sprache wurde gefragt
+	Liest   bool      `json:"liest"`   // Handbücher werden noch eingelesen, später gibt es vielleicht mehr
 }
 
 func (a *App) hStellen(w http.ResponseWriter, r *http.Request) {
+	if q := r.URL.Query(); q.Get("nur") == "sprache" {
+		writeJSON(w, direkteAntwort{Stellen: []passage{}, Sprache: frageSprache(q.Get("frage"), q.Get("sprache"))})
+		return
+	}
 	writeJSON(w, a.direkt(clip(r.URL.Query().Get("frage"), 2000), r.URL.Query().Get("sprache")))
 }
 
 func (a *App) direkt(frage, gewaehlt string) direkteAntwort {
-	out := direkteAntwort{Stellen: []passage{}}
+	out := direkteAntwort{Stellen: []passage{}, Sprache: frageSprache(frage, gewaehlt)}
 	if wissensfrage.MatchString(fold(frage)) {
 		return out
 	}
@@ -29,14 +34,14 @@ func (a *App) direkt(frage, gewaehlt string) direkteAntwort {
 		out.Stellen, out.Ernst = ps, ernsteAnleitung(ps[0].Pfad)
 		return out
 	}
-	woerter := frageWoerter(frage)
+	woerter := frageWoerter(frage, out.Sprache)
 	artikel, _, ernst := themaZu(woerter)
 	var nur func(passage) bool
 	if out.Ernst = ernst; ernst {
 		out.Liest = len(a.offeneTexte()) > 0
 		nur = a.gehoertZu(belegwoerter(woerter), artikel)
 	}
-	ps := a.lookupNur(frage, nil, 9000, nur)
+	ps := a.lookupNur(frage, out.Sprache, nil, 9000, nur)
 	if len(ps) == 0 {
 		return out
 	}
@@ -106,7 +111,10 @@ func grundtitel(t string) string {
 }
 
 // "Wer erfand die Photovoltaik?" oder "Wie viele Kaninchen leben in Australien?" fragt nicht nach einer Anleitung.
-var wissensfrage = regexp.MustCompile(`^\W*(wer|wie viele|wann wurde|wo|woher|who|how many)\b`)
+var wissensfrage = regexp.MustCompile(`^\W*(wer|wie viele|wann wurde|wo|woher|who|how many|quien(es)? (es|era|fue|invento|descubrio|escribio)|qui (est|etait|fut|a (invente|decouvert|ecrit)))\b|\bkimdir|^\W*kim(di| icat| buldu| yazdi)\b|^\W*хто (так|був|була|є|винайшов|відкрив|написав)|^\W*من (هو|هي|كان|كانت|اخترع|اكتشف|كتب) |कौन (था|थे|थी|है|हैं)|किसने|是谁|谁是|谁发明|谁写|谁发现`)
+
+// "Wer war Gandhi?" und "Was ist ein Vulkan?" beantwortet der Anfang des gleichnamigen Artikels.
+var erklaerfrage = regexp.MustCompile(`^\W*(wer (ist|war|sind|waren)|was (ist|sind|war|bedeutet)|who (is|was|are|were)|what (is|are|was)|que (es|son|fue)|quien(es)? (es|era|fue)|qui (est|etait|fut)|qu ?['’]?est ce (que|qu))\b|\b(kimdir|kimdi|nedir)\b|хто так|що таке|хто (був|була)|^\W*(من|ما) (هو|هي|كان|كانت) |(कौन|क्या) (था|थे|थी|है|हैं)|是谁|谁是|什么是|是什么`)
 
 func rang(p passage) int {
 	if p.Art == "archiv" {

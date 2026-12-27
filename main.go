@@ -21,7 +21,7 @@ import (
 //go:embed web
 var webFS embed.FS
 
-const version = "0.8"
+const version = "0.9"
 
 type App struct {
 	root, archive, karten, dateien, modelle, abbilder, anleitungen, pakete, index string

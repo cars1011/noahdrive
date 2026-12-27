@@ -103,6 +103,11 @@ Browser, ohne Internet und ohne Installation.
    Unter "Stick" auf "Programm beenden" klicken, dann den Stick auswerfen.
 
 
+LIZENZ
+   NoahDrive steht unter der GNU General Public License 3. Der Text liegt
+   in Lizenzen/NoahDrive-GPL-3.0.txt, daneben die Lizenzen der
+   verwendeten Programmteile.
+
 QUELLEN
    Archive: Kiwix/openZIM und die jeweiligen Projekte. Karten:
    (c) OpenStreetMap-Mitwirkende (ODbL), aufbereitet von Protomaps.

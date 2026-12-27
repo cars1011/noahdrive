@@ -3,6 +3,7 @@ package main
 import (
 	"bytes"
 	"encoding/json"
+	"maps"
 	"math"
 	"net/http"
 	"os"
@@ -33,6 +34,7 @@ type passage struct {
 	Pfad  string `json:"pfad"`
 	Seite int    `json:"seite,omitempty"`
 	punkt float64
+	eigen bool // aus einem Archiv in der Sprache der Frage
 }
 
 var stop = func() map[string]bool {
@@ -113,7 +115,8 @@ func articleText(b []byte) []string {
 				var sb strings.Builder
 				text(n, &sb)
 				switch strings.TrimSpace(fold(sb.String())) {
-				case "literatur", "einzelnachweise", "weblinks", "siehe auch", "quellen", "references", "external links", "see also", "further reading", "notes":
+				case "bibliografia", "referencias", "enlaces externos", "vease tambien", "notes et references", "references", "bibliographie", "liens externes", "voir aussi", "kaynakca", "dis baglantilar", "ayrica bakiniz", "примітки", "посилання", "література", "джерела", "див. також", "مراجع", "المراجع", "وصلات خارجية", "انظر أيضا", "انظر أيضًا", "सन्दर्भ", "संदर्भ", "बाहरी कड़ियाँ", "इन्हें भी देखें", "参考文献", "參考文獻", "外部链接", "外部連結", "参见", "參見",
+					"literatur", "einzelnachweise", "weblinks", "siehe auch", "quellen", "external links", "see also", "further reading", "notes":
 					done = true
 				}
 				if n.DataAtom == atom.H2 {
@@ -237,8 +240,8 @@ func overlap(text string, stems []string, weight map[string]float64) float64 {
 // Trennbare Verben verlieren sonst ihren Sinn: "Wie wecke ich Bohnen ein?" fände den Wecker.
 var einkochRe = regexp.MustCompile(`\b(weck|koch|mach)[a-z]*\b.*\bein\b`)
 
-func frageWoerter(frage string) []string {
-	qt := terms(frage)
+func frageWoerter(frage, sprache string) []string {
+	qt := ohneFuellwoerter(terms(frage), sprache)
 	if m := einkochRe.FindStringSubmatch(fold(frage)); m != nil {
 		qt = slices.DeleteFunc(qt, func(w string) bool { return strings.HasPrefix(w, m[1]) })
 		qt = append(qt, "einkochen")
@@ -246,8 +249,11 @@ func frageWoerter(frage string) []string {
 	return qt
 }
 
-func (a *App) lookup(frage string, titel []string, max int) []passage {
-	return a.lookupNur(frage, titel, max, nil)
+// So heißen die Sprachen in den Angaben der Archive.
+var archivSprache = map[string]string{"de": "deu", "en": "eng", "es": "spa", "fr": "fra", "tr": "tur", "uk": "ukr", "ar": "ara", "hi": "hin", "zh": "zho"}
+
+func (a *App) lookup(frage, gewaehlt string, titel []string, max int) []passage {
+	return a.lookupNur(frage, frageSprache(frage, gewaehlt), titel, max, nil)
 }
 
 // wortImTitel vergleicht ganze Wörter: Zu "Himmel" gehört "Himmel (Planetologie)", nicht "Himmelblaue Prunkwinde".
@@ -293,8 +299,8 @@ func nomen(frage string, qt []string) []string {
 }
 
 // lookupNur berücksichtigt nur Stellen, die nur zulässt. Der Rest zählt auch beim Vergleich nicht mit.
-func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage) bool) []passage {
-	qt := frageWoerter(frage)
+func (a *App) lookupNur(frage, sprache string, titel []string, max int, nur func(passage) bool) []passage {
+	qt := frageWoerter(frage, sprache)
 	stems := []string{}
 	for _, t := range qt {
 		stems = append(stems, stem(t))
@@ -321,7 +327,15 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 	if len(stems) == 0 {
 		return append([]passage{}, genaue...)
 	}
-	all := a.anleitungStellen(frageSprache(frage, ""), frageStaemme, eigene, stems)
+	all := a.anleitungStellen(sprache, frageStaemme, eigene, stems)
+	if len(artikel) == 0 {
+		// Ohne festes Thema genügt ein zufällig gleiches Wort nicht, sonst kämen zu Personen Knoten heraus.
+		erklaer := erklaerfrage.MatchString(fold(frage))
+		all = slices.DeleteFunc(all, func(p passage) bool {
+			kopf, ganz := treffer(p.Titel, frageStaemme) > 0, gedeckt(qt, p)
+			return !kopf && !ganz || erklaer && !(kopf && ganz) // Robert Koch hat nichts mit Einkochen zu tun
+		})
+	}
 	queries := append([]string{}, titel...)
 	if len(qt) > 1 {
 		queries = append(queries, strings.Join(qt, " "))
@@ -335,8 +349,21 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 			queries = append(queries, w)
 		}
 	}
+	// Fragt jemand, wer oder was etwas ist, zählt der Artikel, der genau so heißt.
+	begriff := ""
+	if erklaerfrage.MatchString(fold(frage)) {
+		begriff = strings.Join(namen, " ")
+		if sprache == "zh" {
+			begriff = namen[0] // dahinter stehen nur Teile davon
+		}
+		queries = append([]string{begriff}, queries...)
+		titel = append([]string{begriff}, titel...)
+	}
+	einleitung := map[string]string{}
+	haupt := map[string]int{} // 1 bis 4: gleicher Name, dann ganz gleicher Titel, dann Archiv in der Sprache der Frage
 	for _, z := range a.scan() {
 		used, werk := map[string]bool{}, z.Meta("Title")
+		eigeneSprache := strings.Contains(z.Meta("Language"), archivSprache[sprache])
 		for qi, q := range queries {
 			grenze := 4 + len(artikel)
 			if qi >= len(titel) {
@@ -374,13 +401,23 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 						about = 3 // "Diabetes mellitus" zur Frage nach Diabetes
 					}
 				}
+				if qi == 0 && begriff != "" && name == begriff {
+					n := 1
+					if ft == begriff {
+						n++
+					}
+					if eigeneSprache {
+						n += 2
+					}
+					haupt[z.ID+z.URLPath(e)] = n
+				}
 				genau := stem(name) == stem(strings.TrimSpace(strings.SplitN(fold(q), "(", 2)[0]))
 				absaetze := articleText(b)
 				if begriffsklaerung(absaetze) {
 					continue
 				}
 				for i, c := range chunk(absaetze) {
-					p := passage{Titel: e.Title, Werk: werk, Text: c, Art: "archiv", ID: z.ID, Pfad: z.URLPath(e)}
+					p := passage{Titel: e.Title, Werk: werk, Text: c, Art: "archiv", ID: z.ID, Pfad: z.URLPath(e), eigen: eigeneSprache}
 					p.punkt = overlap(c, stems, nil)
 					if i == 0 {
 						p.punkt += 1
@@ -389,7 +426,15 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 						p.punkt += 1.5 / float64(1+qi)
 					}
 					p.punkt += about
+					if !eigeneSprache {
+						p.punkt -= 3
+					}
 					// Feuermal beginnt wie Feuer, handelt aber von etwas anderem: Dann muss mehr übereinstimmen.
+					if i == 0 && haupt[p.ID+p.Pfad] > 0 {
+						einleitung[p.ID+p.Pfad] = c // Betonungszeichen im Namen dürfen sie nicht verdrängen
+						all = append(all, p)
+						continue
+					}
 					if !belegt(c, ft, eigene, stems) || !genau && about == 0 && treffer(c, eigene) < min(2, len(eigene)) {
 						continue
 					}
@@ -418,6 +463,20 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 	}
 	if nur != nil {
 		all = slices.DeleteFunc(all, func(p passage) bool { return !nur(p) })
+	}
+	if len(haupt) > 0 {
+		beste := slices.Max(slices.Collect(maps.Values(haupt)))
+		// Ein fremdsprachiges Archiv verdrängt keine Stelle aus einem in der Sprache der Frage.
+		if beste < 3 && slices.ContainsFunc(all, func(p passage) bool { return p.eigen }) {
+			clear(haupt)
+		} else {
+			all = slices.DeleteFunc(all, func(p passage) bool { return p.Art == "archiv" && haupt[p.ID+p.Pfad] < beste })
+			for i, p := range all {
+				if haupt[p.ID+p.Pfad] > 0 && einleitung[p.ID+p.Pfad] == p.Text {
+					all[i].punkt += 20 // die Einleitung sagt, wer oder was es ist
+				}
+			}
+		}
 	}
 	// Seltene Wörter zählen mehr als solche, die überall stehen.
 	weight := map[string]float64{}
@@ -465,7 +524,7 @@ func (a *App) lookupNur(frage string, titel []string, max int, nur func(passage)
 			k = "archiv " + fold(p.Titel) // Wikipedia und WikiMed enthalten dieselben Artikel
 		}
 		key := clip(p.Text, 120)
-		if p.punkt < all[0].punkt*grenze || per[k] >= 3 || (per[k] >= 2 && p.Art != "datei") || seen[key] || (len(out) > 0 && total+len(p.Text) > max) || len(out) >= 5 {
+		if p.punkt < all[0].punkt*grenze && haupt[p.ID+p.Pfad] == 0 || per[k] >= 3 || (per[k] >= 2 && p.Art != "datei") || seen[key] || (len(out) > 0 && total+len(p.Text) > max) || len(out) >= 5 {
 			continue
 		}
 		per[k]++
@@ -519,6 +578,7 @@ func contains(l []string, s string) bool {
 func (a *App) hLookup(w http.ResponseWriter, r *http.Request) {
 	var in struct {
 		Frage   string
+		Sprache string
 		Titel   []string
 		Zeichen int
 	}
@@ -532,7 +592,7 @@ func (a *App) hLookup(w http.ResponseWriter, r *http.Request) {
 	if in.Zeichen < 500 || in.Zeichen > 20000 {
 		in.Zeichen = 3500
 	}
-	writeJSON(w, a.lookup(clip(in.Frage, 2000), in.Titel, in.Zeichen))
+	writeJSON(w, a.lookup(clip(in.Frage, 2000), in.Sprache, in.Titel, in.Zeichen))
 }
 
 // ---- Text aus PDFs ----
