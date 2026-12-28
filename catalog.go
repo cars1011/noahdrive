@@ -125,7 +125,7 @@ func (j *jobs) start(titel, datei string, size int64, run func(ctx context.Conte
 			case ctx.Err() != nil && (errors.Is(err, context.Canceled) || !strings.HasPrefix(x.Datei, "schreiben:")):
 				x.Status = "abgebrochen"
 			default:
-				x.Status, x.Fehler = "fehler", friendly(err)
+				x.Status, x.Fehler = "fehler", wort(friendly(err))
 			}
 		})
 	}()
@@ -307,7 +307,7 @@ func (a *App) hCatalog(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	if !isLocal(r) {
-		httpErr(w, 403, "Nur am Gerät mit dem Stick möglich")
+		httpErr(w, 403, nurHier)
 		return
 	}
 	items, at, err := a.catalog(r.Context(), lang, r.URL.Query().Get("neu") == "1")
@@ -334,49 +334,45 @@ func (a *App) hCatalog(w http.ResponseWriter, r *http.Request) {
 func (a *App) hCatalogDownload(w http.ResponseWriter, r *http.Request) {
 	var in struct{ Sprache, ID, Ersetzt string }
 	json.NewDecoder(r.Body).Decode(&in)
-	if !langRe.MatchString(in.Sprache) {
-		httpErr(w, 400, "Ungültige Sprache")
-		return
+	antworte(w, a.ladeArchiv(r.Context(), in.Sprache, in.ID, in.Ersetzt))
+}
+
+// ladeArchiv reiht ein Archiv aus dem Katalog zum Laden ein. Die ältere Ausgabe ersetzt
+// verschwindet erst, wenn die neue geprüft ist.
+func (a *App) ladeArchiv(ctx context.Context, sprache, id, ersetzt string) error {
+	if !langRe.MatchString(sprache) {
+		return &httpFehler{400, "Ungültige Sprache"}
 	}
-	items, _, err := a.catalog(r.Context(), in.Sprache, false)
+	items, _, err := a.catalog(ctx, sprache, false)
 	if err != nil {
-		httpErr(w, 502, err.Error())
-		return
+		return &httpFehler{502, err.Error()}
 	}
 	for _, it := range items {
-		if it.ID != in.ID {
+		if it.ID != id {
 			continue
 		}
 		dst := filepath.Join(a.archive, it.Datei)
 		if _, err := os.Stat(dst); err == nil {
-			httpErr(w, 409, "Dieses Archiv ist schon auf dem Stick")
-			return
+			return &httpFehler{409, "Dieses Archiv ist schon auf dem Stick"}
 		}
 		if err := a.space(it.Groesse - partSize(dst)); err != nil {
-			httpErr(w, 409, err.Error())
-			return
+			return &httpFehler{409, err.Error()}
 		}
-		err := a.jobs.start(it.Titel, it.Datei, it.Groesse, func(ctx context.Context, set func(func(*job))) error {
+		return konflikt(a.jobs.start(it.Titel, it.Datei, it.Groesse, func(ctx context.Context, set func(func(*job))) error {
 			if err := a.space(it.Groesse - partSize(dst)); err != nil { // Seit dem Einreihen kann der Platz knapp geworden sein
 				return err
 			}
 			if err := download(ctx, it.url, dst, set); err != nil {
 				return err
 			}
-			if in.Ersetzt != "" && supersedes(it.Datei, in.Ersetzt) {
-				a.removeArchive(in.Ersetzt)
+			if ersetzt != "" && supersedes(it.Datei, ersetzt) {
+				a.removeArchive(ersetzt)
 			}
 			a.scan()
 			return nil
-		})
-		if err != nil {
-			httpErr(w, 409, err.Error())
-			return
-		}
-		writeJSON(w, map[string]bool{"ok": true})
-		return
+		}))
 	}
-	httpErr(w, 404, "Eintrag nicht im Katalog. Lade den Katalog neu.")
+	return &httpFehler{404, "Eintrag nicht im Katalog. Lade den Katalog neu."}
 }
 
 type meta4 struct {

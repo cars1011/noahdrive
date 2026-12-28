@@ -1,20 +1,22 @@
 // Linux-Images laden und auf einen anderen USB-Stick schreiben.
 import { h, seite, api, versuch, melde, groesse, zahl, status, fat32Hinweis, pruefeAuftraege } from "./app.js";
+import { anmeldung } from "./container.js";
 
-const reiterLinux = an => h("nav", { class: "reiter", "aria-label": "Linux" }, [["", "Stick erstellen", "#/linux"], ["pakete", "Paketquellen", "#/linux/pakete"]].map(([k, t, l]) => h("a", { href: l, "aria-current": k === an ? "page" : null }, t)));
+const reiterLinux = an => h("nav", { class: "reiter", "aria-label": "Linux" }, [["", status.container ? "Systeme" : "Stick erstellen", "#/linux"], ["pakete", "Paketquellen", "#/linux/pakete"]].map(([k, t, l]) => h("a", { href: l, "aria-current": k === an ? "page" : null }, t)));
 
 export async function linuxAnsicht(teil) {
+  if (!status.lokal && status.container) return void seite(h("h1", {}, "Linux"), anmeldung());
   if (!status.lokal) return void seite(h("h1", {}, "Nur am Gerät mit dem Stick"), h("p", {}, "Linux-Sticks erstellst du an dem Rechner, in dem der Stick steckt."));
   if (teil === "pakete") return paketquellen();
   const live = h("div", {}, h("p", { class: "leise" }, "Aktuelle Fassungen werden gesucht …")), nur = h("div"), brenner = h("div");
   seite(h("h1", {}, "Linux"), reiterLinux(""), fat32Hinweis(),
-    h("p", {}, "Mit einem startfähigen USB-Stick bringst du einen Rechner ohne Windows oder macOS wieder zum Laufen. Lade zuerst ein System und schreibe es dann auf einen zweiten Stick."),
-    h("h2", {}, "1. System laden"),
+    status.container ? h("p", {}, "Im Container lädt NoahDrive die Systeme nur und hält sie aktuell. Auf einen USB-Stick schreibst du sie mit NoahDrive vom USB-Stick oder einem anderen Programm. Die Dateien liegen im Ordner „Inhalte/Linux“.") : h("p", {}, "Mit einem startfähigen USB-Stick bringst du einen Rechner ohne Windows oder macOS wieder zum Laufen. Lade zuerst ein System und schreibe es dann auf einen zweiten Stick."),
+    h("h2", {}, status.container ? "System laden" : "1. System laden"),
     h("h3", {}, "Livesystem und Installation"), h("p", { class: "leise" }, "Startet direkt vom Stick, ohne am Rechner etwas zu ändern. Gefällt es dir, installierst du es von dort."), live,
     h("h3", {}, "Nur Installation"), nur,
     h("p", { class: "leise klein" }, "Für PCs und Laptops mit Intel oder AMD, auch für ältere Macs mit Intel. Nicht für Macs mit Apple-Chip. NoahDrive prüft jede Datei mit der Prüfsumme des Servers, von dem sie kommt. Eigene Images (.iso, .img) kannst du in den Ordner „Inhalte/Linux“ kopieren."),
-    h("h2", { id: "schreiben" }, "2. Startfähigen Stick erstellen"), brenner);
-  male(brenner);
+    !status.container && [h("h2", { id: "schreiben" }, "2. Startfähigen Stick erstellen"), brenner]);
+  if (!status.container) male(brenner);
   try {
     const l = await api("linux");
     const liste = l => h("ul", { class: "liste" }, l.map(x => h("li", {}, h("div", { class: "w" }, h("strong", {}, x.titel), h("p", {}, x.text),

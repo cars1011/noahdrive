@@ -153,22 +153,23 @@ func (a *App) hMapDownload(w http.ResponseWriter, r *http.Request) {
 		httpErr(w, 400, "Ungültige Anfrage")
 		return
 	}
+	antworte(w, a.ladeKarte(m))
+}
+
+func (a *App) ladeKarte(m mapReq) error {
 	m.Name = strings.TrimSpace(badName.ReplaceAllString(m.Name, ""))
 	if m.Name == "" || len(m.Name) > 80 {
-		httpErr(w, 400, "Gib der Karte einen Namen")
-		return
+		return &httpFehler{400, "Gib der Karte einen Namen"}
 	}
 	if err := m.check(); err != nil {
-		httpErr(w, 400, err.Error())
-		return
+		return &httpFehler{400, err.Error()}
 	}
 	file := m.Name + ".pmtiles"
 	dst := filepath.Join(a.karten, file)
 	if _, err := os.Stat(dst); err == nil && !m.Ersetzen {
-		httpErr(w, 409, "Eine Karte mit diesem Namen gibt es schon")
-		return
+		return &httpFehler{409, "Eine Karte mit diesem Namen gibt es schon"}
 	}
-	err := a.jobs.start("Karte: "+m.Name, file, 0, func(ctx context.Context, set func(func(*job))) error {
+	return konflikt(a.jobs.start("Karte: "+m.Name, file, 0, func(ctx context.Context, set func(func(*job))) error {
 		src, size, err := a.mapSize(ctx, &m)
 		if err != nil {
 			return err
@@ -184,12 +185,7 @@ func (a *App) hMapDownload(w http.ResponseWriter, r *http.Request) {
 			return err
 		}
 		return os.Rename(part, dst)
-	})
-	if err != nil {
-		httpErr(w, 409, err.Error())
-		return
-	}
-	writeJSON(w, map[string]bool{"ok": true})
+	}))
 }
 
 // ---- Ortssuche ----

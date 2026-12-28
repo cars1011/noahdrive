@@ -715,19 +715,17 @@ func (a *App) hPaketeGroesse(w http.ResponseWriter, r *http.Request) {
 func (a *App) hPaketeLaden(w http.ResponseWriter, r *http.Request) {
 	var in struct{ ID, Ordner string }
 	json.NewDecoder(r.Body).Decode(&in)
-	s, err := a.pqWahl(r.Context(), in.ID, in.Ordner)
+	antworte(w, a.ladePakete(r.Context(), in.ID, in.Ordner))
+}
+
+func (a *App) ladePakete(ctx context.Context, id, ordner string) error {
+	s, err := a.pqWahl(ctx, id, ordner)
 	if err != nil {
-		httpErr(w, 502, friendly(err))
-		return
+		return &httpFehler{502, friendly(err)}
 	}
-	err = a.jobs.start("Paketquelle: "+s.Titel, "pakete:"+s.Ordner, 0, func(ctx context.Context, set func(func(*job))) error {
+	return konflikt(a.jobs.start("Paketquelle: "+s.Titel, "pakete:"+s.Ordner, 0, func(ctx context.Context, set func(func(*job))) error {
 		return a.spiegeln(ctx, s, set)
-	})
-	if err != nil {
-		httpErr(w, 409, err.Error())
-		return
-	}
-	writeJSON(w, map[string]bool{"ok": true})
+	}))
 }
 
 func (a *App) paketeLoeschen(ordner string) error {

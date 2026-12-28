@@ -84,7 +84,7 @@ type schreiber struct {
 
 func (a *App) hLaufwerke(w http.ResponseWriter, r *http.Request) {
 	if !isLocal(r) {
-		httpErr(w, 403, "Nur am Gerät mit dem Stick möglich")
+		httpErr(w, 403, nurHier)
 		return
 	}
 	l, err := laufwerke(a.root)

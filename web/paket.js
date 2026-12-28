@@ -1,4 +1,5 @@
 // Fertige Zusammenstellungen: ein Klick lädt Nachschlagewerke, Handbücher und KI-Modell.
+import { autoBereich } from "./container.js";
 import { h, seite, api, versuch, melde, groesse, status, reiter, fat32Hinweis, pruefeAuftraege, VARIANTE } from "./app.js";
 
 // [Sprache im Katalog, Kürzel in Archivnamen, Anzeige]
@@ -114,7 +115,7 @@ export async function aktualisierenAnsicht() {
   const ziel = h("div", {});
   const pruefe = h("button", { class: "haupt" }, "Nach Neuem suchen");
   seite(h("h1", {}, "Inhalte laden"), reiter("aktualisieren"),
-    h("p", {}, "NoahDrive vergleicht Archive, Karten, Handbücher, Linux-Images und Paketquellen auf dem Stick mit dem Angebot im Internet. Die alte Fassung wird erst gelöscht, wenn die neue vollständig geladen und geprüft ist."), h("div", { class: "zeile" }, pruefe), ziel);
+    h("p", {}, "NoahDrive vergleicht Archive, Karten, Handbücher, Linux-Images und Paketquellen auf dem Stick mit dem Angebot im Internet. Die alte Fassung wird erst gelöscht, wenn die neue vollständig geladen und geprüft ist."), h("div", { class: "zeile" }, pruefe), ziel, status.container && await autoBereich());
   pruefe.addEventListener("click", async () => {
     pruefe.disabled = true; ziel.replaceChildren(h("p", { class: "leise", role: "status" }, "Suche läuft …"));
     try {

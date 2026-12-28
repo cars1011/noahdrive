@@ -267,7 +267,7 @@ func (a *App) linuxList(ctx context.Context) []linuxImage {
 
 func (a *App) hLinux(w http.ResponseWriter, r *http.Request) {
 	if !isLocal(r) {
-		httpErr(w, 403, "Nur am Gerät mit dem Stick möglich")
+		httpErr(w, 403, nurHier)
 		return
 	}
 	writeJSON(w, a.linuxList(r.Context()))
@@ -276,25 +276,26 @@ func (a *App) hLinux(w http.ResponseWriter, r *http.Request) {
 func (a *App) hLinuxDownload(w http.ResponseWriter, r *http.Request) {
 	var in struct{ ID, Ersetzt string }
 	json.NewDecoder(r.Body).Decode(&in)
+	antworte(w, a.ladeLinux(r.Context(), in.ID, in.Ersetzt))
+}
+
+func (a *App) ladeLinux(ctx context.Context, id, ersetzt string) error {
 	for _, s := range linuxSysteme {
-		if s.ID != in.ID {
+		if s.ID != id {
 			continue
 		}
-		x, err := s.resolve(r.Context())
+		x, err := s.resolve(ctx)
 		if err != nil {
-			httpErr(w, 502, friendly(err))
-			return
+			return &httpFehler{502, friendly(err)}
 		}
 		dst := filepath.Join(a.abbilder, x.Datei)
 		if _, err := os.Stat(dst); err == nil {
-			httpErr(w, 409, "Dieses Image ist schon auf dem Stick")
-			return
+			return &httpFehler{409, "Dieses Image ist schon auf dem Stick"}
 		}
 		if err := a.space(x.Groesse - partSize(dst)); err != nil {
-			httpErr(w, 409, err.Error())
-			return
+			return &httpFehler{409, err.Error()}
 		}
-		err = a.jobs.start(x.Titel, x.Datei, x.Groesse, func(ctx context.Context, set func(func(*job))) error {
+		return konflikt(a.jobs.start(x.Titel, x.Datei, x.Groesse, func(ctx context.Context, set func(func(*job))) error {
 			if err := a.space(x.Groesse - partSize(dst)); err != nil {
 				return err
 			}
@@ -305,20 +306,14 @@ func (a *App) hLinuxDownload(w http.ResponseWriter, r *http.Request) {
 			if err := fetchVerified(ctx, []string{x.url}, x.sum, x.Groesse, dst, set); err != nil {
 				return err
 			}
-			if in.Ersetzt == filepath.Base(in.Ersetzt) && s.muster.MatchString(in.Ersetzt) && neuer(x.Datei, in.Ersetzt) {
-				os.Remove(filepath.Join(a.abbilder, in.Ersetzt))
-				os.Remove(filepath.Join(a.abbilder, in.Ersetzt+".sha256"))
+			if ersetzt == filepath.Base(ersetzt) && s.muster.MatchString(ersetzt) && neuer(x.Datei, ersetzt) {
+				os.Remove(filepath.Join(a.abbilder, ersetzt))
+				os.Remove(filepath.Join(a.abbilder, ersetzt+".sha256"))
 			}
 			return nil
-		})
-		if err != nil {
-			httpErr(w, 409, err.Error())
-			return
-		}
-		writeJSON(w, map[string]bool{"ok": true})
-		return
+		}))
 	}
-	httpErr(w, 404, "Unbekanntes System")
+	return &httpFehler{404, "Unbekanntes System"}
 }
 
 // storedSum liest die beim Laden abgelegte Prüfsumme.

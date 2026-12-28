@@ -428,5 +428,5 @@ func (a *App) hContent(w http.ResponseWriter, r *http.Request) {
 func notFound(w http.ResponseWriter, msg string) {
 	w.Header().Set("Content-Type", "text/html; charset=utf-8")
 	w.WriteHeader(404)
-	fmt.Fprintf(w, `<!doctype html><html lang="de"><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>Nicht gefunden</title><body style="font:17px/1.5 system-ui;max-width:32em;margin:15vh auto;padding:0 1.5em"><h1 style="font-size:1.4em">Nicht gefunden</h1><p>%s</p></body></html>`, html.EscapeString(msg))
+	fmt.Fprintf(w, `<!doctype html><html lang="de"><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>Nicht gefunden</title><body style="font:17px/1.5 system-ui;max-width:32em;margin:15vh auto;padding:0 1.5em"><h1 style="font-size:1.4em">Nicht gefunden</h1><p>%s</p></body></html>`, html.EscapeString(wort(msg)))
 }

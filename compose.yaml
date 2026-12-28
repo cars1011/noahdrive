@@ -1,0 +1,27 @@
+# NoahDrive auf PC oder Raspberry Pi. Start: docker compose up -d
+# Keine Haftung, Nutzung auf eigene Gefahr. Siehe README.
+services:
+  noahdrive:
+    image: usernahme/noahdrive:latest
+    container_name: noahdrive
+    restart: unless-stopped
+    ports:
+      - "8480:8480"
+      - "8481:8481"
+    volumes:
+      # Hier liegen alle Inhalte. Für eine eigene Festplatte ersetze "noahdrive" durch
+      # deren Ordner, zum Beispiel /mnt/platte/NoahDrive, und gib ihn einmal frei:
+      #   sudo chown -R 65532 /mnt/platte/NoahDrive
+      - noahdrive:/daten
+    environment:
+      TZ: Europe/Berlin
+      # Passwort zum Verwalten, mindestens 8 Zeichen. Leer: NoahDrive erzeugt eines, siehe docker logs noahdrive
+      NOAHDRIVE_PASSWORT: ""
+      # Neue Fassungen der Inhalte suchen und laden: täglich, wöchentlich, monatlich oder aus
+      NOAHDRIVE_AKTUALISIEREN: täglich
+      NOAHDRIVE_UHRZEIT: "03:00"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  noahdrive:

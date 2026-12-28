@@ -6,6 +6,7 @@ import { kiTexte, setze } from "./kitexte.js";
 import { h, seite, api, versuch, status, groesse, pfadTeile, inhalt, leseLink, pruefeAuftraege } from "./app.js";
 import { markdown } from "./anleitungen.js";
 import { extrasListe } from "./paket.js";
+import { containerKi } from "./container.js";
 
 const verlauf = []; // {rolle, text, quellen, fehler, sprache}
 let maschine = null, geladen = "", laedt = false, rechnet = null, fortschritt = "";
@@ -198,10 +199,11 @@ const direkt = (m, t) => [m.liest && h("p", { class: "leise denkt" }, t.einlesen
 
 export async function kiAnsicht() {
   modelle = (await api("bibliothek")).modelle;
-  const fern = !status.lokal, meine = gemerkteSprache(), o = kiTexte(meine);
+  // Über die Adresse eines Containers im Netz verweigert der Browser das Rechnen, auch nach der Anmeldung.
+  const fern = !status.lokal || status.container && !window.isSecureContext, meine = gemerkteSprache(), o = kiTexte(meine);
   if (!modelle.length) return void seite(h("h1", {}, o.titel), haftungLink(meine),
     h("p", {}, o.intro),
-    h("p", {}, o.modellFehlt), fern ? h("p", {}, o.modellFern) : await extrasListe("modell"));
+    h("p", {}, o.modellFehlt), !status.lokal ? h("p", {}, o.modellFern) : await extrasListe("modell"));
   const strom = h("div", { class: "gespraech", "aria-live": "polite" });
   const feld = h("textarea", { rows: 2, placeholder: o.platz, "aria-label": o.frage, dir: "auto" });
   const nach = h("input", { type: "checkbox", checked: merk.get("noah-nachschlagen") !== "0", onchange: e => merk.set("noah-nachschlagen", e.target.checked ? "1" : "0") });
@@ -249,7 +251,7 @@ export async function kiAnsicht() {
   aktuell = male;
   los.addEventListener("click", senden);
   feld.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!rechnet) senden(); } });
-  seite(h("h1", {}, o.titel), haftungLink(meine), abgestuerzt && h("div", { class: "hinweis" }, o.absturz), strom,
+  seite(h("h1", {}, o.titel), haftungLink(meine), abgestuerzt && h("div", { class: "hinweis" }, o.absturz), status.container && fern && !status.assistent && containerKi(), strom,
     h("div", { class: "fuss eingabe" }, h("div", { class: "zeile" }, feld, los),
       h("details", { class: "klein" }, h("summary", {}, o.einstellungen), h("div", { class: "zeile" }, h("label", {}, nach, " " + o.nach), !fern && h("label", {}, gpu, " " + o.gpu), !fern && h("label", {}, o.modell + " ", wechsel), h("button", { class: "still", onclick: () => { if (!rechnet) { verlauf.length = 0; male(); } } }, o.loeschen))),
       h("p", { class: "leise klein" }, o.warnung)));

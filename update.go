@@ -110,7 +110,7 @@ func (a *App) updates(ctx context.Context) ([]updateItem, error) {
 
 func (a *App) hUpdates(w http.ResponseWriter, r *http.Request) {
 	if !isLocal(r) {
-		httpErr(w, 403, "Nur am Gerät mit dem Stick möglich")
+		httpErr(w, 403, nurHier)
 		return
 	}
 	l, err := a.updates(r.Context())

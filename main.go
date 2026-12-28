@@ -4,6 +4,7 @@ package main
 import (
 	"embed"
 	"encoding/json"
+	"errors"
 	"flag"
 	"fmt"
 	"io/fs"
@@ -11,17 +12,19 @@ import (
 	"net/http"
 	"os"
 	"os/exec"
+	"os/signal"
 	"path/filepath"
 	"runtime"
 	"strings"
 	"sync"
+	"syscall"
 	"time"
 )
 
 //go:embed web
 var webFS embed.FS
 
-const version = "0.9"
+const version = "0.10"
 
 type App struct {
 	root, archive, karten, dateien, modelle, abbilder, anleitungen, pakete, index string
@@ -41,6 +44,7 @@ type App struct {
 	app, content http.Handler
 	fragen       fragen
 	schreiber    schreiber
+	auto         auto
 
 	jobs jobs
 	quit chan struct{}
@@ -68,7 +72,18 @@ func main() {
 	catalog := flag.String("katalog", "https://library.kiwix.org/catalog/v2/entries", "Adresse des Kiwix-Katalogs")
 	mapsrc := flag.String("kartenquelle", "", "PMTiles-Quelle für Kartenausschnitte (Standard: aktueller Protomaps-Stand)")
 	helfen := flag.String("schreiben", "", "Nur intern: Auftrag zum Beschreiben eines USB-Sticks")
+	containerAn := flag.Bool("container", os.Getenv("NOAHDRIVE_CONTAINER") == "1", "Betrieb im Container: auf allen Adressen lauschen, verwalten nur mit Passwort")
+	gesund := flag.Bool("gesund", false, "Nur prüfen, ob NoahDrive auf diesem Port antwortet")
 	flag.Parse()
+	if *containerAn {
+		*port = portAus("NOAHDRIVE_PORT", *port)
+	}
+	if *gesund {
+		if !antwortet(*port) {
+			os.Exit(1)
+		}
+		return
+	}
 	if *helfen != "" {
 		os.Exit(helferLauf(*helfen))
 	}
@@ -88,12 +103,26 @@ func main() {
 		quit: make(chan struct{}), lan: map[string][]net.Listener{},
 		fragen: fragen{neu: make(chan struct{}, 1)},
 	}
+	if *containerAn {
+		if err := container.einrichten(a); err != nil {
+			fail(err)
+		}
+	}
 	for _, d := range []string{a.archive, a.karten, a.dateien, a.modelle, a.abbilder, a.anleitungen, a.pakete, a.index} {
 		os.MkdirAll(d, 0o755)
 	}
 
 	var l1, l2 net.Listener
-	for p := *port; p < *port+40; p += 2 {
+	if container.an {
+		if l1, err = net.Listen("tcp", fmt.Sprintf(":%d", *port)); err == nil {
+			l2, err = net.Listen("tcp", fmt.Sprintf(":%d", *port+1))
+		}
+		if err != nil {
+			fail(err)
+		}
+		a.port, a.contentPort = *port, *port+1
+	}
+	for p := *port; a.port == 0 && p < *port+40; p += 2 {
 		if other := ping(p); other != "" {
 			if other == a.root {
 				fmt.Println("NoahDrive läuft bereits.")
@@ -121,6 +150,17 @@ func main() {
 	a.app, a.content = a.appHandler(), a.contentHandler()
 	go http.Serve(l1, a.app)
 	go http.Serve(l2, a.content)
+	ende := make(chan os.Signal, 1)
+	signal.Notify(ende, os.Interrupt, syscall.SIGTERM)
+	if container.an {
+		fmt.Printf("\nNoahDrive %s läuft im Container auf den Ports %d und %d.\n%s\n", version, a.port, a.contentPort, container.hinweis)
+		go a.scan()
+		go a.autoLauf()
+		<-ende
+		a.jobs.cancelAll()
+		time.Sleep(300 * time.Millisecond)
+		return
+	}
 	a.syncLAN()
 	go a.watchLAN()
 	url := fmt.Sprintf("http://127.0.0.1:%d/", a.port)
@@ -133,7 +173,10 @@ func main() {
 	if !*noOpen {
 		openBrowser(url)
 	}
-	<-a.quit
+	select {
+	case <-a.quit:
+	case <-ende:
+	}
 	a.jobs.cancelAll()
 	time.Sleep(300 * time.Millisecond)
 }
@@ -176,7 +219,12 @@ func openBrowser(target string) {
 	}
 }
 
+// isLocal sagt, ob jemand verwalten darf: beim Stick jeder am Rechner selbst, im Container nur,
+// wer angemeldet ist. Dort verrät die Adresse nichts, weil Docker Anfragen weiterreicht.
 func isLocal(r *http.Request) bool {
+	if container.an {
+		return container.angemeldet(r)
+	}
 	h, _, _ := net.SplitHostPort(r.RemoteAddr)
 	ip := net.ParseIP(h)
 	return ip != nil && ip.IsLoopback()
@@ -191,14 +239,14 @@ func guard(h http.Handler) http.Handler {
 		if hh, _, err := net.SplitHostPort(host); err == nil {
 			host = hh
 		}
-		if host != "localhost" && net.ParseIP(strings.Trim(host, "[]")) == nil {
+		if host != "localhost" && net.ParseIP(strings.Trim(host, "[]")) == nil && !container.kennt(host) {
 			http.Error(w, "Unzulässiger Host", http.StatusForbidden)
 			return
 		}
 		if r.Method != http.MethodGet && r.Method != http.MethodHead {
 			// Fragen an den Assistenten sind das Einzige, was andere Geräte senden dürfen.
-			if !isLocal(r) && r.URL.Path != "/api/fragen" || r.Header.Get("X-NoahDrive") != "1" {
-				http.Error(w, "Nur am Gerät mit dem Stick möglich", http.StatusForbidden)
+			if !isLocal(r) && r.URL.Path != "/api/fragen" && !(container.an && r.URL.Path == "/api/anmelden") || r.Header.Get("X-NoahDrive") != "1" {
+				httpErr(w, http.StatusForbidden, nurHier)
 				return
 			}
 		}
@@ -232,7 +280,11 @@ func dirExists(p string) bool {
 
 func (a *App) appHandler() http.Handler {
 	m := http.NewServeMux()
-	sub, _ := fs.Sub(webFS, "web")
+	var sub fs.FS
+	sub, _ = fs.Sub(webFS, "web")
+	if container.an {
+		sub = containerWeb{sub}
+	}
 	static := http.FileServerFS(sub)
 	m.HandleFunc("GET /", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Cache-Control", "no-cache")
@@ -258,14 +310,25 @@ func (a *App) appHandler() http.Handler {
 	m.HandleFunc("POST /api/karten/laden", a.hMapDownload)
 	m.HandleFunc("POST /api/auftraege/abbrechen", a.hCancel)
 	m.HandleFunc("POST /api/loeschen", a.hDelete)
-	m.HandleFunc("POST /api/ordner", a.hOpenFolder)
-	m.HandleFunc("POST /api/wlan", a.hLAN)
+	if container.an {
+		m.HandleFunc("POST /api/anmelden", container.hAnmelden)
+		m.HandleFunc("POST /api/abmelden", container.hAbmelden)
+		m.HandleFunc("GET /api/auto", a.hAuto)
+		m.HandleFunc("POST /api/auto", a.hAutoSetzen)
+	} else {
+		// Im Container gibt es weder Bildschirm noch USB-Stick, und beenden soll ihn nur Docker.
+		m.HandleFunc("POST /api/ordner", a.hOpenFolder)
+		m.HandleFunc("POST /api/wlan", a.hLAN)
+		m.HandleFunc("GET /api/schreiben", a.hLaufwerke)
+		m.HandleFunc("POST /api/schreiben", a.hSchreiben)
+		m.HandleFunc("POST /api/schreiben/helfer", a.hHelfer)
+		m.HandleFunc("POST /api/beenden", func(w http.ResponseWriter, r *http.Request) {
+			writeJSON(w, map[string]bool{"ok": true})
+			go func() { time.Sleep(200 * time.Millisecond); close(a.quit) }()
+		})
+	}
 	m.HandleFunc("GET /api/lesezeichen", a.hBookmarks)
 	m.HandleFunc("POST /api/lesezeichen", a.hBookmarkToggle)
-	m.HandleFunc("POST /api/beenden", func(w http.ResponseWriter, r *http.Request) {
-		writeJSON(w, map[string]bool{"ok": true})
-		go func() { time.Sleep(200 * time.Millisecond); close(a.quit) }()
-	})
 	m.HandleFunc("GET /karten/{name}", a.hMapFile)
 	m.HandleFunc("GET /api/extras", a.hExtras)
 	m.HandleFunc("GET /api/aktualisierungen", a.hUpdates)
@@ -278,9 +341,6 @@ func (a *App) appHandler() http.Handler {
 	m.HandleFunc("POST /api/pakete/groesse", a.hPaketeGroesse)
 	m.HandleFunc("POST /api/pakete/laden", a.hPaketeLaden)
 	m.Handle("GET /pakete/", a.paketeHandler())
-	m.HandleFunc("GET /api/schreiben", a.hLaufwerke)
-	m.HandleFunc("POST /api/schreiben", a.hSchreiben)
-	m.HandleFunc("POST /api/schreiben/helfer", a.hHelfer)
 	m.HandleFunc("POST /api/fragen", a.hAsk)
 	m.HandleFunc("GET /api/fragen/{id}", a.hAskState)
 	m.HandleFunc("GET /api/fragen/naechste", a.hAskNext)
@@ -305,6 +365,9 @@ func (a *App) appHandler() http.Handler {
 func (a *App) hStatus(w http.ResponseWriter, r *http.Request) {
 	v := map[string]any{"version": version, "contentPort": a.contentPort, "port": a.port, "lokal": isLocal(r),
 		"frei": freeSpace(a.root), "fat32": isFAT32(a.root), "wlan": a.lanIPs(), "wlanAn": !a.settings.WlanAus, "assistent": a.fragen.bereit()}
+	if container.an {
+		v["container"], v["contentPort"] = true, portAus("NOAHDRIVE_INHALT_PORT", a.contentPort)
+	}
 	if isLocal(r) {
 		v["ordner"] = a.root
 	}
@@ -325,5 +388,32 @@ func writeJSON(w http.ResponseWriter, v any) {
 func httpErr(w http.ResponseWriter, code int, msg string) {
 	w.Header().Set("Content-Type", "application/json; charset=utf-8")
 	w.WriteHeader(code)
-	json.NewEncoder(w).Encode(map[string]string{"fehler": msg})
+	json.NewEncoder(w).Encode(map[string]string{"fehler": wort(msg)})
+}
+
+// httpFehler ist ein Fehler mit dem passenden Code für den Browser.
+type httpFehler struct {
+	code int
+	text string
+}
+
+func (e *httpFehler) Error() string { return e.text }
+
+func konflikt(err error) error {
+	if err != nil {
+		return &httpFehler{409, err.Error()}
+	}
+	return nil
+}
+
+func antworte(w http.ResponseWriter, err error) {
+	var he *httpFehler
+	switch {
+	case err == nil:
+		writeJSON(w, map[string]bool{"ok": true})
+	case errors.As(err, &he):
+		httpErr(w, he.code, he.text)
+	default:
+		httpErr(w, 500, err.Error())
+	}
 }

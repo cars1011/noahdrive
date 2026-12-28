@@ -66,32 +66,28 @@ func (a *App) hExtraDownload(w http.ResponseWriter, r *http.Request) {
 		Ersetzen bool
 	}
 	json.NewDecoder(r.Body).Decode(&in)
+	antworte(w, a.ladeExtra(in.ID, in.Ersetzen))
+}
+
+func (a *App) ladeExtra(id string, ersetzen bool) error {
 	for _, e := range extras {
-		if e.ID != in.ID {
+		if e.ID != id {
 			continue
 		}
 		dst := a.extraPath(e)
-		if _, err := os.Stat(dst); err == nil && !in.Ersetzen {
-			httpErr(w, 409, "Diese Datei ist schon auf dem Stick")
-			return
+		if _, err := os.Stat(dst); err == nil && !ersetzen {
+			return &httpFehler{409, "Diese Datei ist schon auf dem Stick"}
 		}
 		if err := a.space(e.Groesse); err != nil {
-			httpErr(w, 409, err.Error())
-			return
+			return &httpFehler{409, err.Error()}
 		}
 		os.MkdirAll(filepath.Dir(dst), 0o755)
-		err := a.jobs.start(e.Titel, e.Datei, e.Groesse, func(ctx context.Context, set func(func(*job))) error {
+		return konflikt(a.jobs.start(e.Titel, e.Datei, e.Groesse, func(ctx context.Context, set func(func(*job))) error {
 			if e.sum == "" {
 				return downloadPDF(ctx, e.url, dst, set)
 			}
 			return fetchVerified(ctx, []string{e.url}, e.sum, e.Groesse, dst, set)
-		})
-		if err != nil {
-			httpErr(w, 409, err.Error())
-			return
-		}
-		writeJSON(w, map[string]bool{"ok": true})
-		return
+		}))
 	}
-	httpErr(w, 404, "Unbekannter Inhalt")
+	return &httpFehler{404, "Unbekannter Inhalt"}
 }

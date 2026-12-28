@@ -85,7 +85,7 @@ func (a *App) hAskState(w http.ResponseWriter, r *http.Request) {
 	for _, x := range a.fragen.all {
 		if x.ID == r.PathValue("id") {
 			if !x.Fertig && time.Since(a.fragen.zuletzt) > 3*time.Minute {
-				x.Fertig, x.Fehler = true, "Der Rechner mit dem Stick antwortet nicht mehr."
+				x.Fertig, x.Fehler = true, wort("Der Rechner mit dem Stick antwortet nicht mehr.")
 			}
 			writeJSON(w, x)
 			return
@@ -97,7 +97,7 @@ func (a *App) hAskState(w http.ResponseWriter, r *http.Request) {
 // hAskNext gibt dem Browser am Rechner die nächste Frage oder wartet kurz auf eine.
 func (a *App) hAskNext(w http.ResponseWriter, r *http.Request) {
 	if !isLocal(r) {
-		httpErr(w, 403, "Nur am Gerät mit dem Stick möglich")
+		httpErr(w, 403, nurHier)
 		return
 	}
 	f := &a.fragen

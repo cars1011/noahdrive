@@ -5,6 +5,7 @@ import { gemerkteSprache } from "./sprachen.js";
 import { haftungLang, haftungSeite } from "./haftung.js";
 import { linuxAnsicht } from "./linux.js";
 import { pdfTexteLesen } from "./texte.js";
+import { anmeldung, abmelden } from "./container.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const main = $("#haupt");
@@ -44,7 +45,7 @@ export function groesse(n) {
 }
 export const zahl = n => n.toLocaleString("de-DE");
 export const pfadTeile = p => p.split("/").map(encodeURIComponent).join("/");
-export const inhalt = p => `http://${location.hostname}:${status.contentPort}${p}`;
+export const inhalt = p => `${location.protocol}//${location.hostname}:${status.contentPort}${p}`;
 export const leseLink = (id, pfad) => `#/lesen/${id}/${pfadTeile(pfad)}`;
 
 // ---- Bibliothek ----
@@ -55,7 +56,7 @@ async function start() {
       h("p", {}, "Lade einmal mit Internet, was du offline brauchst: Wikipedia, Reiseführer, Medizinwissen oder Karten. Danach läuft alles ohne Netz."),
       h("p", {}, "Schon dabei sind ", h("a", { href: "#/anleitungen" }, "kurze Anleitungen"), " mit Zeichnungen, von Erster Hilfe über Wasser und Essen bis zum Garten."),
       haftungLang(gemerkteSprache()), await sprachzeile(),
-      h("div", { class: "zeile" }, status.lokal && h("a", { class: "knopf haupt", href: "#/laden" }, "Paket auswählen"), h("a", { class: "knopf", href: "#/dateien" }, "Eigene Dateien ablegen")));
+      h("div", { class: "zeile" }, (status.lokal || status.container) && h("a", { class: "knopf haupt", href: "#/laden" }, "Paket auswählen"), h("a", { class: "knopf", href: "#/dateien" }, "Eigene Dateien ablegen")));
     return;
   }
   seite(h("h1", {}, "Bibliothek"), haftungLang(gemerkteSprache()), await sprachzeile(),
@@ -184,7 +185,7 @@ async function dateien() {
   pdfTexteLesen();
   seite(h("h1", {}, "Eigene Dateien"),
     h("p", { class: "leise" }, "Kopiere PDFs, Bilder oder Notizen in den Ordner „Inhalte/Dateien“ auf dem Stick. Sie erscheinen hier, und die Suche findet auch den Text in PDFs."),
-    status.lokal && await extrasListe("buch"), b.dateien.length > 0 && h("h2", {}, "Auf dem Stick"), status.lokal && h("div", { class: "zeile" }, h("button", { onclick: versuch(() => api("ordner", {})) }, "Ordner öffnen"), h("button", { class: "still", onclick: zeige }, "Neu einlesen")),
+    status.lokal && await extrasListe("buch"), b.dateien.length > 0 && h("h2", {}, "Auf dem Stick"), status.lokal && h("div", { class: "zeile" }, !status.container && h("button", { onclick: versuch(() => api("ordner", {})) }, "Ordner öffnen"), h("button", { class: "still", onclick: zeige }, "Neu einlesen")),
     b.dateien.length ? h("ul", { class: "liste" }, b.dateien.map(d => h("li", {}, h("a", { class: "w", href: inhalt("/d/" + pfadTeile(d.pfad)), target: "_blank", rel: "noopener" }, d.pfad), h("span", { class: "leise zahl" }, groesse(d.groesse)))))
       : h("p", {}, "Hier liegt noch nichts."));
 }
@@ -200,6 +201,7 @@ const GEBIETE = [
   ["Sachsen-Anhalt", [10.56, 50.93, 13.19, 53.05]], ["Schleswig-Holstein und Hamburg", [7.86, 53.35, 11.32, 55.06]], ["Thüringen", [9.87, 50.2, 12.66, 51.65]],
   ["Europa", [-25, 34, 45, 72]], ["Welt", [-180, -85, 180, 85]]];
 async function laden(teil) {
+  if (!status.lokal && status.container) return seite(h("h1", {}, "Inhalte laden"), anmeldung());
   if (!status.lokal) return seite(h("h1", {}, "Nur am Gerät mit dem Stick"), h("p", {}, "Inhalte lädst du an dem Rechner, in dem der Stick steckt."));
   if (teil === "karten") return ladeKarten();
   if (teil === "linux") return void (location.hash = "#/linux");
@@ -268,14 +270,14 @@ function ladeKarten() {
 
 // ---- Stick ----
 async function stick() {
-  status = await api("status");
+  await ladeStatus();
   const b = await api("bibliothek");
   const weg = (art, datei, text) => h("button", { class: "still", onclick: versuch(async () => {
     if (!confirm(`${text || datei} vom Stick löschen? Zum Wiederherstellen musst du die Datei neu laden.`)) return;
     await api("loeschen", { art, datei }); melde("Gelöscht."); zeige();
   }) }, "Löschen");
   const reihe = (t, n, k) => h("li", {}, h("span", { class: "w" }, t), h("span", { class: "leise zahl" }, groesse(n)), status.lokal && k);
-  const an = status.wlanAn, qr = an && status.wlan.length ? (await import("./vendor/qrcode.mjs")).default : null;
+  const cont = status.container, an = cont || status.wlanAn, qr = an && status.wlan.length ? (await import("./vendor/qrcode.mjs")).default : null;
   const code = url => { const q = qr(0, "M"); q.addData(url); q.make(); return h("img", { class: "qr", alt: "QR-Code für " + url, src: q.createDataURL(6, 12) }); };
   seite(h("h1", {}, "Stick"), h("p", {}, `Frei: ${groesse(status.frei)}`, status.ordner ? h("span", { class: "leise" }, ` in ${status.ordner}`) : ""), fat32Hinweis(),
     h("h2", {}, "Belegt durch"),
@@ -288,7 +290,11 @@ async function stick() {
       b.pakete.map(p => reihe(h("span", {}, "Paketquelle: " + p.titel, !p.fertig && h("p", {}, "Unvollständig")), p.groesse, weg("pakete", p.ordner, "Die Paketquelle " + p.titel))),
       b.teile.map(t => reihe("Unfertiger Download: " + t.name.replace(/\.part$/, ""), t.groesse, weg("archiv", t.name))),
       b.dateien.length > 0 && reihe(h("a", { href: "#/dateien" }, `Eigene Dateien (${zahl(b.dateien.length)})`), b.dateien.reduce((s, d) => s + d.groesse, 0))),
-    status.lokal && [h("h2", {}, "Handy und Tablet"),
+    cont && [h("h2", {}, "Handy und Tablet"),
+      status.wlan.length ? [h("p", {}, "Verbinde das Gerät mit demselben Netz und scanne den Code oder tippe die Adresse ein:"), h("div", { class: "zeile adressen" }, h("figure", {}, code(location.origin), h("figcaption", { class: "zahl" }, location.origin)))]
+        : h("p", {}, "Öffne NoahDrive über die Adresse dieses Rechners im Netz statt über localhost, zum Beispiel http://raspberrypi.local:8480. Dann erscheint hier ein QR-Code."),
+      h("h2", {}, "Verwalten"), status.lokal ? [h("p", {}, "Du bist angemeldet. Das Programm selbst aktualisierst du mit Docker: neues Image holen und den Container neu starten."), abmelden()] : anmeldung()],
+    !cont && status.lokal && [h("h2", {}, "Handy und Tablet"),
       an && status.wlan.length > 0 && [h("p", {}, "Verbinde das Gerät mit demselben WLAN oder Hotspot und scanne den Code oder tippe die Adresse ein:"),
         h("div", { class: "zeile adressen" }, status.wlan.map(ip => { const u = `http://${ip}:${status.port}`; return h("figure", {}, code(u), h("figcaption", { class: "zahl" }, u)); }))],
       an && !status.wlan.length && h("p", {}, "Dieser Rechner ist gerade in keinem lokalen Netz. Sobald er in einem WLAN ist oder selbst einen Hotspot öffnet, erscheint hier die Adresse."),
@@ -345,8 +351,13 @@ async function zeige() {
 $("#suche").addEventListener("submit", e => { e.preventDefault(); const q = $("#q").value.trim(); if (q) location.hash = "#/suche/" + encodeURIComponent(q); });
 addEventListener("keydown", e => { if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) { e.preventDefault(); $("#q").focus(); } });
 addEventListener("hashchange", zeige);
+async function ladeStatus() {
+  status = await api("status");
+  // Der Container kennt nur seine eigene Adresse. Die richtige steht in der Adresszeile.
+  if (status.container) { status.port = +location.port || (location.protocol === "https:" ? 443 : 80); status.wlan = /^(localhost|127\.|\[?::1)/.test(location.hostname) ? [] : [location.hostname]; }
+}
 try {
-  [status, lesezeichen] = await Promise.all([api("status"), api("lesezeichen")]);
-  document.querySelectorAll(".nur-lokal").forEach(e => e.hidden = !status.lokal);
+  [, lesezeichen] = await Promise.all([ladeStatus(), api("lesezeichen")]);
+  document.querySelectorAll(".nur-lokal").forEach(e => e.hidden = !status.lokal && !status.container);
   await zeige(); pruefeAuftraege(); if (status.lokal) { setTimeout(pdfTexteLesen, 1500); dieneAnderen(); }
 } catch (e) { seite(h("h1", {}, "Keine Verbindung"), h("p", {}, e.message)); }

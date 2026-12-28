@@ -16,7 +16,8 @@ import (
 // Rechners, damit Handys und Tablets mitlesen können. Öffentliche Adressen bleiben zu.
 
 type settings struct {
-	WlanAus bool `json:"wlanAus"`
+	WlanAus bool   `json:"wlanAus"`
+	Auto    string `json:"auto,omitempty"` // nur im Container: Abstand der Aktualisierung, siehe auto.go
 }
 
 func (a *App) settingsFile() string {
@@ -28,6 +29,12 @@ func (a *App) loadSettings() (s settings) {
 		json.Unmarshal(b, &s)
 	}
 	return
+}
+
+// saveSettings erwartet, dass lanMu gehalten wird.
+func (a *App) saveSettings() error {
+	b, _ := json.Marshal(a.settings)
+	return os.WriteFile(a.settingsFile(), b, 0o644)
 }
 
 func privateIPs() []string {
@@ -114,9 +121,8 @@ func (a *App) hLAN(w http.ResponseWriter, r *http.Request) {
 	}
 	a.lanMu.Lock()
 	a.settings.WlanAus = !in.An
-	b, _ := json.Marshal(a.settings)
+	a.saveSettings()
 	a.lanMu.Unlock()
-	os.WriteFile(a.settingsFile(), b, 0o644)
 	a.syncLAN()
 	writeJSON(w, map[string]any{"wlan": a.lanIPs()})
 }
