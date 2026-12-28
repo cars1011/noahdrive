@@ -293,7 +293,7 @@ async function stick() {
     cont && [h("h2", {}, "Handy und Tablet"),
       status.wlan.length ? [h("p", {}, "Verbinde das Gerät mit demselben Netz und scanne den Code oder tippe die Adresse ein:"), h("div", { class: "zeile adressen" }, h("figure", {}, code(location.origin), h("figcaption", { class: "zahl" }, location.origin)))]
         : h("p", {}, "Öffne NoahDrive über die Adresse dieses Rechners im Netz statt über localhost, zum Beispiel http://raspberrypi.local:8480. Dann erscheint hier ein QR-Code."),
-      h("h2", {}, "Verwalten"), status.lokal ? [h("p", {}, "Du bist angemeldet. Das Programm selbst aktualisierst du mit Docker: neues Image holen und den Container neu starten."), abmelden()] : anmeldung()],
+      h("h2", {}, "Verwalten"), status.lokal ? [status.ohnePasswort ? h("div", { class: "hinweis" }, "Verwalten geht hier ohne Passwort, so ist es mit NOAHDRIVE_OHNE_PASSWORT eingestellt. Jeder im Netz kann Inhalte laden und löschen.") : h("p", {}, "Du bist angemeldet."), h("p", {}, "Das Programm selbst aktualisierst du mit Docker: neues Image holen und den Container neu anlegen."), !status.ohnePasswort && abmelden()] : anmeldung()],
     !cont && status.lokal && [h("h2", {}, "Handy und Tablet"),
       an && status.wlan.length > 0 && [h("p", {}, "Verbinde das Gerät mit demselben WLAN oder Hotspot und scanne den Code oder tippe die Adresse ein:"),
         h("div", { class: "zeile adressen" }, status.wlan.map(ip => { const u = `http://${ip}:${status.port}`; return h("figure", {}, code(u), h("figcaption", { class: "zahl" }, u)); }))],

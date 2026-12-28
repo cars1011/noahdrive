@@ -48,7 +48,13 @@ docker run -d --name noahdrive --restart unless-stopped \
 docker logs noahdrive
 ```
 
-Der zweite Befehl zeigt das Passwort zum Verwalten. Öffne dann `http://ADRESSE-DES-GERÄTS:8480`, am selben Rechner `http://localhost:8480`. Lesen kann jeder im Netz, zum Laden und Löschen meldest du dich unter „Speicher“ an. Gib die Ports nicht ins Internet frei.
+**1. Öffnen:** Tippe im Browser `http://ADRESSE-DES-GERÄTS:8480` ein, am selben Rechner `http://localhost:8480`. Die Adresse eines Raspberry Pi zeigt dort `hostname -I`, oft geht auch `http://raspberrypi.local:8480`.
+
+**2. Passwort:** Lesen kann jeder im Netz ohne Passwort. Zum Laden, Aktualisieren und Löschen meldest du dich unter „Speicher“ an. Das Passwort steht in der Ausgabe von `docker logs noahdrive` in der Zeile „Passwort zum Verwalten“. Mit `-e NOAHDRIVE_PASSWORT=…` legst du ein eigenes fest, mit `-e NOAHDRIVE_OHNE_PASSWORT=ja` schaltest du es ab. Dann kann jeder im Netz Inhalte laden und löschen.
+
+**3. Inhalte laden:** Wähle unter „Inhalte laden“ ein Paket, das auf deinen Speicher passt.
+
+**Die zwei Ports:** `8480` ist die Adresse, die du öffnest. `8481` liefert der Oberfläche nur die Inhalte, etwa Wikipedia-Seiten. Gib beide mit `-p` frei, sonst bleiben Artikel leer. Gib sie nicht ins Internet frei.
 
 **Inhalte aktuell halten:** NoahDrive sucht jede Nacht um 3 Uhr nach neuen Fassungen von allem, was du geladen hast, und lädt sie. Die alte Fassung verschwindet erst, wenn die neue vollständig geladen und geprüft ist. So lange braucht beides Platz. Den Abstand änderst du unter „Inhalte laden“, „Aktualisieren“.
 
@@ -58,17 +64,27 @@ Der zweite Befehl zeigt das Passwort zum Verwalten. Öffne dann `http://ADRESSE-
 docker compose pull && docker compose up -d
 ```
 
-**Eigene Festplatte statt Docker-Speicher:** Ersetze `-v noahdrive:/daten` durch `-v /mnt/platte/NoahDrive:/daten` und gib den Ordner einmal frei: `sudo chown -R 65532 /mnt/platte/NoahDrive`. Auch der NoahDrive-Ordner auf einem USB-Stick (exFAT) lässt sich einbinden. Statt `chown` startest du den Container dann mit `--user "$(id -u):$(id -g)"`.
+**Eigene Festplatte statt Docker-Speicher:** Ersetze `-v noahdrive:/daten` durch `-v /mnt/platte/NoahDrive:/daten`. Die Rechte richtet NoahDrive beim Start selbst ein: Es benutzt den Ordner als dessen Besitzer und läuft danach ohne Root-Rechte. Auch der NoahDrive-Ordner auf einem USB-Stick lässt sich so einbinden.
 
 | Einstellung | Bedeutung |
 | --- | --- |
 | `NOAHDRIVE_PASSWORT` | eigenes Passwort zum Verwalten, mindestens 8 Zeichen |
+| `NOAHDRIVE_OHNE_PASSWORT` | `ja`: Verwalten ohne Passwort, für jeden im Netz |
 | `NOAHDRIVE_AKTUALISIEREN` | `täglich` (Standard), `wöchentlich`, `monatlich` oder `aus` |
 | `NOAHDRIVE_UHRZEIT` | Uhrzeit der Suche, Standard `03:00` |
 | `NOAHDRIVE_PORT` | anderer Port, der nächste gilt für Inhalte. Beide mit `-p` freigeben, innen und außen gleich |
 | `NOAHDRIVE_HOSTS` | weitere erlaubte Rechnernamen, mit Komma getrennt |
 
 **KI im Container:** Die KI rechnet weiter im Browser, nicht im Container. Browser erlauben das nur unter `localhost`. Läuft NoahDrive auf einem Raspberry Pi, öffne am PC zuerst `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 BENUTZER@raspberrypi.local` und dann `http://localhost:8480`. Bleibt das Fenster angemeldet offen, beantwortet der PC auch Fragen von Handys. USB-Sticks beschreiben kann der Container nicht.
+
+**Wenn etwas nicht klappt**
+
+| Meldung | Lösung |
+| --- | --- |
+| „404 page not found“ | Du hast Port 8481 geöffnet. Nimm 8480. Ab Version 0.11 leitet NoahDrive selbst weiter. |
+| „Der Ordner /daten ist für NoahDrive nicht beschreibbar“ | Hole das neueste Image. In einer eigenen compose.yaml mit `cap_drop` brauchst du auch die Zeile `cap_add` aus der [Vorlage](https://github.com/cars1011/noahdrive/blob/main/compose.yaml). |
+| Artikel bleiben leer | Port 8481 ist nicht freigegeben. |
+| „Unzulässiger Host“ | Öffne NoahDrive über die IP-Adresse oder trage den Namen in `NOAHDRIVE_HOSTS` ein. |
 
 ## Wichtig zu wissen
 
@@ -160,7 +176,13 @@ docker run -d --name noahdrive --restart unless-stopped \
 docker logs noahdrive
 ```
 
-The second command shows the management password. Then open `http://DEVICE-ADDRESS:8480`, or `http://localhost:8480` on the same computer. Anyone on the network can read; to download or delete content, sign in under "Speicher" (storage). Do not expose the ports to the internet.
+**1. Open it:** enter `http://DEVICE-ADDRESS:8480` in your browser, or `http://localhost:8480` on the same computer. On a Raspberry Pi, `hostname -I` shows its address; `http://raspberrypi.local:8480` often works too.
+
+**2. Password:** anyone on the network can read without a password. To download, update or delete content, sign in under "Speicher" (storage). The password is in the output of `docker logs noahdrive`, on the line "Passwort zum Verwalten". Set your own with `-e NOAHDRIVE_PASSWORT=…`, or turn it off with `-e NOAHDRIVE_OHNE_PASSWORT=ja`. Anyone on the network can then download and delete content.
+
+**3. Load content:** under "Inhalte laden" (load content), pick a bundle that fits your storage.
+
+**The two ports:** `8480` is the address you open. `8481` only delivers content to the interface, such as Wikipedia pages. Publish both with `-p`, otherwise articles stay blank. Do not expose them to the internet.
 
 **Keeping content current:** every night at 3 a.m. NoahDrive looks for new editions of everything you have downloaded and fetches them. The old edition is only removed once the new one is complete and verified, so both need space until then. Change the interval under "Inhalte laden", "Aktualisieren".
 
@@ -170,17 +192,27 @@ The second command shows the management password. Then open `http://DEVICE-ADDRE
 docker compose pull && docker compose up -d
 ```
 
-**Your own disk instead of Docker storage:** replace `-v noahdrive:/daten` with `-v /mnt/disk/NoahDrive:/daten` and give the container access once: `sudo chown -R 65532 /mnt/disk/NoahDrive`. The NoahDrive folder on a USB stick (exFAT) can be mounted too. Instead of `chown`, start the container with `--user "$(id -u):$(id -g)"`.
+**Your own disk instead of Docker storage:** replace `-v noahdrive:/daten` with `-v /mnt/disk/NoahDrive:/daten`. NoahDrive sets up the permissions itself when it starts: it uses the folder as its owner and then runs without root rights. The NoahDrive folder on a USB stick can be mounted the same way.
 
 | Setting | Meaning |
 | --- | --- |
 | `NOAHDRIVE_PASSWORT` | your own management password, at least 8 characters |
+| `NOAHDRIVE_OHNE_PASSWORT` | `ja` (yes): manage without a password, for anyone on the network |
 | `NOAHDRIVE_AKTUALISIEREN` | `täglich` (daily, default), `wöchentlich` (weekly), `monatlich` (monthly) or `aus` (off) |
 | `NOAHDRIVE_UHRZEIT` | time of the check, default `03:00` |
 | `NOAHDRIVE_PORT` | a different port; the next one up serves content. Publish both with `-p`, same number inside and outside |
 | `NOAHDRIVE_HOSTS` | additional allowed host names, separated by commas |
 
 **AI in the container:** the AI still runs in the browser, not in the container, and browsers only allow that on `localhost`. If NoahDrive runs on a Raspberry Pi, first run `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 USER@raspberrypi.local` on your PC, then open `http://localhost:8480`. While that window stays open and signed in, the PC also answers questions from phones. The container cannot write USB sticks.
+
+**If something goes wrong**
+
+| Message | Solution |
+| --- | --- |
+| "404 page not found" | You opened port 8481. Use 8480. From version 0.11 on, NoahDrive redirects by itself. |
+| "Der Ordner /daten ist für NoahDrive nicht beschreibbar" (folder not writable) | Pull the newest image. In your own compose.yaml with `cap_drop` you also need the `cap_add` line from the [template](https://github.com/cars1011/noahdrive/blob/main/compose.yaml). |
+| Articles stay blank | Port 8481 is not published. |
+| "Unzulässiger Host" (host not allowed) | Open NoahDrive by its IP address or add the name to `NOAHDRIVE_HOSTS`. |
 
 ## Good to know
 

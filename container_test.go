@@ -139,3 +139,43 @@ func TestAutoErneuertKarte(t *testing.T) {
 	}
 	t.Fatal("Karte nicht erneuert", a.jobs.list())
 }
+
+func TestContainerOhnePasswort(t *testing.T) {
+	a := imContainer(t)
+	t.Setenv("NOAHDRIVE_OHNE_PASSWORT", "ja")
+	if err := container.einrichten(a); err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() { container.offen = false })
+	ruf := func(host string, kopf bool) int {
+		r := httptest.NewRequest("POST", "http://"+host+"/api/auto", strings.NewReader(`{"abstand":"aus"}`))
+		if kopf {
+			r.Header.Set("X-NoahDrive", "1")
+		}
+		w := httptest.NewRecorder()
+		a.appHandler().ServeHTTP(w, r)
+		return w.Code
+	}
+	if c := ruf("192.168.1.5:8480", true); c != 200 {
+		t.Error("ohne Passwort abgelehnt:", c)
+	}
+	// Fremde Webseiten dürfen auch dann nichts ändern.
+	if ruf("192.168.1.5:8480", false) != 403 || ruf("boese.example:8480", true) != 403 {
+		t.Error("fremde Webseite kann verwalten")
+	}
+	t.Setenv("NOAHDRIVE_OHNE_PASSWORT", "nein")
+	if err := container.einrichten(a); err != nil || ruf("192.168.1.5:8480", true) != 403 {
+		t.Error("nein schaltet das Passwort ab", err)
+	}
+}
+
+func TestInhaltePortLeitetWeiter(t *testing.T) {
+	a := imContainer(t)
+	for host, soll := range map[string]string{"raspberrypi.local:8481": "http://raspberrypi.local:8480/", "[::1]:8481": "http://[::1]:8480/"} {
+		w := httptest.NewRecorder()
+		a.contentHandler().ServeHTTP(w, httptest.NewRequest("GET", "http://"+host+"/", nil))
+		if w.Code != 302 || w.Header().Get("Location") != soll {
+			t.Error(host, w.Code, w.Header().Get("Location"))
+		}
+	}
+}

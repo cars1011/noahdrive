@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"cmp"
 	"crypto/hmac"
 	"crypto/rand"
 	"crypto/sha256"
@@ -34,6 +35,7 @@ type containerBetrieb struct {
 	passwort string
 	sitzung  string // Wert des Cookies nach der Anmeldung
 	hinweis  string
+	offen    bool // NOAHDRIVE_OHNE_PASSWORT: jeder im Netz darf verwalten
 	mu       sync.Mutex
 }
 
@@ -75,7 +77,15 @@ func (c *containerBetrieb) einrichten(a *App) error {
 		z.Geheim = rand.Text() + rand.Text()
 	}
 	c.passwort = os.Getenv("NOAHDRIVE_PASSWORT")
-	if c.passwort != "" {
+	c.offen = false
+	switch strings.ToLower(strings.TrimSpace(os.Getenv("NOAHDRIVE_OHNE_PASSWORT"))) {
+	case "1", "ja", "true", "yes", "an", "on":
+		c.offen = true
+	}
+	if c.offen {
+		c.passwort = cmp.Or(z.Passwort, rand.Text()) // ungenutzt, solange offen gilt
+		c.hinweis = "Verwalten geht ohne Passwort (NOAHDRIVE_OHNE_PASSWORT). Jeder im Netz kann Inhalte laden und löschen."
+	} else if c.passwort != "" {
 		if len([]rune(c.passwort)) < 8 {
 			return errors.New("NOAHDRIVE_PASSWORT braucht mindestens 8 Zeichen.")
 		}
@@ -114,7 +124,7 @@ func schreibeGeheim(p string, b []byte) error {
 }
 
 func nichtBeschreibbar(ordner string, err error) error {
-	return fmt.Errorf("Der Ordner %s ist für NoahDrive nicht beschreibbar (%v).\nNoahDrive läuft als Benutzer %d. Gib ihm den Ordner auf dem Rechner frei, zum Beispiel mit:\n  sudo chown -R %d DEIN_ORDNER", ordner, err, os.Getuid(), os.Getuid())
+	return fmt.Errorf("Der Ordner %s ist für NoahDrive nicht beschreibbar (%v).\nNoahDrive läuft als Benutzer %d. Starte den Container ohne --user (in compose.yaml ohne user:) und mit\ncap_add: [CHOWN, DAC_OVERRIDE, SETGID, SETUID], dann richtet NoahDrive die Rechte selbst ein.\nOder gib ihm den Ordner auf dem Rechner frei:\n  sudo chown -R %d DEIN_ORDNER", ordner, err, os.Getuid(), os.Getuid())
 }
 
 // handbuecherAblegen kopiert die Handbücher aus dem Image zu den eigenen Dateien, falls sie dort fehlen.
@@ -164,6 +174,9 @@ func (c *containerBetrieb) kennt(host string) bool {
 const keks = "noahdrive"
 
 func (c *containerBetrieb) angemeldet(r *http.Request) bool {
+	if c.offen {
+		return true
+	}
 	k, err := r.Cookie(keks)
 	return err == nil && subtle.ConstantTimeCompare([]byte(k.Value), []byte(c.sitzung)) == 1
 }

@@ -13,7 +13,7 @@ if [ "$art" = browser ]; then
   curl -fsSL --retry 5 -o "$d/Inhalte/KI-Modelle/klein.gguf" https://huggingface.co/ggml-org/models/resolve/main/tinyllamas/stories260K.gguf
 fi
 chmod -R a+rwX "$d"
-docker run -d --name "$name" --platform "$plattform" --read-only --cap-drop ALL --security-opt no-new-privileges --user "$(id -u):$(id -g)" \
+docker run -d --name "$name" --platform "$plattform" --read-only --cap-drop ALL --cap-add CHOWN --cap-add DAC_OVERRIDE --cap-add SETGID --cap-add SETUID --security-opt no-new-privileges \
   -p "127.0.0.1:$port:$port" -p "127.0.0.1:$((port + 1)):$((port + 1))" -v "$d:/daten" \
   -e NOAHDRIVE_PORT="$port" -e NOAHDRIVE_PASSWORT=nur-zum-pruefen -e NOAHDRIVE_AKTUALISIEREN=aus "$image" >/dev/null
 ruf() { curl -fsS --noproxy localhost --max-time 20 "http://localhost:$port$1" "${@:2}"; }

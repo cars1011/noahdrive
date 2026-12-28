@@ -6,22 +6,27 @@ services:
     container_name: noahdrive
     restart: unless-stopped
     ports:
+      # Im Browser öffnest du http://ADRESSE-DES-GERÄTS:8480
       - "8480:8480"
+      # Liefert der Oberfläche nur die Inhalte. Muss frei sein, wird aber nicht selbst geöffnet.
       - "8481:8481"
     volumes:
       # Hier liegen alle Inhalte. Für eine eigene Festplatte ersetze "noahdrive" durch
-      # deren Ordner, zum Beispiel /mnt/platte/NoahDrive, und gib ihn einmal frei:
-      #   sudo chown -R 65532 /mnt/platte/NoahDrive
+      # deren Ordner, zum Beispiel /mnt/platte/NoahDrive. Die Rechte richtet NoahDrive selbst ein.
       - noahdrive:/daten
     environment:
       TZ: Europe/Berlin
       # Passwort zum Verwalten, mindestens 8 Zeichen. Leer: NoahDrive erzeugt eines, siehe docker logs noahdrive
       NOAHDRIVE_PASSWORT: ""
+      # Auf "ja" gesetzt braucht das Verwalten kein Passwort. Dann kann jeder im Netz Inhalte laden und löschen.
+      NOAHDRIVE_OHNE_PASSWORT: "nein"
       # Neue Fassungen der Inhalte suchen und laden: täglich, wöchentlich, monatlich oder aus
       NOAHDRIVE_AKTUALISIEREN: täglich
       NOAHDRIVE_UHRZEIT: "03:00"
     read_only: true
     cap_drop: [ALL]
+    # Nur für den Start: Rechte am Ordner einrichten, dann läuft NoahDrive ohne Root-Rechte.
+    cap_add: [CHOWN, DAC_OVERRIDE, SETGID, SETUID]
     security_opt: ["no-new-privileges:true"]
 volumes:
   noahdrive:

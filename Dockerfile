@@ -11,9 +11,11 @@ RUN mkdir -p /app/lizenzen /leer && cp -r ki handbuecher /app/ && cp lizenzen/* 
 ARG TARGETOS TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w" -o /app/noahdrive .
 
-FROM gcr.io/distroless/static-debian13:nonroot
+FROM gcr.io/distroless/static-debian13:latest
 COPY --from=bau /app /app
 COPY --from=bau --chown=65532:65532 /leer /daten
+# Startet als root, richtet die Rechte am Ordner ein und läuft dann ohne Root-Rechte weiter (benutzer_linux.go).
+USER 0:0
 ENV NOAHDRIVE_CONTAINER=1
 VOLUME /daten
 EXPOSE 8480 8481

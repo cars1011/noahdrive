@@ -12,6 +12,7 @@ import (
 	"io/fs"
 	"math/rand/v2"
 	"mime"
+	"net"
 	"net/http"
 	"net/url"
 	"os"
@@ -333,6 +334,14 @@ func inject(b []byte) []byte {
 func (a *App) contentHandler() http.Handler {
 	m := http.NewServeMux()
 	m.HandleFunc("GET /z/{id}/{path...}", a.hContent)
+	// Wer den Port der Inhalte direkt öffnet, soll zur Oberfläche finden.
+	m.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
+		host := r.Host
+		if h, _, err := net.SplitHostPort(host); err == nil {
+			host = h
+		}
+		http.Redirect(w, r, fmt.Sprintf("http://%s/", net.JoinHostPort(strings.Trim(host, "[]"), strconv.Itoa(a.port))), http.StatusFound)
+	})
 	files := http.FileServer(noDot{http.Dir(a.dateien)})
 	m.Handle("GET /d/", http.StripPrefix("/d", http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		switch strings.ToLower(path.Ext(r.URL.Path)) {

@@ -24,7 +24,7 @@ import (
 //go:embed web
 var webFS embed.FS
 
-const version = "0.10"
+const version = "0.11"
 
 type App struct {
 	root, archive, karten, dateien, modelle, abbilder, anleitungen, pakete, index string
@@ -104,6 +104,9 @@ func main() {
 		fragen: fragen{neu: make(chan struct{}, 1)},
 	}
 	if *containerAn {
+		if err := rechteAblegen(abs); err != nil {
+			fail(err)
+		}
 		if err := container.einrichten(a); err != nil {
 			fail(err)
 		}
@@ -153,7 +156,7 @@ func main() {
 	ende := make(chan os.Signal, 1)
 	signal.Notify(ende, os.Interrupt, syscall.SIGTERM)
 	if container.an {
-		fmt.Printf("\nNoahDrive %s läuft im Container auf den Ports %d und %d.\n%s\n", version, a.port, a.contentPort, container.hinweis)
+		fmt.Printf("\nNoahDrive %s läuft im Container.\nIm Browser öffnen: http://ADRESSE-DES-GERÄTS:%d (am selben Rechner http://localhost:%d)\nPort %d muss auch freigegeben sein, liefert aber nur Inhalte.\n%s\n", version, a.port, a.port, a.contentPort, container.hinweis)
 		go a.scan()
 		go a.autoLauf()
 		<-ende
@@ -366,6 +369,7 @@ func (a *App) hStatus(w http.ResponseWriter, r *http.Request) {
 	v := map[string]any{"version": version, "contentPort": a.contentPort, "port": a.port, "lokal": isLocal(r),
 		"frei": freeSpace(a.root), "fat32": isFAT32(a.root), "wlan": a.lanIPs(), "wlanAn": !a.settings.WlanAus, "assistent": a.fragen.bereit()}
 	if container.an {
+		v["ohnePasswort"] = container.offen
 		v["container"], v["contentPort"] = true, portAus("NOAHDRIVE_INHALT_PORT", a.contentPort)
 	}
 	if isLocal(r) {
