@@ -90,4 +90,15 @@ Tener miedo en una crisis es normal. Ayuda hacer algo: horarios fijos, pequeñas
 
 Teléfono de la esperanza en Alemania, día y noche, gratis: 0800 1110111, 0800 1110222 o 116 123.
 
+## Si ya no quieres vivir
+Es bueno que lo digas. No tienes que pasar por esto a solas. Empieza con una sola llamada.
+- **Hablar con alguien, día y noche, gratis y de forma anónima:** en Alemania 0800 1110111, 0800 1110222 o 116 123, para niños y jóvenes 116 111. En España: 024.
+- **Si corres peligro de hacerte daño ahora, o ya te has herido o has tragado algo:** llama al 112 o al número de emergencias de tu país, o ve a urgencias.
+- **No te quedes a solas.** Ve con alguien de confianza o pídele que venga. Dilo claramente: «Estoy pensando en quitarme la vida».
+- **Si no funciona ningún teléfono:** ve a casa de los vecinos, a los bomberos, a la policía o al hospital.
+- **Pon distancia** entre tú y todo aquello con lo que podrías hacerte daño. Dáselo a alguien o vete a otro sitio.
+- **Nada de alcohol ni drogas.** Piensa ahora solo en las próximas horas, no en todo lo que vendrá después.
+
+**Si se trata de otra persona:** Pregunta con calma y sin rodeos: «¿Estás pensando en quitarte la vida?». La pregunta no le da la idea a nadie. Escucha sin juzgar. No dejes sola a la persona, aleja los objetos peligrosos y buscad ayuda juntos. Si hay peligro inmediato, llama al 112.
+
 @quellen

@@ -1,0 +1,57 @@
+01-erste-hilfe/4 atmet nicht|atmet+nicht|keine atmung|kein puls|herz schlaegt nicht|herz bleibt stehen
+01-erste-hilfe/5 baby+atmet+nicht|baby+atmet nicht|kind+atmet+nicht|kind+atmet nicht|saeugling+atmet+nicht|saeugling+atmet nicht
+01-erste-hilfe/6 verschluckt|steckt im hals|hals+stecken geblieben|erstick*
+01-erste-hilfe/10 brust+schmerz*|brust+weh|brust+sticht|brust+stechen|brust+drueck*|brust+druck|brust+eng|brust+brennt|brustschmerz*|brustkorb+schmerz*|brustkorb+weh|brustenge|brustdruck|engegefuehl|herz+weh|herz+schmerz*|herz+sticht|herz+stechen|herzschmerz*|herzstechen|herzinf*|hertzinf*|herzifark*|herzanfall|herzatta*|herzata*|infarkt|infakt|keine luft|luftnot|atemnot|asthma
+01-erste-hilfe/11 schlaganfall|mund+haengt|mundwinkel|gesicht+haengt|gesicht+schief|lallt|spricht+verwaschen|ploetzlich+gelaehmt
+01-erste-hilfe/12 biene+gestochen|wespe+gestochen|hornisse+gestochen|bienenstich|wespenstich
+01-erste-hilfe/13 verbrannt+hand|verbrannt+finger|verbrannt+arm|verbrannt+bein|verbrannt+haut|verbrannt+fuss|verbrannt+mich|verbrannt+gesicht|heisses wasser+haut|mit heissem wasser|verbrueht
+01-erste-hilfe/14 verstaucht|umgeknickt|gestuerzt|hingefallen|ausgekugelt
+01-erste-hilfe/16 finger+abgeschnitten|finger ab$|nagel+eingetreten|nagel+getreten|zahn+ausgeschlagen|zahn+rausgeschlagen|zahn+rausgefallen
+01-erste-hilfe/20 vergift*|tabletten+geschluckt|tabletten+gegessen|zu viele tabletten|ueberdosis|putzmittel+getrunken|reiniger+getrunken|spuelmittel+getrunken|gift+getrunken|gift+gegessen|giftig+gegessen|pilz*+gegessen+schlecht
+04-gefahren/2 bombenalarm|bombe*|atomkrieg|atombombe|atomunfall|raketenangriff|luftalarm|gasgeruch|es riecht nach gas
+04-gefahren/4 heizung+kaputt|heizung+aus|heizung+geht nicht|keine heizung
+04-gefahren/7 haus+unter wasser|keller+unter wasser|wasser+im keller|keller+vollgelaufen
+04-gefahren/12 habe angst|hab angst|panik*
+08b-unterwegs/9 schlange+gebissen|hund+gebissen
+45-hausmittel/1 fieber*
+45-hausmittel/4 halsweh|hals+weh
+45-hausmittel/7 mir ist schlecht|mir ist uebel|mir+schlecht$|bauchschmerz*|bauchweh|bauch+weh
+45-hausmittel/8 kopfschmerz*|kopfweh|kopf+weh|zahnschmerz*|zahnweh|zahn+weh
+45-hausmittel/10 nicht schlafen|nicht einschlafen|schlaflos*
+50-fallen/1 maeuse+wohnung|maeuse+haus|maeuse+vorrat|maeuse+kueche|ratten+haus|ratten+keller|ratten+vorrat|ratten+wohnung
+50-fallen/5 fische+fang*|fisch+fang*
+04-gefahren/3 strom+weg|kein strom|strom+ausgefallen|strom+faellt+aus|licht+geht+nicht
+04-gefahren/5 grill*+wohnung|grill*+drinnen|grill*+zimmer|grill*+balkon|grill*+heizen|holzkohle+wohnung|stromerzeuger+keller|stromerzeuger+wohnung|stromerzeuger+garage|generator+wohnung|generator+garage|gaskocher+wohnung|gaskocher+zelt
+04-gefahren/6 es brennt$|es brennt bei|feuer+wohnung|feuer+haus|feuer+kueche|pfanne+brennt|fett+brennt|oel+brennt|haus brennt|wohnung brennt|kueche brennt
+24-vorrat/1 lebensmittelvorrat|essensvorrat|notvorrat|vorrat+essen|vorrat+lebensmittel|vorrat+personen|wie viel essen|essen+auf vorrat
+24-vorrat/2 vorrat+einkauf*|vorrat+kaufen|einkaufsliste+vorrat
+24-vorrat/3 vorrat+lager*|mehl+lager*|reis+lager*|nudeln+lager*|abgelaufen+essen|mindesthaltbar*|haltbarkeitsdatum|dose+aufgeblaeht|motten+mehl|motten+vorrat
+24-vorrat/4 kuehlschrank+strom*|kuehlschrank+ohne strom|kuehlschrank+aus|kuehlschrank+kaputt|kuehlschrank+geht nicht|tiefkuehl*+strom*|gefrier*+strom*|gefrier*+aufgetaut|tiefkuehl*+aufgetaut
+24-vorrat/5 koch*+ohne strom|koch*+stromausfall|koch*+kein strom|koch*+strom+weg|essen warm machen+strom*|warmes essen+strom*
+24-vorrat/6 brennstoff+spar*|gas+spar*+koch*
+24-vorrat/7 ohne kochen|ohne zu kochen|kalte mahlzeit*|kalt essen
+41-geburt-baby/1 schwanger*+blut*|schwanger*+schmerz*|schwanger*+fieber|schwanger*+krampf*|schwanger*+bewegt|baby+bauch+bewegt|kind+bauch+bewegt|ungewollt schwanger|schwanger+niemand
+41-geburt-baby/2 geburt vorbereiten|geburt planen|hausgeburt
+41-geburt-baby/3 wehen|fruchtblase|blasensprung
+41-geburt-baby/4 geburt zu hause|geburt zuhause|geburt ohne|geburt helfen|geburt begleiten|geburt im|geburtshilf*|geburt$|baby kommt|kind kommt jetzt|kind kommt zur welt|presswehen|kind bekommen+ohne arzt|baby+entbind*
+41-geburt-baby/5 nabelschnur+zuerst|nabelschnur+vorfall|fuesse+zuerst|po+zuerst|schulter+steckt+geburt|steissgeburt|steisslage|beckenendlage
+41-geburt-baby/6 neugeboren*+atmet|gerade geboren|baby+nach der geburt|neugeboren*
+41-geburt-baby/7 nabelschnur|abnabel*
+41-geburt-baby/8 nachgeburt|plazenta|mutterkuchen|nach der geburt+blut*
+41-geburt-baby/9 wochenbett*|wochenfluss|nach der geburt+traurig|babyblues
+41-geburt-baby/10 baby+trinkt+nicht|saeugling+trinkt+nicht|neugeboren*+trinkt+nicht|baby+krank|baby+gelb|baby+fieber|saeugling+fieber|baby+erbricht|baby+uebergibt|baby+schlapp|baby+ausgetrocknet
+41-geburt-baby/11 baby+stille*|muttermilch|milcheinschuss|zu wenig milch+baby
+41-geburt-baby/12 babymilch|flaeschchen|saeuglingsnahrung|babynahrung|babyflasche*|milchpulver+baby
+41-geburt-baby/13 baby+schreit|baby+weint|baby+schlaf*|baby+schlaef*|baby+warm halten|baby+friert|windel*|baby+schuettel*
+42-medikamente-pflege/1 pflegebeduerftig*|hausnotruf|medikament*+vorrat|medikamentenplan
+42-medikamente-pflege/2 medikament*+ausgeh*|medikament*+gehen+aus|medikament*+leer|medikament*+alle$|medikament*+ausgegangen|keine medikamente|keine tabletten|tabletten+leer|tabletten+ausgegangen|tabletten+gehen+aus|blutdrucktabletten|medikament*+absetzen|tabletten+absetzen|kein insulin|insulin+leer|insulin+ausgegangen
+42-medikamente-pflege/3 insulin|insulin+kuehl*|insulin+warm
+42-medikamente-pflege/4 diabet*|zuckerkrank*|unterzucker*|blutzucker|zucker+zu niedrig|zucker+zu hoch
+42-medikamente-pflege/5 sauerstoffgeraet|sauerstoffflasche*|sauerstoffkonzentrator|sauerstoff+strom*|beatmungsgeraet|beatmet|beatmung+strom*
+42-medikamente-pflege/6 dialys*
+42-medikamente-pflege/7 wundliegen|wund gelegen|wundgelegen|dekubitus|bettlaegerig*|druckgeschwuer*
+42-medikamente-pflege/8 sondennahrung|magensonde|ernaehrungssonde
+42-medikamente-pflege/9 demenz*|ist dement|demente*|alzheimer*|oma+weggelaufen|opa+weggelaufen|mutter+weggelaufen|vater+weggelaufen
+42-medikamente-pflege/10 rollstuhl*
+42-medikamente-pflege/11 blinden*|blinde menschen|blinde person|gehoerlos*|schwerhoerig*|autis*|notruf+ohne+sprechen
+04-gefahren/13 suizid*|selbstmord*|selbsttoet*|selbstverletz*|mich umbring*|sich umbring*|umzubringen|bring*+mich um|bringt+sich um|sich umgebracht|mich toeten|selbst toeten|das leben nehmen|mein leben beenden|leben+ein ende|schluss+leben|nicht mehr leben|will nicht leben|nicht laenger leben|will sterben|will ich sterben|moechte sterben|moechte ich sterben|will nur noch sterben|sterben wollen|lieber tot|waere tot|tot sein|tod sein|lebensmued*|nicht mehr da sein|nicht mehr aufwachen|leben+keinen sinn|leben+sinnlos|alles sinnlos|kein ausweg|keinen ausweg|mir+etwas antun|mir+was antun|sich+etwas antun|mir weh tun|mich ritzen|mich selbst verletz*|kann nicht mehr$|will nicht mehr$|mag nicht mehr$

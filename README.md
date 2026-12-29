@@ -13,17 +13,60 @@
 
 Wissen, wenn das Netz weg ist: NoahDrive macht aus einem USB-Stick eine Offline-Bibliothek. Du steckst den Stick ein, startest das Programm und liest im Browser. Eine Installation ist nicht nötig, und nach dem einmaligen Laden der Inhalte auch kein Internet.
 
+**NoahDrive gibt es in zwei Versionen:**
+
+| Version | Wofür | Hier bekommst du sie |
+| --- | --- | --- |
+| **USB-Stick** | zum Mitnehmen, für Windows, macOS und Linux | [NoahDrive.zip herunterladen](../../releases/latest), dann [loslegen](#loslegen) |
+| **Docker-Image** | dauerhaft im Heimnetz, auf PC oder Raspberry Pi | [NoahDrive auf Docker Hub](https://hub.docker.com/r/usernahme/noahdrive), dann [einrichten](#mit-docker-auf-pc-oder-raspberry-pi) |
+
 ![Der Ratgeber „Erste Hilfe“ in NoahDrive](docs/ratgeber-de.png)
 
-## Was drin ist
+## Alle Funktionen
 
-- **Nachschlagewerke:** Wikipedia, medizinisches Wissen und weitere Archive von Kiwix, die du im Programm auswählst und lädst
-- **20 Ratgeber mit Zeichnungen:** Erste Hilfe, Rettung, Notgepäck, Wasser, Feuer, Orientierung, Knoten, Einwecken, Brot, Garten, Solarstrom und mehr, dazu ein Aussaat- und Erntekalender. Es gibt sie auf Deutsch, Englisch, Spanisch, Französisch, Türkisch, Ukrainisch, Arabisch, Hindi und Chinesisch.
-- **KI-Assistent im Browser:** läuft auf deinem Rechner, ohne Cloud und ohne API, zeigt die Quellen zu seinen Antworten und antwortet in der Sprache der Frage (dieselben neun Sprachen)
-- **Karten** auf Basis von OpenStreetMap
-- **Handbücher:** US Army Survival Manual (gekürzte Fassung) und der FEMA-Leitfaden „Are You Ready?“
-- **Linux:** Images laden, auf einen zweiten Stick schreiben und Paketquellen für die Installation ohne Internet mitnehmen
-- **Handy und Tablet:** Zugriff über dasselbe WLAN per QR-Code
+**Lesen und finden**
+- **Nachschlagewerke:** Wikipedia (nur Einleitungen, ohne oder mit Bildern), WikiMed, Wikivoyage, Wikibooks, iFixit und der ganze Katalog von Kiwix
+- **Suche** über Artikeltitel, Ratgeber, Dateinamen und den Text deiner PDFs
+- **Lesezeichen** und ein Knopf für einen zufälligen Artikel
+- **Eigene Dateien:** PDFs, Bilder und Notizen liegen neben den Archiven auf dem Stick.
+- **Handbücher:** US Army Survival Manual (gekürzt) und FEMA „Are You Ready?“ sind dabei. Erste-Hilfe-Hefte der DGUV und Vorsorge-Hefte des BBK lädt das Programm beim Herausgeber, den BBK-Ratgeber auch in Leichter Sprache, Gebärdensprache und acht Fremdsprachen.
+
+**Hilfe im Notfall**
+- **Notfallknopf:** führt von der Startseite direkt zu den wichtigsten Handgriffen, etwa bei Atemstillstand, starker Blutung, Feuer oder Geburt
+- **23 Ratgeber mit Zeichnungen, auch zum Drucken:** Erste Hilfe, Rettung und Transport, Notgepäck, Gefahren zu Hause, Wasser, Notsignale, Feuer und Unterschlupf, Orientierung, unterwegs zu Fuß, Knoten, Garten, Einwecken, Marmelade, Brot, Herd und Ofen, Lebensmittelvorrat und Kochen ohne Strom, Solarstrom, Heilpflanzen, Geburt und Baby, Medikamente und Pflege, Hausmittel, Fallen, Tiere
+- **Hilfe bei Suizidgedanken** mit Telefonnummern
+- **Aussaat- und Erntekalender** für Mitteleuropa
+- **Neun Sprachen:** Deutsch, Englisch, Spanisch, Französisch, Türkisch, Ukrainisch, Arabisch, Hindi und Chinesisch. Eigene Ratgeber kannst du ergänzen.
+
+**KI-Assistent**
+- läuft im Browser auf deinem Rechner, ohne Cloud und ohne API
+- schlägt in Ratgebern, Archiven und PDFs nach und zeigt die Quellen
+- antwortet in der Sprache der Frage, in denselben neun Sprachen
+- zeigt bei Gesundheit und Gefahr den Wortlaut der Quelle statt eigener Sätze
+- findet auch ohne KI-Modell die passenden Stellen aus den Ratgebern
+- drei Modelle zur Wahl, passend zur Leistung des Rechners. Handys im selben Netz können mitfragen.
+
+**Karten**
+- Karten von OpenStreetMap für Bundesländer, Deutschland, Österreich, die Schweiz, Europa, die Welt oder einen eigenen Ausschnitt
+- vier Detailstufen, Suche nach Orten und Koordinaten
+
+**Laden und aktuell halten**
+- fertige Pakete für Sticks mit 16, 32, 64 und 128 GB
+- unterbrochene Downloads gehen an derselben Stelle weiter
+- alle Inhalte zusammen aktualisieren. Die alte Fassung bleibt, bis die neue geladen und geprüft ist.
+
+**Teilen**
+- **Handy und Tablet:** Zugriff über dasselbe WLAN per QR-Code, ohne App. Die Freigabe lässt sich abschalten.
+- **Weitergeben:** ohne Internet einen weiteren USB-Stick mit deinen geladenen Inhalten erstellen, direkt oder über das Netz
+
+**Linux**
+- Linux Mint, Ubuntu, Lubuntu, Debian, Fedora und Arch laden und einen startfähigen Stick erstellen, als Livesystem oder zur Installation
+- ganze Paketquellen mitnehmen und Programme ohne Internet installieren
+
+**Nur in der Docker-Version**
+- Dauerbetrieb für alle Geräte im Heimnetz, lesen ohne Anmeldung, verwalten mit oder ohne Passwort
+- automatische Suche nach neuen Inhalten: täglich, wöchentlich, monatlich oder aus
+- Startfähige Linux-Sticks schreibt nur die Stick-Version.
 
 ## Loslegen
 
@@ -38,7 +81,7 @@ Wissen, wenn das Netz weg ist: NoahDrive macht aus einem USB-Stick eine Offline-
 
 ## Mit Docker auf PC oder Raspberry Pi
 
-Das Image läuft auf PCs mit Intel oder AMD und auf dem Raspberry Pi 3, 4, 5 und Zero 2 W mit 64-Bit-System. Du brauchst [Docker](https://docs.docker.com/engine/install/).
+Das fertige Image liegt auf [Docker Hub](https://hub.docker.com/r/usernahme/noahdrive). Es läuft auf PCs mit Intel oder AMD und auf dem Raspberry Pi 3, 4, 5 und Zero 2 W mit 64-Bit-System. Du brauchst [Docker](https://docs.docker.com/engine/install/).
 
 ```sh
 docker run -d --name noahdrive --restart unless-stopped \
@@ -75,7 +118,9 @@ docker compose pull && docker compose up -d
 | `NOAHDRIVE_PORT` | anderer Port, der nächste gilt für Inhalte. Beide mit `-p` freigeben, innen und außen gleich |
 | `NOAHDRIVE_HOSTS` | weitere erlaubte Rechnernamen, mit Komma getrennt |
 
-**KI im Container:** Die KI rechnet weiter im Browser, nicht im Container. Browser erlauben das nur unter `localhost`. Läuft NoahDrive auf einem Raspberry Pi, öffne am PC zuerst `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 BENUTZER@raspberrypi.local` und dann `http://localhost:8480`. Bleibt das Fenster angemeldet offen, beantwortet der PC auch Fragen von Handys. USB-Sticks beschreiben kann der Container nicht.
+**NoahDrive weitergeben:** Öffne die Oberfläche an einem Rechner mit USB-Anschluss und wähle unter „Speicher“ den Punkt „NoahDrive weitergeben“. Du lädst dort das Programm (etwa 100 MB) und kopierst es auf einen USB-Stick. Vom Stick gestartet, holt es die Inhalte über das Netz von deinem Container, ganz ohne Internet. Beide Geräte müssen dafür im selben Netz sein.
+
+**KI im Container:** Die KI rechnet weiter im Browser, nicht im Container. Browser erlauben das nur unter `localhost`. Läuft NoahDrive auf einem Raspberry Pi, öffne am PC zuerst `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 BENUTZER@raspberrypi.local` und dann `http://localhost:8480`. Bleibt das Fenster angemeldet offen, beantwortet der PC auch Fragen von Handys. Direkt auf einen USB-Stick schreiben kann der Container nicht.
 
 **Wenn etwas nicht klappt**
 
@@ -90,7 +135,7 @@ docker compose pull && docker compose up -d
 
 - Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft. Der Kalender gilt nur für Mitteleuropa.
 - Die Menüs außerhalb von Ratgebern und Assistent gibt es bisher nur auf Deutsch.
-- Getestet ist NoahDrive bisher nur unter Linux. Berichte zu Windows und macOS sind willkommen.
+- Getestet ist NoahDrive bisher nur unter Linux. Berichte zu Windows und macOS sind willkommen. Das Beschreiben von USB-Sticks lief bisher nur mit nachgebildeten Laufwerken.
 - Die KI macht Fehler. Ohne passendes Archiv erfindet sie auch Dinge. Prüfe bei Medizin und Gefahr immer die Quelle.
 - Jeder im selben WLAN kann alles auf dem Stick lesen. In fremden Netzen schaltest du die Freigabe unter „Stick“ aus.
 - Der Linux-Bereich löscht den Zielstick vollständig.
@@ -141,17 +186,60 @@ NoahDrive ist ein unabhängiges Projekt und gehört nicht zu Kiwix, Wikimedia od
 
 Knowledge for when the network is gone: NoahDrive turns a USB stick into an offline library. Plug in the stick, start the program and read in your browser. There is nothing to install, and once you have downloaded the content you no longer need the internet.
 
+**NoahDrive comes in two versions:**
+
+| Version | What for | Get it here |
+| --- | --- | --- |
+| **USB stick** | to take with you, for Windows, macOS and Linux | [Download NoahDrive.zip](../../releases/latest), then [get started](#getting-started) |
+| **Docker image** | always on in your home network, on a PC or Raspberry Pi | [NoahDrive on Docker Hub](https://hub.docker.com/r/usernahme/noahdrive), then [set it up](#with-docker-on-a-pc-or-raspberry-pi) |
+
 ![The guides in NoahDrive](docs/guides-en.png)
 
-## What's inside
+## All features
 
-- **Reference works:** Wikipedia, medical knowledge and other Kiwix archives that you pick and download inside the program
-- **20 illustrated guides:** first aid, rescue, emergency bag, water, fire, finding your way, knots, canning, bread, gardening, solar power and more, plus a sowing and harvest calendar. They come in German, English, Spanish, French, Turkish, Ukrainian, Arabic, Hindi and Chinese.
-- **AI assistant in the browser:** runs on your computer with no cloud and no API, shows the sources for its answers and replies in the language of the question (the same nine languages)
-- **Maps** based on OpenStreetMap
-- **Manuals:** US Army Survival Manual (abridged) and the FEMA guide "Are You Ready?"
-- **Linux:** download images, write them to a second stick, and take package repositories along for installing without internet
-- **Phones and tablets:** access over the same Wi-Fi with a QR code
+**Read and find**
+- **Reference works:** Wikipedia (introductions only, without or with pictures), WikiMed, Wikivoyage, Wikibooks, iFixit and the whole Kiwix catalogue
+- **Search** across article titles, guides, file names and the text of your PDFs
+- **Bookmarks** and a button for a random article
+- **Your own files:** PDFs, pictures and notes sit next to the archives on the stick.
+- **Manuals:** the US Army Survival Manual (abridged) and FEMA's "Are You Ready?" are included. The program downloads German first aid booklets (DGUV) and civil protection booklets (BBK) from their publishers. The BBK guide also comes in easy German, German Sign Language and eight foreign languages, including English.
+
+**Help in an emergency**
+- **Emergency button:** leads from the start page straight to the most important steps, for example when someone is not breathing, for heavy bleeding, fire or childbirth
+- **23 illustrated guides, printable too:** first aid, rescue and transport, emergency bag, dangers at home, water, distress signals, fire and shelter, finding your way, travelling on foot, knots, gardening, canning, jam, bread, stove and oven, food supplies and cooking without power, solar power, medicinal plants, birth and baby, medication and care, home remedies, traps, animals
+- **Help for suicidal thoughts** with phone numbers
+- **Sowing and harvest calendar** for Central Europe
+- **Nine languages:** German, English, Spanish, French, Turkish, Ukrainian, Arabic, Hindi and Chinese. You can add your own guides.
+
+**AI assistant**
+- runs in the browser on your computer, with no cloud and no API
+- looks things up in guides, archives and PDFs and shows its sources
+- replies in the language of the question, in the same nine languages
+- for health and danger, shows the wording of the source instead of its own sentences
+- finds the matching passages in the guides even without an AI model
+- three models to choose from, depending on how powerful your computer is. Phones on the same network can ask questions too.
+
+**Maps**
+- OpenStreetMap maps of German states, Germany, Austria, Switzerland, Europe, the world or an area of your choice
+- four levels of detail, search for places and coordinates
+
+**Download and keep up to date**
+- ready-made bundles for 16, 32, 64 and 128 GB sticks
+- interrupted downloads continue where they stopped
+- update all content together. The old version stays until the new one is downloaded and checked.
+
+**Share**
+- **Phones and tablets:** access over the same Wi-Fi with a QR code, no app needed. You can switch sharing off.
+- **Pass it on:** create another USB stick with your downloaded content, without internet, directly or over the network
+
+**Linux**
+- download Linux Mint, Ubuntu, Lubuntu, Debian, Fedora and Arch and create a bootable stick, as a live system or for installation
+- take whole package repositories along and install software without internet
+
+**Only in the Docker version**
+- always on for every device in your home network, reading without signing in, managing with or without a password
+- automatic search for new content: daily, weekly, monthly or off
+- Only the stick version can write bootable Linux sticks.
 
 ## Getting started
 
@@ -166,7 +254,7 @@ Knowledge for when the network is gone: NoahDrive turns a USB stick into an offl
 
 ## With Docker on a PC or Raspberry Pi
 
-The image runs on Intel or AMD PCs and on the Raspberry Pi 3, 4, 5 and Zero 2 W with a 64-bit system. You need [Docker](https://docs.docker.com/engine/install/).
+The ready-made image is on [Docker Hub](https://hub.docker.com/r/usernahme/noahdrive). It runs on Intel or AMD PCs and on the Raspberry Pi 3, 4, 5 and Zero 2 W with a 64-bit system. You need [Docker](https://docs.docker.com/engine/install/).
 
 ```sh
 docker run -d --name noahdrive --restart unless-stopped \
@@ -203,7 +291,9 @@ docker compose pull && docker compose up -d
 | `NOAHDRIVE_PORT` | a different port; the next one up serves content. Publish both with `-p`, same number inside and outside |
 | `NOAHDRIVE_HOSTS` | additional allowed host names, separated by commas |
 
-**AI in the container:** the AI still runs in the browser, not in the container, and browsers only allow that on `localhost`. If NoahDrive runs on a Raspberry Pi, first run `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 USER@raspberrypi.local` on your PC, then open `http://localhost:8480`. While that window stays open and signed in, the PC also answers questions from phones. The container cannot write USB sticks.
+**Pass NoahDrive on:** open the interface on a computer with a USB port and choose "NoahDrive weitergeben" (pass NoahDrive on) under "Speicher" (storage). You download the program (about 100 MB) and copy it to a USB stick. Started from the stick, it fetches the content from your container over the local network, without internet. Both devices must be on the same network.
+
+**AI in the container:** the AI still runs in the browser, not in the container, and browsers only allow that on `localhost`. If NoahDrive runs on a Raspberry Pi, first run `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 USER@raspberrypi.local` on your PC, then open `http://localhost:8480`. While that window stays open and signed in, the PC also answers questions from phones. The container cannot write to a USB stick directly.
 
 **If something goes wrong**
 
@@ -218,7 +308,7 @@ docker compose pull && docker compose up -d
 
 - The translations were made by machine and have not been checked by native speakers. The calendar applies to Central Europe only.
 - Menus outside the guides and the assistant are in German only for now.
-- NoahDrive has only been tested on Linux so far. Reports from Windows and macOS are welcome.
+- NoahDrive has only been tested on Linux so far. Reports from Windows and macOS are welcome. Writing USB sticks has so far only been tried with simulated drives.
 - The AI makes mistakes. Without a matching archive it also makes things up. For medical or dangerous matters, always check the source.
 - Anyone on the same Wi-Fi can read everything on the stick. On networks you don't trust, turn sharing off under "Stick".
 - The Linux section completely erases the target stick.

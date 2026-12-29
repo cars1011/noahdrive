@@ -128,3 +128,35 @@
 60-tiere/6 conejo
 60-tiere/7 cabra
 60-tiere/9 heno
+24-vorrat/1 reserva de comida|reserva de alimentos|provisiones|cuánta comida|almacenar comida
+24-vorrat/2 qué comida comprar|comida+comprar+emergencia
+24-vorrat/3 guardar harina|guardar arroz|comida caducada|fecha de caducidad|lata hinchada
+24-vorrat/4 nevera+luz|nevera+electricidad|congelador+luz|congelador+electricidad|frigorífico+luz|frigorífico+electricidad
+24-vorrat/5 cocinar sin luz|cocinar sin electricidad|cocinar+apagón|cocino sin luz|cocino sin electricidad
+24-vorrat/6 ahorrar combustible|ahorrar gas
+24-vorrat/7 sin cocinar|comida fría
+41-geburt-baby/1 embaraz*+sangr*|embaraz*+dolor|embaraz*+fiebre|embaraz*+hinchad*|bebé+no se mueve+barriga|embarazo no deseado
+41-geburt-baby/2 preparar el parto|parto en casa+preparar
+41-geburt-baby/3 contracciones|romper aguas|rompió aguas|he roto aguas
+41-geburt-baby/4 parto|dar a luz|está naciendo|ya viene el bebé|nace el bebé
+41-geburt-baby/5 cordón+primero|pies+primero|de nalgas|hombros+atascad*
+41-geburt-baby/6 recién nacido
+41-geburt-baby/7 cordón umbilical|cortar el cordón
+41-geburt-baby/8 placenta|después del parto+sangr*
+41-geburt-baby/9 posparto|después del parto+triste
+41-geburt-baby/10 bebé+no bebe|bebé+no come|bebé+no quiere beber|bebé+fiebre|bebé+amarill*|bebé+vomita|bebé+enfermo
+41-geburt-baby/11 dar el pecho|lactancia|leche materna|amamantar
+41-geburt-baby/12 biberón|leche en polvo+bebé|leche de fórmula
+41-geburt-baby/13 bebé+llora|bebé+duerm*|bebé+dormir|bebé+frío|pañales
+42-medikamente-pflege/1 plan de medicación|cuidados en casa
+42-medikamente-pflege/2 medicamentos+acab*|medicinas+acab*|medicamento+acab*|pastillas+acab*|sin medicamentos|sin medicinas|dejar de tomar|sin insulina
+42-medikamente-pflege/3 insulina
+42-medikamente-pflege/4 diabet*|azúcar baj*|azúcar alt*|hipoglucemia|glucosa
+42-medikamente-pflege/5 oxígeno+luz|oxígeno+electricidad|concentrador de oxígeno|botella de oxígeno|respirador
+42-medikamente-pflege/6 diálisis
+42-medikamente-pflege/7 llagas|escaras|encamad*|úlcera por presión
+42-medikamente-pflege/8 sonda
+42-medikamente-pflege/9 demencia|alzheimer
+42-medikamente-pflege/10 silla de ruedas
+42-medikamente-pflege/11 persona ciega|personas ciegas|sordo|sorda|sordos|autis*
+04-gefahren/13 suicid*|matarme|matarse|quitarme la vida|quitarse la vida|no quiero vivir|no quiere vivir|quiero morir*|quiere morir*|acabar con mi vida|terminar con mi vida|sin ganas de vivir|hacerme daño|no quiero seguir viviendo|ya no puedo más$

@@ -2,9 +2,6 @@
 .github
 dist
 docs
-zeichnungen
-uebersetzung
-paket
 **/__pycache__
 README.md
 QUELLEN.md

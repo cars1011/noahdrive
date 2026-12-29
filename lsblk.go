@@ -3,6 +3,8 @@ package main
 import (
 	"encoding/json"
 	"fmt"
+	"path/filepath"
+	"slices"
 	"strings"
 )
 
@@ -54,4 +56,22 @@ func leseLsblk(b []byte, noah, nr string) ([]laufwerk, error) {
 		out = append(out, l)
 	}
 	return out, nil
+}
+
+// leseMounts sucht in /proc/self/mounts nach Laufwerken, auf die sich NoahDrive kopieren lässt.
+func leseMounts(s string, tabu func(string) bool) []volumen {
+	out, da := []volumen{}, map[string]bool{}
+	for z := range strings.Lines(s) {
+		f := strings.Fields(z)
+		if len(f) < 4 || !slices.Contains([]string{"exfat", "vfat", "ntfs", "ntfs3", "fuseblk", "ext2", "ext3", "ext4", "btrfs", "f2fs", "xfs", "hfsplus"}, f[2]) || !slices.Contains(strings.Split(f[3], ","), "rw") {
+			continue
+		}
+		p := strings.NewReplacer(`\040`, " ", `\011`, "\t", `\012`, "\n", `\134`, `\`).Replace(f[1])
+		if !strings.HasPrefix(p, "/media/") && !strings.HasPrefix(p, "/run/media/") && p != "/mnt" && !strings.HasPrefix(p, "/mnt/") || da[p] || tabu(p) {
+			continue
+		}
+		da[p] = true
+		out = append(out, volumen{Pfad: p, Name: filepath.Base(p), Format: f[2], Wechsler: true})
+	}
+	return out
 }

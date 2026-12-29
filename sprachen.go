@@ -13,14 +13,15 @@ import (
 //
 //	01-erste-hilfe/7 bleeding|blood
 //
+// Auf Deutsch stehen dort nur Notfälle in Alltagssprache, den Rest erledigen themen.go und die Suche.
 // Das ist einfach genug, um es zu prüfen, und zeigt nie eine erfundene Antwort.
 
 var spracheWoerter = map[string][]string{
-	"de": {"der", "die", "das", "und", "ist", "wie", "was", "ich", "ein", "eine", "einen", "einem", "mit", "bei", "tun", "fuer", "gegen", "man", "wann", "nicht", "zu", "wer", "war", "warum", "wo", "welche"},
+	"de": {"der", "die", "das", "und", "ist", "wie", "was", "ich", "ein", "eine", "einen", "einem", "mit", "bei", "tun", "fuer", "gegen", "man", "wann", "nicht", "zu", "wer", "war", "warum", "wo", "welche", "es", "er", "sie", "im", "am", "auf", "den", "dem", "mein", "meine", "mir", "mich", "hat", "kann", "will", "kein", "keine", "brennt"},
 	"en": {"the", "and", "of", "to", "is", "how", "what", "do", "does", "with", "for", "my", "when", "can", "not", "a", "are", "without", "he", "she", "her", "his", "has", "i", "it", "someone", "there", "who", "was", "were", "where", "why", "which", "in", "by"},
-	"es": {"el", "la", "los", "las", "que", "como", "una", "un", "para", "con", "si", "por", "mi", "cuando", "es", "hacer", "hago", "sin", "de", "del", "se"},
+	"es": {"el", "la", "los", "las", "que", "como", "una", "un", "para", "con", "si", "por", "mi", "cuando", "es", "hacer", "hago", "sin", "de", "del", "se", "no", "me", "yo", "quiero", "quiere", "tengo", "tiene", "mas"},
 	"fr": {"le", "la", "les", "que", "comment", "une", "un", "pour", "avec", "si", "mon", "ma", "quand", "est", "faire", "je", "sans", "de", "des", "du", "en", "cas", "faut", "il", "elle", "a", "mal", "au"},
-	"tr": {"ne", "nasil", "icin", "bir", "ve", "ile", "mi", "mu", "yapmaliyim", "yapilir", "nedir", "zaman", "var", "olmadan", "durumunda", "yaparim", "gerekir", "kim", "kimdir", "kimdi", "hangi", "neden", "nerede"},
+	"tr": {"ne", "nasil", "icin", "bir", "ve", "ile", "mi", "mu", "yapmaliyim", "yapilir", "nedir", "zaman", "var", "olmadan", "durumunda", "yaparim", "gerekir", "kim", "kimdir", "kimdi", "hangi", "neden", "nerede", "ben", "istiyorum", "istemiyorum", "cok"},
 }
 
 // Füllwörter, die nichts über das Thema sagen. Sie gelten nur in ihrer Sprache: "hay" ist auf
@@ -155,7 +156,7 @@ func (a *App) stichworte(sprache string) []stichwort {
 			}
 			s := stichwort{anleitung: id, teil: n}
 			for _, w := range strings.Split(woerter, "|") {
-				if w = strings.TrimSpace(schlicht(w)); w != "" {
+				if w = strings.TrimSpace(strings.ReplaceAll(schlicht(w), "'", " ")); w != "" {
 					s.woerter = append(s.woerter, w)
 				}
 			}
@@ -168,9 +169,25 @@ func (a *App) stichworte(sprache string) []stichwort {
 
 // stichwortStellen liefert höchstens zwei Abschnitte. Das längste gefundene Stichwort gewinnt.
 func (a *App) stichwortStellen(frage, gewaehlt string) []passage {
-	sprache := frageSprache(frage, gewaehlt)
+	return a.stichwortStellenIn(frage, frageSprache(frage, gewaehlt))
+}
+
+// lebensmuedeStelle sucht in allen Sprachen: Wird eine kurze Frage der falschen Sprache zugeordnet,
+// darf das hier nicht ins Leere führen.
+func (a *App) lebensmuedeStelle(frage, sprache string) []passage {
+	for _, s := range []string{sprache, "de", "en", "es", "fr", "tr", "uk", "ar", "hi", "zh"} {
+		for _, p := range a.stichwortStellenIn(frage, s) {
+			if p.lebensmuede() {
+				return []passage{p}
+			}
+		}
+	}
+	return nil
+}
+
+func (a *App) stichwortStellenIn(frage, sprache string) []passage {
 	liste := a.stichworte(sprache)
-	if sprache == "de" || len(liste) == 0 {
+	if len(liste) == 0 {
 		return nil
 	}
 	f := " " + strings.Join(wordRe.FindAllString(schlicht(frage), -1), " ") + " "
@@ -190,8 +207,10 @@ func (a *App) stichwortStellen(frage, gewaehlt string) []passage {
 	slices.SortStableFunc(treffer, func(x, y *stichwort) int { return punkte[y] - punkte[x] })
 	out := []passage{}
 	for _, s := range treffer {
-		if len(out) == 2 || len(out) == 1 && punkte[s]*2 < punkte[treffer[0]] {
-			break
+		// Suizidgedanken und Lebensgefahr bleiben immer dabei, direkt() wählt aus.
+		wichtig := passage{Pfad: s.anleitung, Seite: s.teil, Art: "anleitung"}
+		if !wichtig.lebensmuede() && !wichtig.lebensgefahr() && (len(out) >= 2 || len(out) == 1 && punkte[s]*2 < punkte[treffer[0]]) {
+			continue
 		}
 		for _, x := range a.alleAnleitungen() {
 			if x.Sprache == sprache && x.ID == s.anleitung && s.teil < len(x.teile) && x.teile[s.teil].text != "" {
@@ -217,6 +236,9 @@ func stichwortTrifft(frage, w, sprache string) bool {
 	if sprache == "zh" || sprache == "ar" {
 		return strings.Contains(frage, w) // Chinesisch trennt keine Wörter, Arabisch hängt Artikel und Bindewörter vorn an
 	}
+	if v, ok := strings.CutSuffix(w, "$"); ok { // steht am Ende der Frage
+		return strings.HasSuffix(frage, " "+v+" ")
+	}
 	if v, ok := strings.CutSuffix(w, "*"); ok {
 		return strings.Contains(frage, " "+v)
 	}
@@ -227,5 +249,5 @@ func stichwortTrifft(frage, w, sprache string) bool {
 }
 
 func ernsteAnleitung(id string) bool {
-	return slices.ContainsFunc([]string{"01-", "02-", "04-", "05-", "20-", "30-", "40-", "45-"}, func(p string) bool { return strings.HasPrefix(id, p) })
+	return slices.ContainsFunc([]string{"01-", "02-", "04-", "05-", "20-", "24-", "30-", "40-", "41-", "42-", "45-"}, func(p string) bool { return strings.HasPrefix(id, p) })
 }

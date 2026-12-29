@@ -8,6 +8,8 @@ COPY . .
 RUN mkdir -p /app/lizenzen /leer && cp -r ki handbuecher /app/ && cp lizenzen/* /app/lizenzen/ && cp docker/HAFTUNG.txt /app/ \
  && go version -m /usr/local/go/bin/go | head -1 > /app/lizenzen/versionen.txt && go list -m all >> /app/lizenzen/versionen.txt \
  && sh docker/lizenzen.sh > /app/lizenzen/go-module.txt
+# Das vollständige Programm für USB-Sticks, damit man NoahDrive auch aus dem Container weitergeben kann.
+RUN sh bauen.sh && mkdir /app/stick && cp -r dist/NoahDrive/. /app/stick/ && rm -rf /app/stick/Inhalte dist
 ARG TARGETOS TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w" -o /app/noahdrive .
 

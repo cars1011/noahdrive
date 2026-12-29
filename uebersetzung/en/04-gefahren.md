@@ -90,4 +90,15 @@ Fear is normal in a crisis. It helps to do something: fixed times of day, small 
 
 Telephone counselling in Germany, day and night, free: 0800 1110111, 0800 1110222 or 116 123.
 
+## If you no longer want to live
+It is good that you say it. You do not have to get through this alone. Start with one single call.
+- **Talk to someone, day and night, free and anonymous:** in Germany 0800 1110111, 0800 1110222 or 116 123, for children and teenagers 116 111. UK and Ireland: 116 123. USA: 988.
+- **If you are in danger of hurting yourself now, or have already hurt yourself or swallowed something:** call 112 or your local emergency number, or go to the nearest emergency department.
+- **Do not stay alone.** Go to someone you trust or ask them to come. Say it openly: “I am thinking about ending my life.”
+- **If no phone works:** go to neighbours, the fire service, the police or a hospital.
+- **Put distance** between you and anything you could hurt yourself with. Give it to someone or go somewhere else.
+- **No alcohol, no drugs.** Think only about the next few hours now, not about everything after that.
+
+**If it is about someone else:** Ask calmly and directly: “Are you thinking about ending your life?” The question does not put the idea into anyone’s head. Listen without judging. Do not leave the person alone, put dangerous things out of reach and get help together. In immediate danger call 112.
+
 @quellen

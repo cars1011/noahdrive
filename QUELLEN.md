@@ -51,6 +51,9 @@ Diese öffentlich zugänglichen Dokumente liegen den Ratgebern zugrunde. Nicht a
 - [King County: Emergency toilets](https://kingcounty.gov/depts/health/emergency-preparedness/preparing-yourself/emergency-toilets.aspx) und [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management): Toilette ohne Wasser
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm): Loch im Freien, Tiefe und Abstand
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/): Hände waschen
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712) und [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php): Nummern für Menschen in Krisen
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf), [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten), [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide) und [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/): was du tun kannst, wenn du oder jemand anderes nicht mehr leben will
+- Nummern im Ausland: [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm), [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide), [Ukraine 7333](https://loda.gov.ua/news/59915), [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057), [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Ohne öffentliche Quelle, bitte selbst prüfen: Zelt über dem Bett, Waschen mit wenig Wasser, Klopfen im Dreierrhythmus.
 
 ### [Wasser: Vorrat und trinkbar machen](anleitungen/de/05-wasser.md)
@@ -152,6 +155,17 @@ Diese öffentlich zugänglichen Dokumente liegen den Ratgebern zugrunde. Nicht a
 - [BfR: Lektine in pflanzenbasierten Lebensmitteln](https://www.bfr.bund.de/cm/343/lektine-in-pflanzenbasierten-lebensmitteln-gibt-es-ein-gesundheitliches-risiko.pdf): Bohnen einweichen und kochen
 - Ohne öffentliche Quelle, bitte selbst prüfen: Holzersparnis durch Deckel und Windschutz, Dämmung des Lehmofens, Heizzeit und Mehlprobe, Zeiten der Kochkiste.
 
+### [Lebensmittelvorrat und Kochen ohne Strom](anleitungen/de/24-vorrat.md)
+
+- [Bundesinformation Ernährungsvorsorge: Vorratstabelle Mischkost](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Anhang_3.1_Vorratstabelle_Mischkost_-_DIN_A4.pdf), [vegetarisch](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Anhang_3.2_Vorratstabelle_vegetarisch_-_DIN_A4.pdf) und [Flyer 2025](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Flyer_Ernaehrungsvorsorge_2025.pdf): Mengen
+- [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html): 10 Tage, Auswahl, was drinnen und draußen erlaubt ist. Rezepte: [Notfallkochbuch](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/Kochen-ohne-Strom/kochen-ohne-strom_node.html)
+- [Verbraucherzentrale Niedersachsen: Notvorrat berechnen](https://www.verbraucherzentrale-niedersachsen.de/node/127719): Kosten, Platz, Vorrat für 3 Tage
+- [Verbraucherzentrale Niedersachsen: Verpflegung bei Stromausfall](https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/verpflegung-bei-stromausfall-vorraete-sichern-tiefkuehlkost-retten-und-ohne-strom-kochen-124714): Kühlschrank, Truhe, Brennstoff
+- [Verbraucherzentrale: Nudeln, Reis, Mehl](https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/nudeln-reis-mehl-haltbarkeit-und-lagerung-von-trockenlebensmitteln-58938): Haltbarkeit und Lagerung
+- [Kanton Bern: Lebensmittelzubereitung ohne Strom](https://www.bsm.sid.be.ch/content/dam/bsm_sid/dokumente/de/bev%C3%B6lkerungsschutz/selbstvorsorge/Lebensmittelzubereitung%20ohne%20Strom.pdf): Sicherheit am Kocher, Thermoskanne
+- [AOK: Krisenvorsorge in der Pflege](https://www.aok.de/pp/fileadmin/bereiche/unternehmenskommunikation/Agenda/Selbsthilfe/Krisenvorsorge-Pflege-Broschuere.pdf): Vorrat für Kranke
+- Ohne öffentliche Quelle, bitte selbst prüfen: Gasverbrauch (selbst berechnet), Couscous in kaltem Wasser, Kartusche abnehmen, die Beispiele für kalte Mahlzeiten
+
 ### [Solarpanel anschließen](anleitungen/de/30-solar.md)
 
 - [Victron: Handbuch BlueSolar MPPT, Installation](https://www.victronenergy.com/media/pg/Manual_BlueSolar_MPPT_75-10_up_to_100-20/de/installation.html) und [Gleichstromverkabelung](https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/de/dc-wiring.html)
@@ -167,6 +181,41 @@ Diese öffentlich zugänglichen Dokumente liegen den Ratgebern zugrunde. Nicht a
 - [BfR: Bärlauch, Vorsicht vor Verwechslungen](https://www.bfr.bund.de/presseinformation/baerlauch-vorsicht-vor-verwechslungen/) und [BfR: Risiko Pflanze](https://www.bfr.bund.de/cm/350/risiko-pflanze-einschaetzung-und-hinweise.pdf): Giftpflanzen, kein Erbrechen auslösen
 - [Techniker Krankenkasse: Fünf Wildpflanzen und ihre giftigen Doppelgänger](https://www.tk.de/techniker/gesundheit-foerdern/gesunde-ernaehrung/essen-und-wissen/wild-food-fuer-anfaenger-2102290)
 - Ohne öffentliche Quelle, bitte selbst prüfen: Rinde sammeln, Kräuter trocknen und lagern, Hundspetersilie.
+
+### [Schwangerschaft, Geburt und Baby](anleitungen/de/41-geburt-baby.md)
+
+- [CDC: Hear Her, Warnzeichen, deutsch](https://CDC.gov/hearher/docs/pdf/other-languages/HearHer_Women_Palmcard_5x7_German-h.pdf): Warnzeichen in der Schwangerschaft und danach
+- [Bundesfamilienministerium: Schwangere in Not](https://www.bmbfsfj.bund.de/bmbfsfj/themen/familie/schwangerschaft-und-kinderwunsch/vertrauliche-geburt): Hilfetelefon
+- [NHS: The stages of labour and birth](https://www.nhs.uk/pregnancy/labour-and-birth/the-stages-of-labour-and-birth/) und [MSD Manual: Geburtswehen](https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/wehen-und-entbindung/geburtswehen): Wehen, Fruchtwasser, Dauer, Haltung, Nachgeburt
+- [American College of Nurse-Midwives: Giving Birth in Place](https://legacy.midwife.org/acnm/files/cclibraryfiles/filename/000000007806/giving_birth_in_place.pdf), 2004: Vorbereitung, Ablauf, Schultern, Steißlage, Bauch reiben, erste Tage
+- [Queensland Ambulance Service: Geburt](https://www.ambulance.qld.gov.au/__data/assets/pdf_file/0025/219067/CPG_Physiological-cephalic-birth.pdf), [Steißlage](https://ambulance.qld.gov.au/__data/assets/pdf_file/0021/219063/cpg_breech-birth.pdf) und [Nabelschnurvorfall](https://ambulance.qld.gov.au/__data/assets/pdf_file/0022/219064/cpg_cord-prolapse.pdf): Kopf, Nabelschnur, Blutmenge
+- [Ohio State University: Emergency delivery](https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital) und [Harvard Health: Childbirth](https://www.health.harvard.edu/staying-healthy/emergencies-and-first-aid-childbirth): Notgeburt, Abnabeln
+- [WHO: Neugeborene wiederbeleben](https://www.mcsprogram.org/wp-content/uploads/2017/06/WHO-MCSP-NewbornResuscitationBrief.pdf) und [German Resuscitation Council: Neugeborene, 2025](https://www.grc-org.de/files/Contentpages/document/25_NLS.pdf): abtrocknen, reiben, 5 Beatmungen, Folie bei Frühgeborenen
+- [WHO: Neue Empfehlungen zur Blutung nach der Geburt, 2025](https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage) und [Pregnancy, Birth and Baby: Postpartum haemorrhage](https://www.pregnancybirthbaby.org.au/womens-health/postnatal-health/postpartum-haemorrhage): starke Blutung
+- [WHO: Caring for a newborn](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns), [Elternblatt der WHO](https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/parent-guide/parent-guide-editable-african-13-2019.pdf) und [Open University: Newborn danger signs](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=246&section=1.5): Nabel, Baden, Kleidung, Warnzeichen
+- [aponet.de: Babys mit Fieber](https://www.aponet.de/artikel/babys-bis-3-monate-ab-38-grad-fieber-zum-arzt-24810) und [Pregnancy, Birth and Baby: Dehydration](https://www.pregnancybirthbaby.org.au/dehydration-in-babies): Fieber, Austrocknen
+- [BIÖG: Stillen und Flasche](https://shop.bioeg.de/pdf/11041200.pdf) und [La Leche Liga: Trinkt mein Baby genug?](https://www.guterstart.nrw.de/downloads/angebote/162/2519/LLL_Trinkt_mein_Baby_genug_Milch.pdf): Häufigkeit, Windeln, Gewicht
+- [BfR: Säuglingsnahrung zubereiten](https://www.bfr.bund.de/cm/343/empfehlungen-zur-hygienischen-zubereitung-pulverfoermiger-saeuglingsnahrung.pdf), [CDC: Pulvermilch im Notfall](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html) und [Füttern mit dem Becher](https://cdc.gov/infant-feeding-emergencies-toolkit/php/cup-feeding.html): Fläschchen und Becher
+- [BIÖG: Schlaf](https://shop.bioeg.de/pdf/11041100.pdf), [Bayern: Sicherer Babyschlaf](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/) und [Frühe Hilfen: Schütteltrauma](https://www.elternsein.info/fileadmin/user_upload/elternsein.info/pdf/NZFH-Schuetteltrauma-Flyer-deutsch-bf.pdf): Schlafen, Schreien, Elterntelefon
+- Ohne öffentliche Quelle, bitte selbst prüfen: Vorratsliste fürs Baby, Windeln aus Tüchern, eitriger oder roter Nabel und heiße Brust als Warnzeichen, die Luftmenge aus den Wangen
+
+### [Dauermedikamente und Pflege zu Hause](anleitungen/de/42-medikamente-pflege.md)
+
+- [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html): Vorrat für 10 Tage, Vorsorge mit Behinderung
+- [AOK: Krisenvorsorge in der Pflege](https://www.aok.de/pp/fileadmin/bereiche/unternehmenskommunikation/Agenda/Selbsthilfe/Krisenvorsorge-Pflege-Broschuere.pdf) und [DRK Westfalen-Lippe: Stromausfall für pflegende Angehörige](https://recklinghausen.de/Inhalte/Startseite/Leben_Wohnen/Dokumente/_Anlage%20-%20Handlungsempfehlungen%20pflegende%20An-%20und%20Zugeh-rige.pdf): Geräte, Matratze, Sonde, Bett
+- [Stadt Graz: Blackout, Menschen mit Behinderung](https://www.graz.at/cms/dokumente/10448767/786c13fd/Blackout%20-%20Menschen%20mit%20Behinderung_Web.pdf): Helfer, Schlüssel, Diabetes, Demenz, Autismus, Sehen, Hören
+- [BARMER: Medikamente absetzen](https://www.barmer.de/gesundheit-verstehen/medizin/medikamente/medikamente-absetzen-1057680) und [Apotheken Umschau: Ausschleichen](https://www.apotheken-umschau.de/medikamente/basiswissen/medikamente-einschleichen-oder-ausschleichen-so-geht-es-richtig-1058029.html): was man nicht plötzlich absetzt
+- [FDA: Insulin im Notfall](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency?cb=1028), [CDC: Managing insulin in an emergency](https://www.cdc.gov/diabetes/articles/managing-insulin-in-emergency.html) und [MedlinePlus: Insulin](https://medlineplus.gov/ency/patientinstructions/000962.htm): Temperatur, 28 Tage, Aussehen
+- [Cochrane: Insulin und Wärme](https://www.cochrane.org/news/human-insulin-less-temperature-sensitive-previously-thought) und [Life for a Child: Keeping insulin cool](https://lifeforachild.org/2017/02/06/keeping-insulin-cool/): Wirkung bei 37 °C, Kühlung im Tontopf. Bau: [MIT D-Lab: Clay pot cooler](https://d-lab.mit.edu/sites/default/files/inline-files/Clay%20pot%20cooler%20guide_English_booklet_March_2021.pdf)
+- [TK: Was ist im Notfall zu tun?](https://www.tk.de/techniker/gesundheit-und-medizin/behandlungen-und-medizin/diabetes/tk-plus-bei-diabetes-mellitus/was-ist-im-notfall-zu-tun-2013644) und [gesundheit.gv.at: Unter- und Überzucker](https://www.gesundheit.gv.at/krankheiten/stoffwechsel/diabetes/unterzuckerung-ueberzuckerung.html): Diabetes
+- [NHS: Home oxygen](https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/), [NHS Highland: Power outages](https://www.nhshighland.scot.nhs.uk/media/4dvlvcnv/contingency-planning-for-power-outages-home-oxygen.pdf) und [Stadt Halle: Heimbeatmung bei Stromausfall](https://halle.de/fileadmin/Binaries/Formulare_und_Merkblaetter/Stromausfall_heimbeatmete_Menschen.pdf): Sauerstoff, Beatmung
+- [National Kidney Foundation: Emergency meal planning](https://www.kidney.org/kidney-topics/emergency-meal-planning-patients-dialysis?page=0), [US-Gesundheitsministerium: Preparing for emergencies](https://health.maryland.gov:443/mdckd/Documents/cmsemer.pdf), [CDC: Dialysis during an emergency](https://cdc.gov/kidney-disease/caring/index.html) und [MSD Manual: Hoher Kaliumspiegel](https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/elektrolythaushalt/hyperkali%C3%A4mie-hoher-kaliumspiegel-im-blut): Dialyse
+- [Österreichisches Rotes Kreuz: Dekubitusprophylaxe](https://roteskreuz.at/fileadmin/user_upload/PDF/Pflegende_Angehoerige/A4_Informationsblatt_Dekubitusprophylaxe_Einzelseiten_gs.pdf) und [gesund.bund.de: Druckgeschwür](https://gesund.bund.de/druckgeschwuer-dekubitus): Wundliegen
+- [ZQP: Essen und Trinken](https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber_EssenUndTrinken.pdf): Trinkmenge, Verschlucken
+- [gesund.bund.de: Menschen mit Demenz pflegen](https://gesund.bund.de/pflege-menschen-mit-demenz) und [Alzheimer’s Association: In a disaster](https://alz.org/help-support/caregiving/safety/in-a-disaster): Demenz, Suche nach 15 Minuten
+- [University of Hawaii: People with mobility impairments](https://cds.coe.hawaii.edu/tips/mobility/): Rollstuhl auf der Treppe
+- [Wisconsin DHS: Umgang mit blinden Menschen](https://www.dhs.wisconsin.gov/blind/adjustment/dos-donts.htm) und [Stadt Köln: nora-App](https://www.stadt-koeln.de/politik-und-verwaltung/feuerwehr/rettungsdienst/nora-notrufe-einfach-barrierefrei-absetzen): Führen, Notruf ohne Stimme
+- Ohne öffentliche Quelle, bitte selbst prüfen: Reihenfolge der Stellen beim Nachfragen, fremde Medikamente, Insulin in einer dichten Tüte, lose Teile am Rollstuhl, Gewicht des Elektrorollstuhls, Zeichen für Ja und Nein
 
 ### [Hausmittel](anleitungen/de/45-hausmittel.md)
 
@@ -269,6 +318,17 @@ Based on the German guide and these public documents (mostly in German).
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - No public source, please check yourself: tent over the bed, washing with little water, knocking in threes
 
 ### [Water: storing it and making it safe](anleitungen/en/05-wasser.md)
@@ -404,6 +464,21 @@ Based on the German guide and these public documents (mostly in German).
 - [BfR: Lektine in pflanzenbasierten Lebensmitteln](https://www.bfr.bund.de/cm/343/lektine-in-pflanzenbasierten-lebensmitteln-gibt-es-ein-gesundheitliches-risiko.pdf)
 - No public source, please check yourself: wood saved by lid and windshield, insulation of the clay oven, heating time and flour test, hay box times
 
+### [Food supplies and cooking without electricity](anleitungen/en/24-vorrat.md)
+
+Based on the German guide and these public documents (mostly in German).
+- [Bundesinformation Ernährungsvorsorge: Vorratstabelle Mischkost](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Anhang_3.1_Vorratstabelle_Mischkost_-_DIN_A4.pdf)
+- [vegetarisch](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Anhang_3.2_Vorratstabelle_vegetarisch_-_DIN_A4.pdf)
+- [Flyer 2025](https://www.ernaehrungsvorsorge.de/fileadmin/SITE_MASTER/content/Dokumente/Flyer_Ernaehrungsvorsorge_2025.pdf)
+- [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html)
+- [Notfallkochbuch](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/Kochen-ohne-Strom/kochen-ohne-strom_node.html)
+- [Verbraucherzentrale Niedersachsen: Notvorrat berechnen](https://www.verbraucherzentrale-niedersachsen.de/node/127719)
+- [Verbraucherzentrale Niedersachsen: Verpflegung bei Stromausfall](https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/verpflegung-bei-stromausfall-vorraete-sichern-tiefkuehlkost-retten-und-ohne-strom-kochen-124714)
+- [Verbraucherzentrale: Nudeln, Reis, Mehl](https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/nudeln-reis-mehl-haltbarkeit-und-lagerung-von-trockenlebensmitteln-58938)
+- [Kanton Bern: Lebensmittelzubereitung ohne Strom](https://www.bsm.sid.be.ch/content/dam/bsm_sid/dokumente/de/bev%C3%B6lkerungsschutz/selbstvorsorge/Lebensmittelzubereitung%20ohne%20Strom.pdf)
+- [AOK: Krisenvorsorge in der Pflege](https://www.aok.de/pp/fileadmin/bereiche/unternehmenskommunikation/Agenda/Selbsthilfe/Krisenvorsorge-Pflege-Broschuere.pdf)
+- No public source, please check yourself: gas use (own calculation), couscous in cold water, removing the cartridge, examples of cold meals
+
 ### [Connecting a solar panel](anleitungen/en/30-solar.md)
 
 Based on the German guide and these public documents (mostly in German).
@@ -430,6 +505,72 @@ Based on the German guide and these public documents (mostly in German).
 - [BfR: Risiko Pflanze](https://www.bfr.bund.de/cm/350/risiko-pflanze-einschaetzung-und-hinweise.pdf)
 - [Techniker Krankenkasse: Fünf Wildpflanzen und ihre giftigen Doppelgänger](https://www.tk.de/techniker/gesundheit-foerdern/gesunde-ernaehrung/essen-und-wissen/wild-food-fuer-anfaenger-2102290)
 - No public source, please check yourself: collecting bark, drying and storing herbs, fool's parsley
+
+### [Pregnancy, birth and baby](anleitungen/en/41-geburt-baby.md)
+
+Based on the German guide and these public documents (mostly in German).
+- [CDC: Hear Her, Warnzeichen, deutsch](https://CDC.gov/hearher/docs/pdf/other-languages/HearHer_Women_Palmcard_5x7_German-h.pdf)
+- [Bundesfamilienministerium: Schwangere in Not](https://www.bmbfsfj.bund.de/bmbfsfj/themen/familie/schwangerschaft-und-kinderwunsch/vertrauliche-geburt)
+- [NHS: The stages of labour and birth](https://www.nhs.uk/pregnancy/labour-and-birth/the-stages-of-labour-and-birth/)
+- [MSD Manual: Geburtswehen](https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/wehen-und-entbindung/geburtswehen)
+- [American College of Nurse-Midwives: Giving Birth in Place](https://legacy.midwife.org/acnm/files/cclibraryfiles/filename/000000007806/giving_birth_in_place.pdf)
+- [Queensland Ambulance Service: Geburt](https://www.ambulance.qld.gov.au/__data/assets/pdf_file/0025/219067/CPG_Physiological-cephalic-birth.pdf)
+- [Steißlage](https://ambulance.qld.gov.au/__data/assets/pdf_file/0021/219063/cpg_breech-birth.pdf)
+- [Nabelschnurvorfall](https://ambulance.qld.gov.au/__data/assets/pdf_file/0022/219064/cpg_cord-prolapse.pdf)
+- [Ohio State University: Emergency delivery](https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital)
+- [Harvard Health: Childbirth](https://www.health.harvard.edu/staying-healthy/emergencies-and-first-aid-childbirth)
+- [WHO: Neugeborene wiederbeleben](https://www.mcsprogram.org/wp-content/uploads/2017/06/WHO-MCSP-NewbornResuscitationBrief.pdf)
+- [German Resuscitation Council: Neugeborene, 2025](https://www.grc-org.de/files/Contentpages/document/25_NLS.pdf)
+- [WHO: Neue Empfehlungen zur Blutung nach der Geburt, 2025](https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage)
+- [Pregnancy, Birth and Baby: Postpartum haemorrhage](https://www.pregnancybirthbaby.org.au/womens-health/postnatal-health/postpartum-haemorrhage)
+- [WHO: Caring for a newborn](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns)
+- [Elternblatt der WHO](https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/parent-guide/parent-guide-editable-african-13-2019.pdf)
+- [Open University: Newborn danger signs](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=246&section=1.5)
+- [aponet.de: Babys mit Fieber](https://www.aponet.de/artikel/babys-bis-3-monate-ab-38-grad-fieber-zum-arzt-24810)
+- [Pregnancy, Birth and Baby: Dehydration](https://www.pregnancybirthbaby.org.au/dehydration-in-babies)
+- [BIÖG: Stillen und Flasche](https://shop.bioeg.de/pdf/11041200.pdf)
+- [La Leche Liga: Trinkt mein Baby genug?](https://www.guterstart.nrw.de/downloads/angebote/162/2519/LLL_Trinkt_mein_Baby_genug_Milch.pdf)
+- [BfR: Säuglingsnahrung zubereiten](https://www.bfr.bund.de/cm/343/empfehlungen-zur-hygienischen-zubereitung-pulverfoermiger-saeuglingsnahrung.pdf)
+- [CDC: Pulvermilch im Notfall](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html)
+- [Füttern mit dem Becher](https://cdc.gov/infant-feeding-emergencies-toolkit/php/cup-feeding.html)
+- [BIÖG: Schlaf](https://shop.bioeg.de/pdf/11041100.pdf)
+- [Bayern: Sicherer Babyschlaf](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/)
+- [Frühe Hilfen: Schütteltrauma](https://www.elternsein.info/fileadmin/user_upload/elternsein.info/pdf/NZFH-Schuetteltrauma-Flyer-deutsch-bf.pdf)
+- No public source, please check yourself: list of baby supplies, nappies made from cloth, a red or pus-filled navel and a hot breast as warning signs, the amount of air from the cheeks
+
+### [Regular medicines and care at home](anleitungen/en/42-medikamente-pflege.md)
+
+Based on the German guide and these public documents (mostly in German).
+- [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html)
+- [AOK: Krisenvorsorge in der Pflege](https://www.aok.de/pp/fileadmin/bereiche/unternehmenskommunikation/Agenda/Selbsthilfe/Krisenvorsorge-Pflege-Broschuere.pdf)
+- [DRK Westfalen-Lippe: Stromausfall für pflegende Angehörige](https://recklinghausen.de/Inhalte/Startseite/Leben_Wohnen/Dokumente/_Anlage%20-%20Handlungsempfehlungen%20pflegende%20An-%20und%20Zugeh-rige.pdf)
+- [Stadt Graz: Blackout, Menschen mit Behinderung](https://www.graz.at/cms/dokumente/10448767/786c13fd/Blackout%20-%20Menschen%20mit%20Behinderung_Web.pdf)
+- [BARMER: Medikamente absetzen](https://www.barmer.de/gesundheit-verstehen/medizin/medikamente/medikamente-absetzen-1057680)
+- [Apotheken Umschau: Ausschleichen](https://www.apotheken-umschau.de/medikamente/basiswissen/medikamente-einschleichen-oder-ausschleichen-so-geht-es-richtig-1058029.html)
+- [FDA: Insulin im Notfall](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency?cb=1028)
+- [CDC: Managing insulin in an emergency](https://www.cdc.gov/diabetes/articles/managing-insulin-in-emergency.html)
+- [MedlinePlus: Insulin](https://medlineplus.gov/ency/patientinstructions/000962.htm)
+- [Cochrane: Insulin und Wärme](https://www.cochrane.org/news/human-insulin-less-temperature-sensitive-previously-thought)
+- [Life for a Child: Keeping insulin cool](https://lifeforachild.org/2017/02/06/keeping-insulin-cool/)
+- [MIT D-Lab: Clay pot cooler](https://d-lab.mit.edu/sites/default/files/inline-files/Clay%20pot%20cooler%20guide_English_booklet_March_2021.pdf)
+- [TK: Was ist im Notfall zu tun?](https://www.tk.de/techniker/gesundheit-und-medizin/behandlungen-und-medizin/diabetes/tk-plus-bei-diabetes-mellitus/was-ist-im-notfall-zu-tun-2013644)
+- [gesundheit.gv.at: Unter- und Überzucker](https://www.gesundheit.gv.at/krankheiten/stoffwechsel/diabetes/unterzuckerung-ueberzuckerung.html)
+- [NHS: Home oxygen](https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/)
+- [NHS Highland: Power outages](https://www.nhshighland.scot.nhs.uk/media/4dvlvcnv/contingency-planning-for-power-outages-home-oxygen.pdf)
+- [Stadt Halle: Heimbeatmung bei Stromausfall](https://halle.de/fileadmin/Binaries/Formulare_und_Merkblaetter/Stromausfall_heimbeatmete_Menschen.pdf)
+- [National Kidney Foundation: Emergency meal planning](https://www.kidney.org/kidney-topics/emergency-meal-planning-patients-dialysis?page=0)
+- [US-Gesundheitsministerium: Preparing for emergencies](https://health.maryland.gov:443/mdckd/Documents/cmsemer.pdf)
+- [CDC: Dialysis during an emergency](https://cdc.gov/kidney-disease/caring/index.html)
+- [MSD Manual: Hoher Kaliumspiegel](https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/elektrolythaushalt/hyperkali%C3%A4mie-hoher-kaliumspiegel-im-blut)
+- [Österreichisches Rotes Kreuz: Dekubitusprophylaxe](https://roteskreuz.at/fileadmin/user_upload/PDF/Pflegende_Angehoerige/A4_Informationsblatt_Dekubitusprophylaxe_Einzelseiten_gs.pdf)
+- [gesund.bund.de: Druckgeschwür](https://gesund.bund.de/druckgeschwuer-dekubitus)
+- [ZQP: Essen und Trinken](https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber_EssenUndTrinken.pdf)
+- [gesund.bund.de: Menschen mit Demenz pflegen](https://gesund.bund.de/pflege-menschen-mit-demenz)
+- [Alzheimer’s Association: In a disaster](https://alz.org/help-support/caregiving/safety/in-a-disaster)
+- [University of Hawaii: People with mobility impairments](https://cds.coe.hawaii.edu/tips/mobility/)
+- [Wisconsin DHS: Umgang mit blinden Menschen](https://www.dhs.wisconsin.gov/blind/adjustment/dos-donts.htm)
+- [Stadt Köln: nora-App](https://www.stadt-koeln.de/politik-und-verwaltung/feuerwehr/rettungsdienst/nora-notrufe-einfach-barrierefrei-absetzen)
+- No public source, please check yourself: order of places to ask, other people's medicines, insulin in a sealed bag, loose parts on the wheelchair, weight of the electric wheelchair, signs for yes and no
 
 ### [Home remedies](anleitungen/en/45-hausmittel.md)
 

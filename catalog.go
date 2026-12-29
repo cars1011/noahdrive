@@ -67,7 +67,7 @@ func (j *jobs) active(file string) bool {
 	j.mu.Lock()
 	defer j.mu.Unlock()
 	for _, x := range j.all {
-		if x.running() && (x.Datei == file || x.Datei+".part" == file) {
+		if x.running() && (x.Datei == file || strings.HasPrefix(file, x.Datei+".") && strings.HasSuffix(file, ".part")) {
 			return true
 		}
 	}

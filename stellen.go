@@ -11,7 +11,8 @@ import (
 // die Frage direkt beantwortet, zeigt NoahDrive deshalb deren Wortlaut, sofort und ohne Modell.
 
 type direkteAntwort struct {
-	Ernst   bool      `json:"ernst"` // Gesundheit oder Gefahr: Es gibt keine Zusammenfassung dazu
+	Notruf  bool      `json:"notruf"` // Lebensgefahr: 112 steht groß darüber
+	Ernst   bool      `json:"ernst"`  // Gesundheit oder Gefahr: Es gibt keine Zusammenfassung dazu
 	Stellen []passage `json:"stellen"`
 	Sprache string    `json:"sprache"` // in dieser Sprache wurde gefragt
 	Liest   bool      `json:"liest"`   // Handbücher werden noch eingelesen, später gibt es vielleicht mehr
@@ -19,7 +20,12 @@ type direkteAntwort struct {
 
 func (a *App) hStellen(w http.ResponseWriter, r *http.Request) {
 	if q := r.URL.Query(); q.Get("nur") == "sprache" {
-		writeJSON(w, direkteAntwort{Stellen: []passage{}, Sprache: frageSprache(q.Get("frage"), q.Get("sprache"))})
+		// Ohne Nachschlagen antwortet nur das Modell, aber nicht, wenn ein Leben in Gefahr ist.
+		d := a.direkt(clip(q.Get("frage"), 2000), q.Get("sprache"))
+		if !d.Notruf && !slices.ContainsFunc(d.Stellen, passage.lebensmuede) {
+			d = direkteAntwort{Stellen: []passage{}, Sprache: d.Sprache}
+		}
+		writeJSON(w, d)
 		return
 	}
 	writeJSON(w, a.direkt(clip(r.URL.Query().Get("frage"), 2000), r.URL.Query().Get("sprache")))
@@ -27,11 +33,20 @@ func (a *App) hStellen(w http.ResponseWriter, r *http.Request) {
 
 func (a *App) direkt(frage, gewaehlt string) direkteAntwort {
 	out := direkteAntwort{Stellen: []passage{}, Sprache: frageSprache(frage, gewaehlt)}
+	ps := a.stichwortStellen(frage, gewaehlt)
+	// Wer nicht mehr leben will, bekommt nie etwas anderes zu sehen, wie auch immer gefragt wurde.
+	if l := a.lebensmuedeStelle(frage, out.Sprache); len(l) > 0 {
+		out.Stellen, out.Ernst, out.Sprache = l, true, l[0].ID
+		if j := slices.IndexFunc(ps, passage.lebensgefahr); j >= 0 { // etwa schon Tabletten genommen
+			out.Stellen, out.Notruf = append(out.Stellen, ps[j]), true
+		}
+		return out
+	}
 	if wissensfrage.MatchString(fold(frage)) {
 		return out
 	}
-	if ps := a.stichwortStellen(frage, gewaehlt); len(ps) > 0 {
-		out.Stellen, out.Ernst = ps, ernsteAnleitung(ps[0].Pfad)
+	if len(ps) > 0 {
+		out.Stellen, out.Ernst, out.Notruf = ps[:min(2, len(ps))], ernsteAnleitung(ps[0].Pfad), ps[0].lebensgefahr()
 		return out
 	}
 	woerter := frageWoerter(frage, out.Sprache)
@@ -41,7 +56,7 @@ func (a *App) direkt(frage, gewaehlt string) direkteAntwort {
 		out.Liest = len(a.offeneTexte()) > 0
 		nur = a.gehoertZu(belegwoerter(woerter), artikel)
 	}
-	ps := a.lookupNur(frage, out.Sprache, nil, 9000, nur)
+	ps = a.lookupNur(frage, out.Sprache, nil, 9000, nur)
 	if len(ps) == 0 {
 		return out
 	}
@@ -70,6 +85,7 @@ func (a *App) direkt(frage, gewaehlt string) direkteAntwort {
 			}
 			out.Stellen = append(out.Stellen, p)
 		}
+		out.Notruf = len(out.Stellen) > 0 && out.Stellen[0].lebensgefahr()
 		return out
 	}
 	if !ernst {
@@ -123,17 +139,34 @@ func rang(p passage) int {
 	return 0
 }
 
+// Abschnitte, bei denen jede Minute zählt.
+var lebensgefahr = map[string][]int{"01-erste-hilfe": {2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 20, 21}, "04-gefahren": {5, 6}, "02-rettung": {10, 11, 12},
+	"41-geburt-baby": {1, 4, 5, 6, 7, 8, 10}, "42-medikamente-pflege": {4, 5, 6}}
+
+func (p passage) lebensgefahr() bool {
+	return p.Art == "anleitung" && slices.Contains(lebensgefahr[p.Pfad], p.Seite)
+}
+
+func (p passage) lebensmuede() bool { return p.Pfad == "04-gefahren" && p.Seite == 13 }
+
 func (p passage) ort() string { return p.ID + "/" + p.Pfad + "/" + string(rune('0'+p.Seite)) }
 
-// gedeckt: Mehr als die Hälfte der Wörter aus der Frage kommt im Abschnitt vor.
+// gedeckt: Mehr als die Hälfte der Wörter aus der Frage kommt im Abschnitt vor, und zwar am Anfang
+// eines Wortes: Läuse sind keine Blattläuse. Ein einzelnes Wort irgendwo im Text ist Zufall, dann
+// muss es in der Überschrift stehen. Lieber nichts zeigen als etwas Unpassendes.
 func gedeckt(woerter []string, p passage) bool {
-	n, f := 0, fold(p.Titel+" "+p.Text)
+	n, kopf := 0, false
+	titel, f := " "+strings.Join(wordRe.FindAllString(fold(p.Titel), -1), " "), " "+strings.Join(wordRe.FindAllString(fold(p.Text), -1), " ")
 	for _, w := range woerter {
-		if strings.Contains(f, stem(w)) {
+		s := " " + stem(w)
+		if strings.Contains(titel, s) {
+			n++
+			kopf = kopf || len(s) > 5 || strings.HasPrefix(titel, s) // "Haus" macht aus "Feuer im Haus" keinen Bauplan
+		} else if strings.Contains(f, s) {
 			n++
 		}
 	}
-	return n*2 > len(woerter)
+	return n*2 > len(woerter) && (kopf || n >= 3)
 }
 
 func englisch(s string) bool {

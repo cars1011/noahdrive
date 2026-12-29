@@ -1,6 +1,9 @@
 package main
 
-import "strings"
+import (
+	"slices"
+	"strings"
+)
 
 // Kleine Sprachmodelle nennen manchmal unsinnige Stichwörter. Für die Fragen, bei denen es darauf
 // ankommt, stehen Artikel und Suchwörter deshalb fest hier. Die englischen Wörter finden zu einer
@@ -13,7 +16,7 @@ type thema struct {
 }
 
 var themen = []thema{
-	{"wasservorrat trinkwasservorrat notvorrat vorraetig bevorrat vorrat notfallvorrat lagern", "Notvorrat", "vorrat liter person", false},
+	{"wasservorrat trinkwasservorrat notvorrat vorraetig bevorrat vorrat notfallvorrat", "Notvorrat", "vorrat liter person", false},
 	{"druckverband verband wundversorgung wunde", "Druckverband", "druckverband verbandpaeckchen wundversorg", true},
 	{"trinkbar trinkwasser flusswasser regenwasser wasserfilter abkochen entkeim purify drinkable", "Wasseraufbereitung,Trinkwasser,Water purification", "trinkbar trinkwasser abkoch entkeim desinfi purif boil iodine", true},
 	{"verbrenn verbrueh brandwunde brandblase", "Verbrennung (Medizin),Verbrühung,Burn", "verbrenn verbrueh brandwund burn", true},
@@ -69,11 +72,30 @@ var themen = []thema{
 	{"ziege ziegen", "Hausziege", "ziege", false},
 }
 
+// Dieselben Wörter meinen neben diesen hier etwas anderes: "Müll verbrennen", "Zahn abgebrochen".
+var ausser = map[string]string{
+	"verbrenn":  "muell abfall abfaelle holz papier laub kohle kalorien",
+	"husten":    "blut", // kein Fall für Hustentee
+	"gebrochen": "zahn zaehne ast fingernagel nagel glas",
+}
+
+func (t thema) gilt(w string, woerter []string) bool {
+	if !trifft(woerter, w) {
+		return false
+	}
+	for _, x := range strings.Fields(ausser[w]) {
+		if slices.ContainsFunc(woerter, func(f string) bool { return strings.HasPrefix(f, x) }) {
+			return false
+		}
+	}
+	return true
+}
+
 // themaZu liefert Artikel und Suchwörter der Themen, die in der Frage vorkommen.
 func themaZu(woerter []string) (artikel, worte []string, ernst bool) {
 	for _, t := range themen {
 		for _, w := range strings.Fields(t.wenn) {
-			if trifft(woerter, w) {
+			if t.gilt(w, woerter) {
 				artikel = append(artikel, strings.Split(t.artikel, ",")...)
 				worte = append(worte, strings.Fields(t.worte)...)
 				ernst = ernst || t.ernst
@@ -93,7 +115,7 @@ func belegwoerter(woerter []string) (out []string) {
 		}
 		da := false
 		for _, w := range strings.Fields(t.wenn) {
-			if trifft(woerter, w) {
+			if t.gilt(w, woerter) {
 				out, da = append(out, w), true
 			}
 		}

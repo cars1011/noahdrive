@@ -90,6 +90,17 @@ Angst ist in einer Krise normal. Es hilft, etwas zu tun: feste Tageszeiten, klei
 
 Telefonseelsorge, Tag und Nacht, kostenlos: 0800 1110111, 0800 1110222 oder 116 123.
 
+## Wenn du nicht mehr leben willst
+Gut, dass du es sagst. Du musst da jetzt nicht allein durch. Fang mit einem einzigen Anruf an.
+- **Reden, Tag und Nacht, kostenlos und anonym:** TelefonSeelsorge 0800 1110111, 0800 1110222 oder 116 123. Für Kinder und Jugendliche: 116 111.
+- **Bist du in Gefahr, dir jetzt etwas anzutun, oder hast du dich schon verletzt oder etwas geschluckt:** 112 rufen oder in die nächste Notaufnahme gehen.
+- **Bleib nicht allein.** Geh zu einem Menschen, dem du vertraust, oder bitte ihn zu kommen. Sag es offen: „Ich denke daran, mir das Leben zu nehmen.“
+- **Geht kein Telefon:** Geh zu Nachbarn, zur Feuerwehr, zur Polizei oder ins Krankenhaus.
+- **Schaff Abstand** zu allem, womit du dir etwas antun könntest. Gib es jemandem oder geh an einen anderen Ort.
+- **Kein Alkohol, keine Drogen.** Denk jetzt nur an die nächsten Stunden, nicht an alles, was danach kommt.
+
+**Es geht um jemand anderen:** Frag ruhig und direkt: „Denkst du daran, dir das Leben zu nehmen?“ Die Frage bringt niemanden erst auf die Idee. Hör zu, ohne zu urteilen. Lass die Person nicht allein, bring gefährliche Dinge außer Reichweite und holt gemeinsam Hilfe. Bei unmittelbarer Gefahr 112 rufen.
+
 ## Quellen
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile), in eigenen Worten: Sirenen, Schutzorte, Kochen, Heizen, Feuer
 - [FEMA: Are You Ready?](https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf) (liegt bei) und [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes): Erdbeben, Flut, verschüttet
@@ -97,4 +108,7 @@ Telefonseelsorge, Tag und Nacht, kostenlos: 0800 1110111, 0800 1110222 oder 116 
 - [King County: Emergency toilets](https://kingcounty.gov/depts/health/emergency-preparedness/preparing-yourself/emergency-toilets.aspx) und [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management): Toilette ohne Wasser
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm): Loch im Freien, Tiefe und Abstand
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/): Hände waschen
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712) und [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php): Nummern für Menschen in Krisen
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf), [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten), [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide) und [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/): was du tun kannst, wenn du oder jemand anderes nicht mehr leben will
+- Nummern im Ausland: [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm), [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide), [Ukraine 7333](https://loda.gov.ua/news/59915), [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057), [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Ohne öffentliche Quelle, bitte selbst prüfen: Zelt über dem Bett, Waschen mit wenig Wasser, Klopfen im Dreierrhythmus.

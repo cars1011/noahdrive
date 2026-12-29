@@ -90,4 +90,15 @@ La peur est normale en crise. Faire quelque chose aide : horaires fixes, petites
 
 Écoute par téléphone en Allemagne, jour et nuit, gratuite : 0800 1110111, 0800 1110222 ou 116 123.
 
+## Si vous ne voulez plus vivre
+C’est bien que vous le disiez. Vous n’avez pas à traverser cela tout seul. Commencez par un seul appel.
+- **Parler à quelqu’un, jour et nuit, gratuitement et anonymement :** en Allemagne 0800 1110111, 0800 1110222 ou 116 123, pour les enfants et les jeunes 116 111. En France : 3114.
+- **Si vous risquez de vous faire du mal maintenant, ou si vous vous êtes déjà blessé ou avez avalé quelque chose :** appelez le 112 ou allez aux urgences les plus proches.
+- **Ne restez pas seul.** Allez chez une personne de confiance ou demandez-lui de venir. Dites-le clairement : « Je pense à mettre fin à mes jours. »
+- **Si aucun téléphone ne marche :** allez chez des voisins, chez les pompiers, à la police ou à l’hôpital.
+- **Mettez de la distance** entre vous et tout ce avec quoi vous pourriez vous faire du mal. Confiez-le à quelqu’un ou allez ailleurs.
+- **Pas d’alcool, pas de drogue.** Ne pensez maintenant qu’aux prochaines heures, pas à tout ce qui viendra après.
+
+**S’il s’agit de quelqu’un d’autre :** Demandez calmement et directement : « Penses-tu à mettre fin à tes jours ? » La question ne donne l’idée à personne. Écoutez sans juger. Ne laissez pas la personne seule, mettez les objets dangereux hors de portée et cherchez de l’aide ensemble. En cas de danger immédiat, appelez le 112.
+
 @quellen

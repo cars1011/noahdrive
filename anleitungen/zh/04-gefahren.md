@@ -90,6 +90,17 @@
 
 在德国可以免费打电话倾诉，日夜都可以：0800 1110111、0800 1110222 或 116 123。
 
+## 如果你不想活了
+你能说出来，这很好。你不必独自承受。先打一个电话就好。
+- **找人倾诉，日夜都可以，免费且匿名：** 在德国拨打 0800 1110111、0800 1110222 或 116 123，儿童和青少年拨打 116 111。在中国：心理援助热线 12356。
+- **如果你现在有伤害自己的危险，或者已经受伤、吞下了什么：** 在德国拨打 112，在中国拨打 120，或前往最近的急诊室。
+- **不要独自一人。** 去找你信任的人，或请他过来。直接说出来：“我在想结束自己的生命。”
+- **如果电话都打不通：** 去找邻居、消防队、警察，或去医院。
+- **远离** 一切可能用来伤害自己的东西。把它交给别人，或者换一个地方。
+- **不要喝酒，不要吸毒。** 现在只想接下来的几个小时，不去想以后的所有事情。
+
+**如果是别人有这种想法：** 平静而直接地问：“你是不是在想结束自己的生命？”这样问不会让人产生这个念头。倾听，不要评判。不要让他独处，把危险的东西拿开，一起寻求帮助。情况紧急时拨打 112（中国 120）。
+
 ## 来源
 依据德语指南和以下公开文件（大多为德语）。
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - 没有公开来源，请自行核实: 在床上搭帐篷，用少量水洗漱，每次敲三下

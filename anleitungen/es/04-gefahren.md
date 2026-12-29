@@ -90,6 +90,17 @@ Tener miedo en una crisis es normal. Ayuda hacer algo: horarios fijos, pequeñas
 
 Teléfono de la esperanza en Alemania, día y noche, gratis: 0800 1110111, 0800 1110222 o 116 123.
 
+## Si ya no quieres vivir
+Es bueno que lo digas. No tienes que pasar por esto a solas. Empieza con una sola llamada.
+- **Hablar con alguien, día y noche, gratis y de forma anónima:** en Alemania 0800 1110111, 0800 1110222 o 116 123, para niños y jóvenes 116 111. En España: 024.
+- **Si corres peligro de hacerte daño ahora, o ya te has herido o has tragado algo:** llama al 112 o al número de emergencias de tu país, o ve a urgencias.
+- **No te quedes a solas.** Ve con alguien de confianza o pídele que venga. Dilo claramente: «Estoy pensando en quitarme la vida».
+- **Si no funciona ningún teléfono:** ve a casa de los vecinos, a los bomberos, a la policía o al hospital.
+- **Pon distancia** entre tú y todo aquello con lo que podrías hacerte daño. Dáselo a alguien o vete a otro sitio.
+- **Nada de alcohol ni drogas.** Piensa ahora solo en las próximas horas, no en todo lo que vendrá después.
+
+**Si se trata de otra persona:** Pregunta con calma y sin rodeos: «¿Estás pensando en quitarte la vida?». La pregunta no le da la idea a nadie. Escucha sin juzgar. No dejes sola a la persona, aleja los objetos peligrosos y buscad ayuda juntos. Si hay peligro inmediato, llama al 112.
+
 ## Fuentes
 Basado en la guía alemana y en estos documentos públicos (casi todos en alemán).
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@ Basado en la guía alemana y en estos documentos públicos (casi todos en alemá
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Sin fuente pública, compruébalo tú mismo: tienda sobre la cama, lavarse con poca agua, golpear de tres en tres

@@ -93,7 +93,7 @@ async function male(ziel) {
     try { await api("schreiben", { datei: image.value, geraet: stick.id, kennung: stick.kennung, loeschen: ja.checked }); }
     catch (e) { await male(ziel); throw e; }
     ja.checked = false; pruefeAuftraege();
-    melde("Gib im Fenster deines Systems das Schreiben frei. Den Fortschritt siehst du unten.");
+    melde("Gib im Fenster deines Systems das Schreiben frei. Den Fortschritt siehst du oben.");
   }));
   ziel.replaceChildren(h("div", { class: "hinweis" }, "Der gewählte Stick wird vollständig gelöscht. Diese Funktion ist neu und unter Windows und macOS noch nicht getestet. Ziehe andere USB-Laufwerke mit wichtigen Daten vorher ab."),
     h("div", { class: "zeile" }, h("label", {}, "Image ", image), neu), ungeprueft, liste, frage, h("div", { class: "zeile" }, los),

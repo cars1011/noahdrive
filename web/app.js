@@ -4,8 +4,10 @@ import { anleitungen, sprachzeile } from "./anleitungen.js";
 import { gemerkteSprache } from "./sprachen.js";
 import { haftungLang, haftungSeite } from "./haftung.js";
 import { linuxAnsicht } from "./linux.js";
+import { notfallKnopf, notfallAnsicht } from "./notfall.js";
 import { pdfTexteLesen } from "./texte.js";
 import { anmeldung, abmelden } from "./container.js";
+import { weitergebenAnsicht, uebernehmenAnsicht } from "./weitergeben.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const main = $("#haupt");
@@ -52,20 +54,21 @@ export const leseLink = (id, pfad) => `#/lesen/${id}/${pfadTeile(pfad)}`;
 async function start() {
   const b = await api("bibliothek");
   if (!b.archive.length && !b.karten.length && !b.dateien.length && !b.defekt.length) {
-    seite(h("h1", {}, "Der Speicher ist noch leer"),
+    seite(notfallKnopf(), h("h1", {}, "Der Speicher ist noch leer"),
       h("p", {}, "Lade einmal mit Internet, was du offline brauchst: Wikipedia, Reiseführer, Medizinwissen oder Karten. Danach läuft alles ohne Netz."),
       h("p", {}, "Schon dabei sind ", h("a", { href: "#/anleitungen" }, "kurze Anleitungen"), " mit Zeichnungen, von Erster Hilfe über Wasser und Essen bis zum Garten."),
       haftungLang(gemerkteSprache()), await sprachzeile(),
-      h("div", { class: "zeile" }, (status.lokal || status.container) && h("a", { class: "knopf haupt", href: "#/laden" }, "Paket auswählen"), h("a", { class: "knopf", href: "#/dateien" }, "Eigene Dateien ablegen")));
+      h("div", { class: "zeile" }, (status.lokal || status.container) && h("a", { class: "knopf haupt", href: "#/laden" }, "Paket auswählen"), status.lokal && h("a", { class: "knopf" + (status.herkunft ? " haupt" : ""), href: "#/uebernehmen" }, "Von einem anderen NoahDrive holen"), h("a", { class: "knopf", href: "#/dateien" }, "Eigene Dateien ablegen")));
     return;
   }
-  seite(h("h1", {}, "Bibliothek"), haftungLang(gemerkteSprache()), await sprachzeile(),
-    !b.archive.length && h("p", { class: "leise" }, "Noch keine Nachschlagewerke. ", h("a", { href: "#/laden" }, "Inhalte laden")),
+  seite(notfallKnopf(), h("h1", {}, "Bibliothek"), haftungLang(gemerkteSprache()), await sprachzeile(),
+    !b.archive.length && [h("p", { class: "leise" }, "Noch keine Nachschlagewerke."), h("div", { class: "zeile" }, status.lokal && h("a", { class: "knopf" + (status.herkunft ? " haupt" : ""), href: "#/uebernehmen" }, "Von einem anderen NoahDrive holen"), h("a", { class: "knopf", href: "#/laden" }, "Aus dem Internet laden"))],
     h("ul", { class: "regal" }, b.archive.map(a => h("li", {},
       a.bild ? h("img", { src: a.bild, alt: "" }) : h("span", { class: "ohnebild", "aria-hidden": "true" }, a.titel.slice(0, 1)),
       h("div", {}, h("a", { class: "t", href: `#/lesen/${a.id}/` }, a.titel), h("p", {}, a.text + (VARIANTE[a.variante] ? ` (${VARIANTE[a.variante]})` : "")),
         h("span", { class: "leise klein zahl" }, `${zahl(a.artikel)} Artikel, ${groesse(a.groesse)}${a.datum ? ", Stand " + a.datum.slice(0, 7) : ""}`))))),
     b.defekt.map(d => h("div", { class: "hinweis" }, `${d.datei}: ${d.grund}`)),
+    h("p", {}, h("a", { href: "#/weitergeben" }, "NoahDrive weitergeben"), h("span", { class: "leise" }, ": einen USB-Stick für andere erstellen, ohne Internet")),
     lesezeichen.length > 0 && [h("h2", {}, "Lesezeichen"), h("ul", { class: "treffer" }, lesezeichen.map(l => h("li", {}, h("a", { href: leseLink(l.id, l.pfad) }, l.titel || l.pfad))))]);
 }
 
@@ -290,6 +293,8 @@ async function stick() {
       b.pakete.map(p => reihe(h("span", {}, "Paketquelle: " + p.titel, !p.fertig && h("p", {}, "Unvollständig")), p.groesse, weg("pakete", p.ordner, "Die Paketquelle " + p.titel))),
       b.teile.map(t => reihe("Unfertiger Download: " + t.name.replace(/\.part$/, ""), t.groesse, weg("archiv", t.name))),
       b.dateien.length > 0 && reihe(h("a", { href: "#/dateien" }, `Eigene Dateien (${zahl(b.dateien.length)})`), b.dateien.reduce((s, d) => s + d.groesse, 0))),
+    h("h2", {}, "Weitergeben"), h("p", {}, "Erstelle für andere einen eigenen USB-Stick mit dem Programm und den Inhalten, die hier schon liegen. Das geht ohne Internet."),
+    h("div", { class: "zeile" }, h("a", { class: "knopf", href: "#/weitergeben" }, "NoahDrive weitergeben"), status.lokal && h("a", { class: "knopf", href: "#/uebernehmen" }, "Inhalte von einem anderen NoahDrive holen")),
     cont && [h("h2", {}, "Handy und Tablet"),
       status.wlan.length ? [h("p", {}, "Verbinde das Gerät mit demselben Netz und scanne den Code oder tippe die Adresse ein:"), h("div", { class: "zeile adressen" }, h("figure", {}, code(location.origin), h("figcaption", { class: "zahl" }, location.origin)))]
         : h("p", {}, "Öffne NoahDrive über die Adresse dieses Rechners im Netz statt über localhost, zum Beispiel http://raspberrypi.local:8480. Dann erscheint hier ein QR-Code."),
@@ -313,6 +318,7 @@ export async function pruefeAuftraege() {
   const text = { wartet: "wartet", liest: "Paketliste wird gelesen", freigabe: "wartet auf deine Freigabe", prueft: "wird geprüft", fertig: "fertig", abgebrochen: "angehalten", fehler: "" };
   box.replaceChildren(...l.map(a => {
     const laeuft = ["wartet", "liest", "laedt", "prueft", "freigabe", "schreibt"].includes(a.status);
+    if (a.datei.startsWith("weitergeben:")) text.fertig = "fertig und geprüft. Wirf den USB-Stick jetzt aus"; else text.fertig = "fertig";
     return h("div", { class: "auftrag" }, h("span", { class: "n" }, a.titel, a.fehler && h("div", { class: "klein", style: "color:var(--warn)" }, a.fehler)),
       laeuft && h("progress", { max: 100, value: a.prozent, "aria-label": a.titel }),
       h("span", { class: "leise klein zahl" }, ["laedt", "schreibt"].includes(a.status) ? (a.gesamt ? `${a.status === "schreibt" ? "geschrieben: " : ""}${groesse(a.fertig)} von ${groesse(a.gesamt)}` : "wird vorbereitet") : text[a.status]),
@@ -329,7 +335,7 @@ const takt = setInterval(() => { if (!document.hidden) pruefeAuftraege(); }, 150
 async function zeige() {
   zustand++;
   const [bereich = "", ...rest] = location.hash.replace(/^#\/?/, "").split("/");
-  const nav = { "": "start", lesen: "start", suche: "" }[bereich] ?? bereich;
+  const nav = { "": "start", lesen: "start", suche: "", notfall: "start", weitergeben: "stick", uebernehmen: "stick" }[bereich] ?? bereich;
   document.querySelectorAll("nav a").forEach(a => a.dataset.nav === nav ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (aufraeumen) { aufraeumen(); aufraeumen = null; }
   if (bereich !== "lesen") leser = null;
@@ -338,12 +344,15 @@ async function zeige() {
     if (bereich === "lesen") lesen(decodeURIComponent(rest[0]), rest.slice(1).map(decodeURIComponent).join("/"));
     else if (bereich === "suche") await suche(t);
     else if (bereich === "anleitungen") await anleitungen(...rest.map(decodeURIComponent));
+    else if (bereich === "notfall") notfallAnsicht();
     else if (bereich === "ki") await kiAnsicht();
     else if (bereich === "karte") await karte(t);
     else if (bereich === "dateien") await dateien();
     else if (bereich === "laden") await laden(t);
     else if (bereich === "linux") await linuxAnsicht(t);
     else if (bereich === "stick") await stick();
+    else if (bereich === "weitergeben") await weitergebenAnsicht();
+    else if (bereich === "uebernehmen") await uebernehmenAnsicht();
     else if (bereich === "haftung") haftungSeite(seite);
     else await start();
   } catch (e) { seite(h("h1", {}, "Das hat nicht geklappt"), h("p", {}, e.message), h("button", { onclick: zeige }, "Erneut versuchen")); }

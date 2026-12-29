@@ -6,7 +6,7 @@
 >
 > NoahDrive ist ein privates, kostenloses Projekt. Der Autor übernimmt keine Verantwortung und keine Haftung für Schäden, die durch die Nutzung entstehen, soweit das Gesetz dies zulässt. Die Ratgeber fassen öffentlich zugängliche Dokumente zusammen, die in jedem Ratgeber verlinkt sind. Themen ohne öffentliche Quelle sind dort genannt. Keine Fachstelle und kein Arzt hat die Texte geprüft, sie können Fehler enthalten. Sie ersetzen keinen Arzt, keinen Erste-Hilfe-Kurs und keinen Fachbetrieb. Prüfe Angaben immer an der Quelle. Im Notfall rufe 112.
 
-Offline-Bibliothek für zu Hause: Wikipedia und Medizinwissen von Kiwix, Karten von OpenStreetMap, 20 Ratgeber mit Zeichnungen in neun Sprachen, eigene Dateien und ein KI-Assistent, der im Browser rechnet. Nach dem einmaligen Laden geht alles ohne Internet.
+Offline-Bibliothek für zu Hause: Wikipedia und Medizinwissen von Kiwix, Karten von OpenStreetMap, 23 Ratgeber mit Zeichnungen in neun Sprachen, eigene Dateien und ein KI-Assistent, der im Browser rechnet. Nach dem einmaligen Laden geht alles ohne Internet. [Alle Funktionen und die Version für den USB-Stick](https://github.com/cars1011/noahdrive#alle-funktionen)
 
 Das Image läuft auf PCs mit Intel oder AMD und auf dem Raspberry Pi 3, 4, 5 und Zero 2 W mit 64-Bit-System. Du brauchst [Docker](https://docs.docker.com/engine/install/).
 
@@ -45,7 +45,9 @@ docker compose pull && docker compose up -d
 | `NOAHDRIVE_PORT` | anderer Port, der nächste gilt für Inhalte. Beide mit `-p` freigeben, innen und außen gleich |
 | `NOAHDRIVE_HOSTS` | weitere erlaubte Rechnernamen, mit Komma getrennt |
 
-**KI im Container:** Die KI rechnet weiter im Browser, nicht im Container. Browser erlauben das nur unter `localhost`. Läuft NoahDrive auf einem Raspberry Pi, öffne am PC zuerst `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 BENUTZER@raspberrypi.local` und dann `http://localhost:8480`. Bleibt das Fenster angemeldet offen, beantwortet der PC auch Fragen von Handys. USB-Sticks beschreiben kann der Container nicht.
+**NoahDrive weitergeben:** Öffne die Oberfläche an einem Rechner mit USB-Anschluss und wähle unter „Speicher“ den Punkt „NoahDrive weitergeben“. Du lädst dort das Programm (etwa 100 MB) und kopierst es auf einen USB-Stick. Vom Stick gestartet, holt es die Inhalte über das Netz von deinem Container, ganz ohne Internet. Beide Geräte müssen dafür im selben Netz sein.
+
+**KI im Container:** Die KI rechnet weiter im Browser, nicht im Container. Browser erlauben das nur unter `localhost`. Läuft NoahDrive auf einem Raspberry Pi, öffne am PC zuerst `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 BENUTZER@raspberrypi.local` und dann `http://localhost:8480`. Bleibt das Fenster angemeldet offen, beantwortet der PC auch Fragen von Handys. Direkt auf einen USB-Stick schreiben kann der Container nicht.
 
 **Wenn etwas nicht klappt**
 
@@ -66,7 +68,7 @@ Quellcode, Quellen der Ratgeber und Lizenz (GPL 3): https://github.com/cars1011/
 >
 > NoahDrive is a private, free project. The author accepts no responsibility and no liability for damage resulting from its use, as far as the law allows. The guides summarise publicly available documents, which are linked in each guide. Topics without a public source are named there. No doctor or professional body has reviewed the texts, and they may contain errors. They do not replace a doctor, a first aid course or a qualified tradesperson. Always check the source. In an emergency, call 112 (Europe) or your local number.
 
-An offline library for your home: Wikipedia and medical knowledge from Kiwix, maps from OpenStreetMap, 20 illustrated guides in nine languages, your own files and an AI assistant that runs in the browser. Once downloaded, everything works without internet. Menus outside the guides and the assistant are in German.
+An offline library for your home: Wikipedia and medical knowledge from Kiwix, maps from OpenStreetMap, 23 illustrated guides in nine languages, your own files and an AI assistant that runs in the browser. Once downloaded, everything works without internet. Menus outside the guides and the assistant are in German. [All features and the version for USB sticks](https://github.com/cars1011/noahdrive#all-features)
 
 The image runs on Intel or AMD PCs and on the Raspberry Pi 3, 4, 5 and Zero 2 W with a 64-bit system. You need [Docker](https://docs.docker.com/engine/install/).
 
@@ -105,7 +107,9 @@ docker compose pull && docker compose up -d
 | `NOAHDRIVE_PORT` | a different port; the next one up serves content. Publish both with `-p`, same number inside and outside |
 | `NOAHDRIVE_HOSTS` | additional allowed host names, separated by commas |
 
-**AI in the container:** the AI still runs in the browser, not in the container, and browsers only allow that on `localhost`. If NoahDrive runs on a Raspberry Pi, first run `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 USER@raspberrypi.local` on your PC, then open `http://localhost:8480`. While that window stays open and signed in, the PC also answers questions from phones. The container cannot write USB sticks.
+**Pass NoahDrive on:** open the interface on a computer with a USB port and choose "NoahDrive weitergeben" (pass NoahDrive on) under "Speicher" (storage). You download the program (about 100 MB) and copy it to a USB stick. Started from the stick, it fetches the content from your container over the local network, without internet. Both devices must be on the same network.
+
+**AI in the container:** the AI still runs in the browser, not in the container, and browsers only allow that on `localhost`. If NoahDrive runs on a Raspberry Pi, first run `ssh -L 8480:localhost:8480 -L 8481:localhost:8481 USER@raspberrypi.local` on your PC, then open `http://localhost:8480`. While that window stays open and signed in, the PC also answers questions from phones. The container cannot write to a USB stick directly.
 
 **If something goes wrong**
 

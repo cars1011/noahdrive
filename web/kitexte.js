@@ -3,6 +3,7 @@
 // {p}, {t} und {n} werden ersetzt. „Inhalte laden“ heißt im Menü nur deutsch.
 const T = {
   de: {
+    ohneModell: "Tippe deine Frage ein. Passende Stellen aus Ratgebern und Handbüchern erscheinen sofort, auch ohne KI-Modell.", freiTitel: "Freie Antworten der KI",
     titel: "Assistent", intro: "Stelle Fragen in eigenen Worten. Der Assistent schlägt in deinen Archiven und PDFs nach und nennt die Quellen. Er rechnet auf deinem Computer, nichts verlässt den Stick.",
     modellFehlt: "Dafür brauchst du einmal ein Modell. Das kleinere reicht zum Ausprobieren.", modellFern: "Lade es an dem Rechner, in dem der Stick steckt.",
     platz: "Frage stellen, zum Beispiel: Wie mache ich Flusswasser trinkbar?", frage: "Frage", fragen: "Fragen", anhalten: "Anhalten", modell: "Modell",
@@ -27,6 +28,7 @@ const T = {
     auszuege: "Auszüge", vorige: "Vorherige Frage",
   },
   en: {
+    ohneModell: "Type your question. Matching passages from guides and handbooks appear at once, even without an AI model.", freiTitel: "Free answers from the AI",
     titel: "Assistant", intro: "Ask questions in your own words. The assistant looks things up in your archives and PDFs and names the sources. It runs on your computer, nothing leaves the stick.",
     modellFehlt: "You need to download a model once. The smaller one is enough to try it out.", modellFern: "Download it on the computer the stick is plugged into.",
     platz: "Ask a question, for example: How do I make river water safe to drink?", frage: "Question", fragen: "Ask", anhalten: "Stop", modell: "Model",
@@ -51,6 +53,7 @@ const T = {
     auszuege: "Excerpts", vorige: "Previous question",
   },
   es: {
+    ohneModell: "Escribe tu pregunta. Los pasajes adecuados de guías y manuales aparecen al momento, también sin modelo de IA.", freiTitel: "Respuestas libres de la IA",
     titel: "Asistente", intro: "Haz preguntas con tus propias palabras. El asistente busca en tus archivos y PDF e indica las fuentes. Funciona en tu ordenador, nada sale de la memoria USB.",
     modellFehlt: "Para ello necesitas descargar un modelo una vez. El más pequeño basta para probar.", modellFern: "Descárgalo en el ordenador donde está conectada la memoria USB.",
     platz: "Haz una pregunta, por ejemplo: ¿Cómo hago potable el agua de río?", frage: "Pregunta", fragen: "Preguntar", anhalten: "Parar", modell: "Modelo",
@@ -75,6 +78,7 @@ const T = {
     auszuege: "Extractos", vorige: "Pregunta anterior",
   },
   fr: {
+    ohneModell: "Écrivez votre question. Les passages utiles des guides et manuels s’affichent aussitôt, même sans modèle d’IA.", freiTitel: "Réponses libres de l’IA",
     titel: "Assistant", intro: "Posez vos questions avec vos propres mots. L’assistant cherche dans vos archives et PDF et indique les sources. Il fonctionne sur votre ordinateur, rien ne quitte la clé.",
     modellFehlt: "Il faut télécharger un modèle une fois. Le plus petit suffit pour essayer.", modellFern: "Téléchargez-le sur l’ordinateur où la clé est branchée.",
     platz: "Posez une question, par exemple : Comment rendre l’eau de rivière potable ?", frage: "Question", fragen: "Demander", anhalten: "Arrêter", modell: "Modèle",
@@ -99,6 +103,7 @@ const T = {
     auszuege: "Extraits", vorige: "Question précédente",
   },
   tr: {
+    ohneModell: "Sorunu yaz. Rehberlerden ve el kitaplarından uygun bölümler hemen görünür, yapay zekâ modeli olmadan da.", freiTitel: "Yapay zekânın serbest yanıtları",
     titel: "Asistan", intro: "Sorularını kendi sözlerinle sor. Asistan arşivlerine ve PDF'lerine bakar ve kaynakları gösterir. Kendi bilgisayarında çalışır, bellekten dışarı hiçbir şey çıkmaz.",
     modellFehlt: "Bunun için bir kez bir model indirmen gerekir. Denemek için küçük olanı yeter.", modellFern: "Modeli belleğin takılı olduğu bilgisayarda indir.",
     platz: "Bir soru sor, örneğin: Nehir suyunu nasıl içilebilir hale getiririm?", frage: "Soru", fragen: "Sor", anhalten: "Durdur", modell: "Model",
@@ -123,6 +128,7 @@ const T = {
     auszuege: "Alıntılar", vorige: "Önceki soru",
   },
   uk: {
+    ohneModell: "Напишіть запитання. Відповідні місця з посібників і довідників з’являться одразу, навіть без моделі ШІ.", freiTitel: "Вільні відповіді ШІ",
     titel: "Помічник", intro: "Запитуйте своїми словами. Помічник шукає у ваших архівах і PDF та називає джерела. Він працює на вашому комп’ютері, нічого не залишає флешку.",
     modellFehlt: "Для цього треба один раз завантажити модель. Для спроби вистачить меншої.", modellFern: "Завантажте її на комп’ютері, у який вставлено флешку.",
     platz: "Поставте запитання, наприклад: Як зробити річкову воду питною?", frage: "Запитання", fragen: "Запитати", anhalten: "Зупинити", modell: "Модель",
@@ -147,6 +153,7 @@ const T = {
     auszuege: "Уривки", vorige: "Попереднє запитання",
   },
   ar: {
+    ohneModell: "اكتب سؤالك. تظهر المقاطع المناسبة من الأدلة والكتيبات فورًا، حتى دون نموذج ذكاء اصطناعي.", freiTitel: "إجابات حرة من الذكاء الاصطناعي",
     titel: "المساعد", intro: "اطرح أسئلتك بكلماتك. يبحث المساعد في أرشيفاتك وملفات PDF ويذكر المصادر. يعمل على حاسوبك، ولا يخرج شيء من الذاكرة.",
     modellFehlt: "تحتاج إلى تنزيل نموذج مرة واحدة. الأصغر يكفي للتجربة.", modellFern: "نزّله على الحاسوب الموصول به الذاكرة.",
     platz: "اطرح سؤالًا، مثلًا: كيف أجعل ماء النهر صالحًا للشرب؟", frage: "السؤال", fragen: "اسأل", anhalten: "إيقاف", modell: "النموذج",
@@ -171,6 +178,7 @@ const T = {
     auszuege: "المقتطفات", vorige: "السؤال السابق",
   },
   hi: {
+    ohneModell: "अपना सवाल लिखें। मार्गदर्शिकाओं और पुस्तिकाओं के सही हिस्से तुरंत दिखेंगे, बिना एआई मॉडल के भी।", freiTitel: "एआई के अपने जवाब",
     titel: "सहायक", intro: "अपने शब्दों में सवाल पूछें। सहायक आपके आर्काइव और PDF में खोजता है और स्रोत बताता है। वह आपके कंप्यूटर पर चलता है, स्टिक से कुछ बाहर नहीं जाता।",
     modellFehlt: "इसके लिए एक बार मॉडल डाउनलोड करना होगा। आज़माने के लिए छोटा मॉडल काफ़ी है।", modellFern: "इसे उस कंप्यूटर पर डाउनलोड करें जिसमें स्टिक लगी है।",
     platz: "सवाल पूछें, जैसे: नदी का पानी पीने लायक़ कैसे बनाएँ?", frage: "सवाल", fragen: "पूछें", anhalten: "रोकें", modell: "मॉडल",
@@ -195,6 +203,7 @@ const T = {
     auszuege: "अंश", vorige: "पिछला सवाल",
   },
   zh: {
+    ohneModell: "输入你的问题。即使没有AI模型，指南和手册中的相关内容也会立即显示。", freiTitel: "AI自由回答",
     titel: "助手", intro: "用自己的话提问。助手会在你的资料库和PDF中查找，并注明来源。它在你的电脑上运行，任何内容都不会离开U盘。",
     modellFehlt: "需要先下载一次模型。试用的话小的就够了。", modellFern: "请在插着U盘的电脑上下载。",
     platz: "输入问题，例如：怎样把河水变成饮用水？", frage: "问题", fragen: "提问", anhalten: "停止", modell: "模型",

@@ -10,8 +10,11 @@ Açık kaynağı yok, lütfen kendin kontrol et
 21 jöle şekeri olmadan pişirme süresi
 22 tencerede pişirme süreleri, ekşi mayayı kurutma, unun ve kurutulmuş ekmeğin dayanma süresi
 23 kapak ve rüzgârlıkla odun tasarrufu, kil fırının yalıtımı, ısıtma süresi ve un denemesi, pişirme sandığının süreleri
+24 gaz tüketimi (kendi hesabımız), soğuk suda kuskus, kartuşu çıkarmak, soğuk yemek örnekleri
 30 kışın panel eğimi, kablo kesiti için pratik kural, kurşun aküler
 40 kabuk toplama, ot kurutma ve saklama, küçük baldıran
+41 bebek için stok listesi, bezden yapılmış alt bezi, uyarı işareti olarak kızarık veya iltihaplı göbek ve sıcak meme, yanaklardaki hava miktarı
+42 sorulacak yerlerin sırası, başkasının ilaçları, sıkı kapalı poşette insülin, tekerlekli sandalyenin çıkan parçaları, elektrikli sandalyenin ağırlığı, evet ve hayır işaretleri
 45 gaz ve uyku için çaylar, göğse patates sargısı, çatlak eller, nefes alıştırması
 50 kutu tuzağın ölçüleri, en küçük fare deliği olarak 6 mm
 60 kişi başına tavuk sayısı, ot kurutma günleri, kışlık ot ihtiyacı, mazı, orman gülü ve karayemiş

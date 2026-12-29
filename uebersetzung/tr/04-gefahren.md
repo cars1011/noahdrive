@@ -90,4 +90,15 @@ Krizde korku normaldir. Bir şey yapmak iyi gelir: belli saatler, herkese küç�
 
 Almanya'da telefonla ruhsal destek, gece gündüz ücretsiz: 0800 1110111, 0800 1110222 veya 116 123.
 
+## Artık yaşamak istemiyorsan
+Bunu söylemen iyi. Bunu tek başına atlatmak zorunda değilsin. Tek bir telefonla başla.
+- **Biriyle konuş, gece gündüz, ücretsiz ve isimsiz:** Almanya'da 0800 1110111, 0800 1110222 veya 116 123, çocuklar ve gençler için 116 111. Müslüman destek hattı (Almanya): 030 443509821.
+- **Şu anda kendine zarar verme tehlikesi varsa, kendini yaraladıysan ya da bir şey yuttuysan:** 112'yi ara veya en yakın acil servise git.
+- **Yalnız kalma.** Güvendiğin birine git ya da gelmesini iste. Açıkça söyle: “Hayatıma son vermeyi düşünüyorum.”
+- **Hiçbir telefon çalışmıyorsa:** komşulara, itfaiyeye, polise veya hastaneye git.
+- **Kendine zarar verebileceğin her şeyden uzak dur.** Onları birine ver ya da başka bir yere git.
+- **Alkol ve uyuşturucu alma.** Şimdi yalnızca önündeki birkaç saati düşün, sonrasını değil.
+
+**Söz konusu olan başka biriyse:** Sakince ve doğrudan sor: “Hayatına son vermeyi mi düşünüyorsun?” Bu soru kimsenin aklına bu fikri sokmaz. Yargılamadan dinle. Kişiyi yalnız bırakma, tehlikeli şeyleri uzaklaştır ve birlikte yardım arayın. Hemen tehlike varsa 112'yi ara.
+
 @quellen

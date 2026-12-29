@@ -24,7 +24,7 @@ import (
 //go:embed web
 var webFS embed.FS
 
-const version = "0.11"
+const version = "0.13"
 
 type App struct {
 	root, archive, karten, dateien, modelle, abbilder, anleitungen, pakete, index string
@@ -322,6 +322,8 @@ func (a *App) appHandler() http.Handler {
 		// Im Container gibt es weder Bildschirm noch USB-Stick, und beenden soll ihn nur Docker.
 		m.HandleFunc("POST /api/ordner", a.hOpenFolder)
 		m.HandleFunc("POST /api/wlan", a.hLAN)
+		m.HandleFunc("GET /api/weitergeben", a.hWeitergebenZiele)
+		m.HandleFunc("POST /api/weitergeben", a.hWeitergeben)
 		m.HandleFunc("GET /api/schreiben", a.hLaufwerke)
 		m.HandleFunc("POST /api/schreiben", a.hSchreiben)
 		m.HandleFunc("POST /api/schreiben/helfer", a.hHelfer)
@@ -330,6 +332,11 @@ func (a *App) appHandler() http.Handler {
 			go func() { time.Sleep(200 * time.Millisecond); close(a.quit) }()
 		})
 	}
+	m.HandleFunc("GET /api/weitergabe", a.hWeitergabe)
+	m.HandleFunc("GET /weitergabe/block", a.hBlock)
+	m.HandleFunc("GET /weitergabe/NoahDrive.zip", a.hStickPaket)
+	m.HandleFunc("POST /api/uebernahme/liste", a.hUebernahmeListe)
+	m.HandleFunc("POST /api/uebernahme", a.hUebernehmen)
 	m.HandleFunc("GET /api/lesezeichen", a.hBookmarks)
 	m.HandleFunc("POST /api/lesezeichen", a.hBookmarkToggle)
 	m.HandleFunc("GET /karten/{name}", a.hMapFile)
@@ -373,7 +380,7 @@ func (a *App) hStatus(w http.ResponseWriter, r *http.Request) {
 		v["container"], v["contentPort"] = true, portAus("NOAHDRIVE_INHALT_PORT", a.contentPort)
 	}
 	if isLocal(r) {
-		v["ordner"] = a.root
+		v["ordner"], v["herkunft"] = a.root, a.herkunftsAdresse()
 	}
 	writeJSON(w, v)
 }

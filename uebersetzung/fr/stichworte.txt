@@ -128,3 +128,35 @@
 60-tiere/6 lapin
 60-tiere/7 chevre
 60-tiere/9 foin
+24-vorrat/1 réserve de nourriture|réserves de nourriture|stock de nourriture|provisions|combien de nourriture|réserve alimentaire
+24-vorrat/2 quoi acheter+réserve|nourriture+acheter+urgence
+24-vorrat/3 conserver la farine|conserver le riz|date de péremption|aliments périmés|conserve bombée|boîte bombée
+24-vorrat/4 frigo+courant|frigo+électricité|réfrigérateur+courant|réfrigérateur+électricité|congélateur+courant|congélateur+électricité
+24-vorrat/5 cuisiner sans électricité|cuisiner sans courant|cuisine sans électricité|cuisiner+panne|cuire sans électricité
+24-vorrat/6 économiser le gaz|économiser le combustible
+24-vorrat/7 sans cuisiner|sans cuisson|repas froid
+41-geburt-baby/1 enceinte+saign*|enceinte+mal|enceinte+douleur*|enceinte+fièvre|enceinte+gonfl*|bébé+ne bouge plus+ventre|grossesse non désirée|enceinte sans le vouloir
+41-geburt-baby/2 préparer l'accouchement|accouchement à domicile
+41-geburt-baby/3 contractions|perdu les eaux|perte des eaux|poche des eaux
+41-geburt-baby/4 accouch*|bébé arrive|naissance à la maison|mettre au monde
+41-geburt-baby/5 cordon+en premier|pieds+en premier|par le siège|épaules+bloquées
+41-geburt-baby/6 nouveau né
+41-geburt-baby/7 cordon ombilical|couper le cordon
+41-geburt-baby/8 placenta|après l'accouchement+saign*|après la naissance+saign*
+41-geburt-baby/9 post partum|après l'accouchement+triste
+41-geburt-baby/10 bébé+ne boit pas|bébé+ne boit plus|bébé+refuse de boire|bébé+fièvre|bébé+jaune|bébé+vomit|bébé+malade
+41-geburt-baby/11 allait*|lait maternel
+41-geburt-baby/12 biberon|lait en poudre+bébé|lait infantile
+41-geburt-baby/13 bébé+pleure|bébé+dort|bébé+dormir|bébé+froid|couches+bébé|plus de couches|couches lavables
+42-medikamente-pflege/1 plan de médicaments|soins à la maison|soins à domicile
+42-medikamente-pflege/2 plus de médicaments|médicaments+manqu*|médicaments+épuis*|médicament+arrêter|médicaments+arrêter|plus d'insuline|plus de comprimés
+42-medikamente-pflege/3 insuline
+42-medikamente-pflege/4 diabète|diabétique|hypoglycémie|glycémie
+42-medikamente-pflege/5 oxygène+courant|oxygène+électricité|concentrateur d'oxygène|bouteille d'oxygène|respirateur
+42-medikamente-pflege/6 dialyse
+42-medikamente-pflege/7 escarre|alité
+42-medikamente-pflege/8 sonde
+42-medikamente-pflege/9 démence|alzheimer
+42-medikamente-pflege/10 fauteuil roulant
+42-medikamente-pflege/11 aveugle|sourd|sourde|malentendant|autis*
+04-gefahren/13 suicid*|me tuer|se tuer|envie de mourir|veux mourir|veut mourir|plus envie de vivre|veux plus vivre|veut plus vivre|mettre fin à mes jours|mettre fin à ses jours|en finir avec la vie|me faire du mal|je n'en peux plus$

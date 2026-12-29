@@ -90,6 +90,17 @@
 
 जर्मनी में फ़ोन पर मन की बात, दिन-रात मुफ़्त: 0800 1110111, 0800 1110222 या 116 123।
 
+## अगर आप अब जीना नहीं चाहते
+अच्छा है कि आप यह कह रहे हैं। आपको इससे अकेले नहीं गुज़रना है। बस एक फ़ोन से शुरू करें।
+- **किसी से बात करें, दिन-रात, मुफ़्त और बिना नाम बताए:** जर्मनी में 0800 1110111, 0800 1110222 या 116 123, बच्चों और किशोरों के लिए 116 111। भारत में Tele MANAS: 14416।
+- **अगर अभी ख़ुद को नुक़सान पहुँचाने का ख़तरा है, या आप ख़ुद को चोट पहुँचा चुके हैं या कुछ निगल चुके हैं:** 112 पर फ़ोन करें या सबसे पास के अस्पताल के आपातकालीन विभाग में जाएँ।
+- **अकेले न रहें।** किसी भरोसेमंद व्यक्ति के पास जाएँ या उसे बुलाएँ। साफ़ कहें: “मैं अपनी जान लेने के बारे में सोच रहा हूँ।”
+- **अगर कोई फ़ोन नहीं चल रहा:** पड़ोसियों, दमकल, पुलिस या अस्पताल के पास जाएँ।
+- **उन चीज़ों से दूर रहें** जिनसे आप ख़ुद को नुक़सान पहुँचा सकते हैं। उन्हें किसी को दे दें या कहीं और चले जाएँ।
+- **शराब और नशा न करें।** अभी केवल अगले कुछ घंटों के बारे में सोचें, उसके बाद की हर बात के बारे में नहीं।
+
+**अगर बात किसी और की है:** शांति से और सीधे पूछें: “क्या आप अपनी जान लेने के बारे में सोच रहे हैं?” इस सवाल से किसी के मन में यह विचार नहीं आता। बिना राय दिए सुनें। उस व्यक्ति को अकेला न छोड़ें, ख़तरनाक चीज़ें दूर रखें और साथ मिलकर मदद लें। तुरंत ख़तरा हो तो 112 पर फ़ोन करें।
+
 ## स्रोत
 जर्मन मार्गदर्शिका और इन सार्वजनिक दस्तावेज़ों पर आधारित (ज़्यादातर जर्मन में)।
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - सार्वजनिक स्रोत नहीं मिला, कृपया ख़ुद जाँचें: बिस्तर के ऊपर तंबू, कम पानी में नहाना, तीन-तीन बार खटखटाना

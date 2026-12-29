@@ -90,6 +90,17 @@ La peur est normale en crise. Faire quelque chose aide : horaires fixes, petites
 
 Écoute par téléphone en Allemagne, jour et nuit, gratuite : 0800 1110111, 0800 1110222 ou 116 123.
 
+## Si vous ne voulez plus vivre
+C’est bien que vous le disiez. Vous n’avez pas à traverser cela tout seul. Commencez par un seul appel.
+- **Parler à quelqu’un, jour et nuit, gratuitement et anonymement :** en Allemagne 0800 1110111, 0800 1110222 ou 116 123, pour les enfants et les jeunes 116 111. En France : 3114.
+- **Si vous risquez de vous faire du mal maintenant, ou si vous vous êtes déjà blessé ou avez avalé quelque chose :** appelez le 112 ou allez aux urgences les plus proches.
+- **Ne restez pas seul.** Allez chez une personne de confiance ou demandez-lui de venir. Dites-le clairement : « Je pense à mettre fin à mes jours. »
+- **Si aucun téléphone ne marche :** allez chez des voisins, chez les pompiers, à la police ou à l’hôpital.
+- **Mettez de la distance** entre vous et tout ce avec quoi vous pourriez vous faire du mal. Confiez-le à quelqu’un ou allez ailleurs.
+- **Pas d’alcool, pas de drogue.** Ne pensez maintenant qu’aux prochaines heures, pas à tout ce qui viendra après.
+
+**S’il s’agit de quelqu’un d’autre :** Demandez calmement et directement : « Penses-tu à mettre fin à tes jours ? » La question ne donne l’idée à personne. Écoutez sans juger. Ne laissez pas la personne seule, mettez les objets dangereux hors de portée et cherchez de l’aide ensemble. En cas de danger immédiat, appelez le 112.
+
 ## Sources
 D’après le guide allemand et ces documents publics (presque tous en allemand).
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@ D’après le guide allemand et ces documents publics (presque tous en allemand)
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Sans source publique, à vérifier vous-même: tente au-dessus du lit, se laver avec peu d'eau, frapper par trois coups

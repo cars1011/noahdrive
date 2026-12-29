@@ -89,7 +89,8 @@ func (a *App) updates(ctx context.Context) ([]updateItem, error) {
 	}
 	for _, e := range extras {
 		// Modelle sind auf eine geprüfte Fassung festgelegt, nur Handbücher ändern sich.
-		if e.Art != "buch" {
+		// Die Filme sind groß und bekommen bei einer Neuauflage eine neue Adresse.
+		if e.Art != "buch" || e.filme != nil {
 			continue
 		}
 		if st, err := os.Stat(a.extraPath(e)); err == nil && now.Sub(st.ModTime()) > 180*24*time.Hour {

@@ -129,3 +129,35 @@
 60-tiere/6 tavşan
 60-tiere/7 keçi*
 60-tiere/9 kuru ot
+24-vorrat/1 yiyecek stoğu|gıda stoğu|yiyecek stokla|erzak|ne kadar yiyecek|yemek stoğu
+24-vorrat/2 hangi yiyecekleri al|stok için ne al
+24-vorrat/3 un sakla|pirinç sakla|son kullanma tarihi|tarihi geçmiş|şişmiş konserve
+24-vorrat/4 buzdolabı+elektrik*|dondurucu+elektrik*|buzluk+elektrik*
+24-vorrat/5 elektriksiz yemek|elektrik olmadan+yemek|elektrik kesik+yemek|elektriksiz+pişir*|elektrik olmadan+pişir*
+24-vorrat/6 yakıt tasarrufu|gaz tasarrufu
+24-vorrat/7 pişirmeden|soğuk yemek
+41-geburt-baby/1 hamile*+kan*|hamile*+ağrı*|hamile*+ateş*|hamile*+şiş*|istenmeyen gebelik|istemeden hamile
+41-geburt-baby/2 doğuma hazırlık|evde doğum+hazırl*
+41-geburt-baby/3 sancılar|suyu geldi|suyum geldi|doğum sancısı
+41-geburt-baby/4 doğum yap*|evde doğum|doğuma yardım|bebek geliyor|bebek doğuyor|doğum başladı|doğum sırasında
+41-geburt-baby/5 kordon+önce|ayaklar+önce|makat geliş|omuz+takıldı
+41-geburt-baby/6 yeni doğan|yenidoğan
+41-geburt-baby/7 göbek kordonu|göbek bağı
+41-geburt-baby/8 plasenta|doğumdan sonra+kan*
+41-geburt-baby/9 lohusa*|doğumdan sonra+üzgün
+41-geburt-baby/10 bebek+içmiyor|bebeğim+içmiyor|bebek+emmiyor|bebeğim+emmiyor|bebek+ateş*|bebeğim+ateş*|bebek+sarı*|bebek+kusuyor|bebeğim+kusuyor|bebek+hasta
+41-geburt-baby/11 emzir*|anne sütü
+41-geburt-baby/12 biberon|mama tozu|bebek maması
+41-geburt-baby/13 bebek+ağlıyor|bebeğim+ağlıyor|bebek+uyu*|bebek+üşü*|bebek bezi
+42-medikamente-pflege/1 ilaç planı|evde bakım
+42-medikamente-pflege/2 ilaç*+bitti|ilaç*+bitiyor|ilaç*+biterse|ilaç*+bırak*|ilacım+kalmadı|insülin bitti|insülin kalmadı
+42-medikamente-pflege/3 insülin
+42-medikamente-pflege/4 diyabet|şeker hastası|şekeri düştü|kan şekeri|hipoglisemi
+42-medikamente-pflege/5 oksijen cihazı|oksijen tüpü|oksijen+elektrik*|solunum cihazı
+42-medikamente-pflege/6 diyaliz
+42-medikamente-pflege/7 yatak yarası|yatalak|yatağa bağlı
+42-medikamente-pflege/8 beslenme sondası|sonda
+42-medikamente-pflege/9 demans|alzheimer|bunama
+42-medikamente-pflege/10 tekerlekli sandalye
+42-medikamente-pflege/11 kör insan|görme engelli|işitme engelli|sağır|otizm
+04-gefahren/13 intihar*|kendimi öldür*|kendini öldür*|ölmek istiyor*|ölmek istedi*|yaşamak istemiyor*|hayatıma son|hayatına son|canıma kıy*|canına kıy*|kendime zarar|dayanamıyorum$

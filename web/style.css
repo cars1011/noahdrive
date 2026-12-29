@@ -136,4 +136,9 @@ pre{margin:6px 0 14px;padding:10px 14px;overflow:auto;background:var(--flaeche);
 .liste details{margin-top:6px}.liste details p{margin:10px 0 0;color:inherit}
 #haftung{flex:none;padding:7px 20px;font-size:14px;background:var(--warn-grund);color:var(--warn);text-align:center}#haftung a{color:inherit;white-space:nowrap}
 .haftung{border-inline-start:5px solid var(--warn)}.haftung p{margin:6px 0 0;max-width:none}
+.notfall{display:block;margin:12px 0 18px;padding:16px 20px;border-radius:10px;background:#b3141b;color:#fff;font-size:21px;font-weight:700;text-align:center;text-decoration:none}.notfall:hover{background:#8f0f15;color:#fff}
+.notfaelle{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.notfaelle a{display:flex;align-items:center;justify-content:center;min-height:84px;padding:10px 14px;border:2px solid #b3141b;border-radius:10px;background:var(--flaeche);color:var(--tinte);font-size:20px;font-weight:650;text-align:center;text-decoration:none}.notfaelle a:hover{background:var(--warn-grund)}
+a.knopf{white-space:normal;text-align:center}
 .quellenzeile a{overflow-wrap:anywhere}
+summary.gross{padding:14px 0;color:var(--tinte);font-weight:700}

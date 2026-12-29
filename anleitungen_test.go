@@ -18,8 +18,8 @@ func TestAnleitungen(t *testing.T) {
 		jeSprache[x.Sprache]++
 	}
 	for s, m := range jeSprache {
-		if m != 20 || s != "de" && len(a.stichworte(s)) < 80 {
-			t.Fatalf("%s: 20 Anleitungen und Stichwörter erwartet, %d und %d gefunden", s, m, len(a.stichworte(s)))
+		if m != 23 || s != "de" && len(a.stichworte(s)) < 80 {
+			t.Fatalf("%s: 23 Anleitungen und Stichwörter erwartet, %d und %d gefunden", s, m, len(a.stichworte(s)))
 		}
 	}
 	bilder := map[string]bool{}
@@ -204,6 +204,32 @@ en|20-einwecken/4|How can I can beans?
 en|08-orientierung/2|How do I find north without a compass?
 en|30-solar/2|How do I connect a solar panel?
 en|04-gefahren/6|What to do with a grease fire?
+en|41-geburt-baby/4|How do I deliver a baby at home?
+en|41-geburt-baby/10|My baby is not drinking
+en|24-vorrat/5|How can I cook without electricity?
+en|42-medikamente-pflege/3|How do I keep insulin cool?
+en|42-medikamente-pflege/6|What if dialysis is cancelled?
+es|41-geburt-baby/4|¿Cómo ayudo en un parto en casa?
+es|24-vorrat/5|¿Cómo cocino sin electricidad?
+es|42-medikamente-pflege/10|¿Cómo subo una silla de ruedas por la escalera?
+fr|41-geburt-baby/4|Comment aider à un accouchement à la maison ?
+fr|24-vorrat/5|Comment cuisiner sans électricité ?
+fr|42-medikamente-pflege/3|Comment garder l'insuline au frais ?
+tr|41-geburt-baby/4|Evde doğum nasıl yapılır?
+tr|24-vorrat/5|Elektrik olmadan nasıl yemek pişiririm?
+tr|42-medikamente-pflege/3|İnsülin nasıl soğuk tutulur?
+uk|41-geburt-baby/4|Як прийняти пологи вдома?
+uk|24-vorrat/5|Як готувати без світла?
+uk|42-medikamente-pflege/3|Як тримати інсулін у холоді?
+ar|41-geburt-baby/4|كيف أساعد في الولادة في البيت؟
+ar|24-vorrat/5|كيف أطبخ بلا كهرباء؟
+ar|42-medikamente-pflege/3|كيف أبرد الأنسولين؟
+hi|41-geburt-baby/4|घर पर प्रसव में कैसे मदद करूँ?
+hi|24-vorrat/5|बिना बिजली खाना कैसे पकाऊँ?
+hi|42-medikamente-pflege/3|इंसुलिन ठंडा कैसे रखूँ?
+zh|41-geburt-baby/4|在家生孩子怎么办？
+zh|24-vorrat/5|停电了怎么做饭？
+zh|42-medikamente-pflege/3|胰岛素怎么保冷？
 en||What is the capital of France?
 en||How much is a train ticket to Jamaica?
 en||How does a car engine work?

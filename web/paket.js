@@ -6,7 +6,7 @@ import { h, seite, api, versuch, melde, groesse, status, reiter, fat32Hinweis, p
 const SPRACHEN = [["deu", "de", "Deutsch"], ["eng", "en", "Englisch"], ["fra", "fr", "Französisch"], ["spa", "es", "Spanisch"], ["ita", "it", "Italienisch"], ["por", "pt", "Portugiesisch"], ["nld", "nl", "Niederländisch"], ["pol", "pl", "Polnisch"], ["ukr", "uk", "Ukrainisch"], ["rus", "ru", "Russisch"], ["tur", "tr", "Türkisch"], ["ara", "ar", "Arabisch"], ["fas", "fa", "Persisch"]];
 const S = "gewählte Sprache", E = "eng";
 // [Kennung, Gruppe, Titel, Erklärung, Sprache, Name im Kiwix-Katalog (xx = Sprachkürzel), Variante] oder [Kennung, Gruppe, null, null, "extra"]
-const G = { wp: "Wikipedia", med: "Medizin", hilfe: "Erste Hilfe und Vorsorge", garten: "Garten, Tiere und Vorräte", technik: "Strom, Technik und Reparatur", mehr: "Weiteres Wissen", ki: "KI-Assistent" };
+const G = { wp: "Wikipedia", med: "Medizin", hilfe: "Erste Hilfe und Vorsorge", amtlich: "Vorsorge-Ratgeber des Bundes: Leichte Sprache, Gebärdensprache, andere Sprachen", garten: "Garten, Tiere und Vorräte", technik: "Strom, Technik und Reparatur", mehr: "Weiteres Wissen", ki: "KI-Assistent" };
 const POSTEN = [
   ["wp-mini", G.wp, "Wikipedia, nur Einleitungen", "Alle Artikel, jeweils der erste Abschnitt", S, "wikipedia_xx_all", "mini"],
   ["wp-top", G.wp, "Beste Artikel der Wikipedia", "Eine Auswahl, vollständig und mit Bildern", S, "wikipedia_xx_top", "maxi"],
@@ -19,6 +19,7 @@ const POSTEN = [
   ["dguv-anleitung", G.hilfe, null, null, "extra"],
   ["bbk-ratgeber", G.hilfe, null, null, "extra"],
   ["bbk-checkliste", G.hilfe, null, null, "extra"],
+  ...["leicht", "dgs", "en", "fr", "es", "tr", "uk", "ar", "ru", "pl"].map(k => ["bbk-ratgeber-" + k, G.amtlich, null, null, "extra"]),
   ["katastrophe", G.hilfe, "Post Disaster Resource Library", "Über 100 Handbücher zu Medizin, Wasser, Nahrung und Unterkunft, englisch", E, "zimgit-post-disaster_en", ""],
   ["ready", G.hilfe, "Ready.gov", "Katastrophenvorsorge der US-Behörde FEMA, englisch", E, "ready.gov_en_all", ""],
   ["draussen", G.hilfe, "The Great Outdoors", "Fragen und Antworten zu Wandern, Camping und Überleben draußen, englisch", E, "outdoors.stackexchange.com_en_all", ""],
@@ -54,26 +55,27 @@ let sprache = "deu";
 export async function paketAnsicht() {
   const ziel = h("div", {}, h("p", { class: "leise" }, "Katalog wird geladen …"));
   const s = seite(h("h1", {}, "Inhalte laden"), reiter("paket"), fat32Hinweis(), ziel);
-  let posten;
+  let posten, pakete;
   try {
     const [de, en, ex] = await Promise.all([api("katalog?sprache=" + sprache), api("katalog?sprache=eng"), api("extras")]);
     const kurz = SPRACHEN.find(s => s[0] === sprache)[1];
+    pakete = PAKETE.map(([gb, ids]) => [gb, [...ids, "bbk-ratgeber-" + kurz]]); // der Ratgeber in der gewählten Sprache, falls es ihn gibt
     posten = POSTEN.map(([id, gruppe, titel, text, art, name, variante]) => {
-      if (art === "extra") { const x = ex.find(x => x.id === id); return x && { id, gruppe, titel: x.titel, text: x.text, groesse: x.groesse, da: x.da, laden: () => api("extras/laden", { id }) }; }
+      if (art === "extra") { const x = ex.find(x => x.id === id); return x && { id, gruppe, titel: x.titel, text: x.text, groesse: x.groesse, etwa: x.etwa, da: x.da, laden: () => api("extras/laden", { id }) }; }
       const x = (art === S ? de : en).eintraege.find(e => e.name === name.replace("_xx_", `_${kurz}_`) && (!variante || e.variante === variante));
       return x && { id, gruppe, titel, text, groesse: x.groesse, da: x.da === "ja", laden: () => api("katalog/laden", { sprache: art === S ? sprache : E, id: x.id }) };
     }).filter(Boolean).filter(p => !(sprache === "eng" && p.id === "med-en"));
   } catch (e) { ziel.replaceChildren(h("div", { class: "hinweis" }, e.message), h("button", { onclick: paketAnsicht }, "Erneut versuchen")); return; }
   if (!s.isConnected) return;
-  const passend = PAKETE.filter(([gb]) => gb * 0.9e9 <= status.frei).pop() || PAKETE[0];
+  const passend = pakete.filter(([gb]) => gb * 0.9e9 <= status.frei).pop() || pakete[0];
   let wahl = new Set(passend[1]);
   const kaesten = new Map(), summe = h("p", { role: "status" }), los = h("button", { class: "haupt" }, "Auswahl laden");
-  const knoepfe = PAKETE.map(([gb, ids]) => h("button", { "aria-pressed": "false", onclick: () => { wahl = new Set(ids); male(); } }, `${gb}-GB-Stick`));
+  const knoepfe = pakete.map(([gb, ids]) => h("button", { "aria-pressed": "false", onclick: () => { wahl = new Set(ids); male(); } }, `${gb}-GB-Stick`));
   const da = ids => ids.filter(x => kaesten.has(x));
   const offen = () => posten.filter(p => wahl.has(p.id) && !p.da);
   const male = () => {
     for (const [id, k] of kaesten) k.checked = wahl.has(id);
-    PAKETE.forEach(([, ids], i) => knoepfe[i].setAttribute("aria-pressed", da(ids).length === da([...wahl]).length && da(ids).every(x => wahl.has(x))));
+    pakete.forEach(([, ids], i) => knoepfe[i].setAttribute("aria-pressed", da(ids).length === da([...wahl]).length && da(ids).every(x => wahl.has(x))));
     const n = offen().reduce((s, p) => s + p.groesse, 0);
     summe.textContent = n ? `Noch zu laden: ${groesse(n)}. Frei auf dem Stick: ${groesse(status.frei)}.${n > status.frei ? " Das passt nicht, wähle weniger aus." : ""}` : "Alles Ausgewählte ist auf dem Stick.";
     los.disabled = !n || n > status.frei;
@@ -96,7 +98,7 @@ export async function paketAnsicht() {
     ...gruppen.map(g => h("fieldset", {}, h("legend", {}, g), posten.filter(p => p.gruppe === g).map(p => {
       const k = h("input", { type: "checkbox", onchange: e => { e.target.checked ? wahl.add(p.id) : wahl.delete(p.id); male(); } });
       kaesten.set(p.id, k);
-      return h("label", { class: "posten" }, k, h("span", { class: "w" }, p.titel, h("small", {}, p.text)), h("span", { class: "leise zahl" }, p.da ? "Auf dem Stick" : groesse(p.groesse)));
+      return h("label", { class: "posten" }, k, h("span", { class: "w" }, p.titel, h("small", {}, p.text)), h("span", { class: "leise zahl" }, p.da ? "Auf dem Stick" : (p.etwa ? "etwa " : "") + groesse(p.groesse)));
     }))),
     h("p", { class: "leise klein" }, "WikiHow gibt es nicht zum Herunterladen: Kiwix hat die Archive Ende 2024 auf Bitte von WikiHow gelöscht. Hast du noch eine alte WikiHow-Datei (.zim), kopiere sie nach „Inhalte/Archive“. Das US Army Survival Manual und der FEMA-Leitfaden „Are You Ready?“ sind schon dabei, du findest sie unter „Dateien“."),
     h("div", { class: "fuss" }, summe, los));
@@ -106,8 +108,11 @@ export async function paketAnsicht() {
 export async function extrasListe(art) {
   const l = (await api("extras")).filter(x => x.art === art && !x.da);
   if (!l.length) return null;
-  return h("section", {}, h("h2", {}, art === "buch" ? "Handbücher zum Laden" : "Modell laden"), h("ul", { class: "liste" }, l.map(x => h("li", {}, h("div", { class: "w" }, h("strong", {}, x.titel), h("p", {}, x.text)),
-    h("span", { class: "zahl leise" }, groesse(x.groesse)), h("button", { onclick: versuch(async e => { const k = e.currentTarget; k.disabled = true; try { await api("extras/laden", { id: x.id }); pruefeAuftraege(); } catch (f) { k.disabled = false; throw f; } }) }, "Laden")))));
+  const liste = l => h("ul", { class: "liste" }, l.map(x => h("li", {}, h("div", { class: "w" }, h("strong", {}, x.titel), h("p", {}, x.text)),
+    h("span", { class: "zahl leise" }, (x.etwa ? "etwa " : "") + groesse(x.groesse)), h("button", { onclick: versuch(async e => { const k = e.currentTarget; k.disabled = true; try { await api("extras/laden", { id: x.id }); pruefeAuftraege(); } catch (f) { k.disabled = false; throw f; } }) }, "Laden"))));
+  const amtlich = l.filter(x => x.id.startsWith("bbk-ratgeber-")), rest = l.filter(x => !amtlich.includes(x));
+  return h("section", {}, h("h2", {}, art === "buch" ? "Handbücher zum Laden" : "Modell laden"), rest.length > 0 && liste(rest),
+    amtlich.length > 0 && h("details", {}, h("summary", { class: "gross" }, "Leichte Sprache, Gebärdensprache und andere Sprachen"), liste(amtlich)));
 }
 
 // Einmal im Jahr angesteckt, ein Klick: vergleicht alles auf dem Stick mit dem Angebot im Internet.

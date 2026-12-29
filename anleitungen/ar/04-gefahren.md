@@ -90,6 +90,17 @@
 
 الدعم النفسي بالهاتف في ألمانيا ليلًا ونهارًا مجانًا: 0800 1110111 أو 0800 1110222 أو 116 123.
 
+## إذا لم تعد ترغب في الحياة
+من الجيد أنك تقول ذلك. لست مضطرًا إلى اجتياز هذا وحدك. ابدأ بمكالمة واحدة فقط.
+- **تحدّث مع أحد، ليلًا ونهارًا، مجانًا ودون ذكر اسمك:** في ألمانيا 0800 1110111 أو 0800 1110222 أو 116 123، وللأطفال والشباب 116 111. خط الدعم الإسلامي في ألمانيا: 030 443509821.
+- **إذا كنت معرضًا لإيذاء نفسك الآن، أو جرحت نفسك أو ابتلعت شيئًا:** اتصل بالرقم 112 أو برقم الطوارئ في بلدك، أو اذهب إلى أقرب قسم طوارئ.
+- **لا تبقَ وحدك.** اذهب إلى شخص تثق به أو اطلب منه أن يأتي. قلها بوضوح: «أفكر في إنهاء حياتي».
+- **إذا لم يعمل أي هاتف:** اذهب إلى الجيران أو الإطفاء أو الشرطة أو المستشفى.
+- **ابتعد** عن كل ما يمكن أن تؤذي به نفسك. أعطه لشخص آخر أو اذهب إلى مكان آخر.
+- **لا كحول ولا مخدرات.** فكّر الآن في الساعات القادمة فقط، لا في كل ما سيأتي بعدها.
+
+**إذا كان الأمر يخص شخصًا آخر:** اسأله بهدوء ومباشرة: «هل تفكر في إنهاء حياتك؟». هذا السؤال لا يزرع الفكرة في رأس أحد. استمع دون أن تحكم عليه. لا تترك الشخص وحده، وأبعد الأشياء الخطرة، واطلبا المساعدة معًا. عند الخطر المباشر اتصل بالرقم 112.
+
 ## المصادر
 يستند إلى الدليل الألماني وإلى هذه الوثائق العامة (معظمها بالألمانية).
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - بلا مصدر عام، يُرجى التحقق بنفسك: الخيمة فوق السرير، الاغتسال بماء قليل، الطرق ثلاث مرات

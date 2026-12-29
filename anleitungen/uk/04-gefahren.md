@@ -90,6 +90,17 @@
 
 Телефон довіри в Німеччині, вдень і вночі, безкоштовно: 0800 1110111, 0800 1110222 або 116 123.
 
+## Якщо ви більше не хочете жити
+Добре, що ви про це говорите. Ви не мусите проходити через це наодинці. Почніть з одного дзвінка.
+- **Поговорити з кимось, удень і вночі, безкоштовно й анонімно:** у Німеччині 0800 1110111, 0800 1110222 або 116 123, для дітей і підлітків 116 111. В Україні цілодобово: 7333.
+- **Якщо є небезпека, що ви зараз собі зашкодите, або ви вже поранили себе чи щось проковтнули:** телефонуйте 112 або йдіть до найближчого відділення невідкладної допомоги.
+- **Не залишайтеся на самоті.** Підіть до людини, якій довіряєте, або попросіть її прийти. Скажіть прямо: «Я думаю про те, щоб покінчити з життям».
+- **Якщо жоден телефон не працює:** ідіть до сусідів, пожежників, поліції або до лікарні.
+- **Тримайтеся подалі** від усього, чим можете собі зашкодити. Віддайте це комусь або перейдіть в інше місце.
+- **Жодного алкоголю чи наркотиків.** Думайте зараз лише про найближчі години, а не про все, що буде потім.
+
+**Якщо йдеться про когось іншого:** Запитайте спокійно й прямо: «Ти думаєш про те, щоб покінчити з життям?» Це запитання нікого не наштовхне на таку думку. Слухайте без осуду. Не залишайте людину саму, приберіть небезпечні речі й разом шукайте допомоги. За безпосередньої небезпеки телефонуйте 112.
+
 ## Джерела
 За німецьким посібником і цими публічними документами (здебільшого німецькою).
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Без публічного джерела, перевірте самі: намет над ліжком, миття малою кількістю води, стукіт по три рази

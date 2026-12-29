@@ -134,3 +134,35 @@
 60-tiere/6 rabbit
 60-tiere/7 goat
 60-tiere/9 hay
+24-vorrat/1 food supply|food supplies|stock of food|food stock|stockpile food|how much food|food storage
+24-vorrat/2 food to buy|food+buy+emergency
+24-vorrat/3 store flour|store rice|best before date|expired food|bulging can|bulging tin
+24-vorrat/4 fridge+power|fridge+electricity|freezer+power|freezer+electricity|freezer+thawed|refrigerator+power
+24-vorrat/5 cook without power|cook without electricity|cooking without power|cooking without electricity|cook+power+out|cook+power cut
+24-vorrat/6 save fuel|save gas
+24-vorrat/7 without cooking|cold meals|no cook
+41-geburt-baby/1 pregnan*+bleed*|pregnan*+pain|pregnan*+headache|pregnan*+fever|pregnan*+swollen|baby+not moving+belly|unwanted pregnancy
+41-geburt-baby/2 home birth|prepare+birth
+41-geburt-baby/3 contractions|water broke|waters broke|in labour|in labor
+41-geburt-baby/4 give birth|giving birth|birth at home|deliver a baby|delivering a baby|childbirth|baby is coming|help with a birth
+41-geburt-baby/5 cord comes first|feet first|breech|shoulder+stuck
+41-geburt-baby/6 newborn+breath*|newborn|just been born
+41-geburt-baby/7 umbilical cord|cut the cord
+41-geburt-baby/8 placenta|afterbirth|after birth+bleed*|after giving birth+bleed*
+41-geburt-baby/9 postpartum|after birth+sad
+41-geburt-baby/10 baby+not drinking|baby+won t drink|baby+doesn t drink|baby+fever|baby+yellow|baby+vomit*|baby+sick
+41-geburt-baby/11 breastfeed*|breast milk
+41-geburt-baby/12 baby formula|baby bottle|formula milk
+41-geburt-baby/13 baby+crying|baby+cries|baby+sleep|baby+warm|nappies|diaper
+42-medikamente-pflege/1 medicine plan|care at home
+42-medikamente-pflege/2 medicine+run out|medicine+ran out|medicine+running out|medication+run out|medication+ran out|medication+running out|no more pills|stop taking+pills|stop taking+medic*|no insulin
+42-medikamente-pflege/3 insulin
+42-medikamente-pflege/4 diabet*|low blood sugar|high blood sugar|hypoglyc*|blood sugar
+42-medikamente-pflege/5 oxygen concentrator|oxygen machine|oxygen bottle|oxygen+power|ventilator
+42-medikamente-pflege/6 dialysis
+42-medikamente-pflege/7 bedsore|bed sore|pressure sore|pressure ulcer|bedridden
+42-medikamente-pflege/8 feeding tube|tube feeding
+42-medikamente-pflege/9 dementia|alzheimer
+42-medikamente-pflege/10 wheelchair
+42-medikamente-pflege/11 deaf|blind person|blind people|hard of hearing|autis*
+04-gefahren/13 suicid*|kill+myself|kill+himself|kill+herself|kill+themselves|end my life|ending my life|end it all|take my own life|want to die|wants to die|wanna die|don't want to live|dont want to live|do not want to live|not want to be here anymore|no reason to live|better off dead|hurt myself|harm myself|self harm|wish i was dead|wish i were dead|tired of living|cannot go on|can't go on

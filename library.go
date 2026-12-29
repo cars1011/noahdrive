@@ -347,6 +347,8 @@ func (a *App) contentHandler() http.Handler {
 		switch strings.ToLower(path.Ext(r.URL.Path)) {
 		case ".md", ".txt", ".csv", ".log":
 			w.Header().Set("Content-Type", "text/plain; charset=utf-8")
+		case ".mp4": // nicht jedes System kennt die Endung
+			w.Header().Set("Content-Type", "video/mp4")
 		}
 		files.ServeHTTP(w, r)
 	})))

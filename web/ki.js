@@ -3,6 +3,7 @@
 import { haftungLink } from "./haftung.js";
 import { gemerkteSprache } from "./sprachen.js";
 import { kiTexte, setze } from "./kitexte.js";
+import { notruf } from "./notfall.js";
 import { h, seite, api, versuch, status, groesse, pfadTeile, inhalt, leseLink, pruefeAuftraege } from "./app.js";
 import { markdown } from "./anleitungen.js";
 import { extrasListe } from "./paket.js";
@@ -185,15 +186,15 @@ async function warteAufHandbuecher(a, frage) {
     const d = await api(`stellen?sprache=${gemerkteSprache()}&frage=` + encodeURIComponent(frage)).catch(() => null);
     if (!d) continue;
     if (d.stellen.length) delete a.weiter;
-    Object.assign(a, { stellen: d.stellen, liest: d.liest }); aktuell?.();
+    Object.assign(a, { stellen: d.stellen, notruf: d.notruf, liest: d.liest }); aktuell?.();
   }
   a.liest = false; aktuell?.();
 }
 
 // Der Wortlaut einer Quelle als Antwort. PDF-Seiten benutzen Pfeile als Aufzählung.
-const direkt = (m, t) => [m.liest && h("p", { class: "leise denkt" }, t.einlesen),
+const direkt = (m, t) => [m.notruf && notruf(m.sprache), m.liest && h("p", { class: "leise denkt" }, t.einlesen),
   !m.stellen.length && !m.liest && h("p", { class: "hinweis" }, t.keine),
-  m.stellen.length > 0 && h("p", { class: "leise klein" }, m.ernst ? t.ernst : t.dazu),
+  m.stellen.length > 0 && !(m.stellen[0].pfad === "04-gefahren" && m.stellen[0].seite === 13) && h("p", { class: "leise klein" }, m.ernst ? t.ernst : t.dazu),
   m.stellen.map(q => h("section", { class: "stelle anleitung", dir: "auto" }, h("h2", {}, h("a", ziel(q), q.titel + stelle(q, t))), markdown(q.text.replace(/\s*→\s*/g, "\n- ")).aus, h("p", { class: "leise klein" }, t.quelle, q.werk))),
   m.weiter && !m.liest && h("button", { onclick: m.weiter }, t.kiFragen)];
 
@@ -201,9 +202,8 @@ export async function kiAnsicht() {
   modelle = (await api("bibliothek")).modelle;
   // Über die Adresse eines Containers im Netz verweigert der Browser das Rechnen, auch nach der Anmeldung.
   const fern = !status.lokal || status.container && !window.isSecureContext, meine = gemerkteSprache(), o = kiTexte(meine);
-  if (!modelle.length) return void seite(h("h1", {}, o.titel), haftungLink(meine),
-    h("p", {}, o.intro),
-    h("p", {}, o.modellFehlt), !status.lokal ? h("p", {}, o.modellFern) : await extrasListe("modell"));
+  // Ohne Modell zeigt der Assistent trotzdem die passenden Stellen aus Ratgebern und Handbüchern.
+  const ohne = !modelle.length;
   const strom = h("div", { class: "gespraech", "aria-live": "polite" });
   const feld = h("textarea", { rows: 2, placeholder: o.platz, "aria-label": o.frage, dir: "auto" });
   const nach = h("input", { type: "checkbox", checked: merk.get("noah-nachschlagen") !== "0", onchange: e => merk.set("noah-nachschlagen", e.target.checked ? "1" : "0") });
@@ -220,7 +220,7 @@ export async function kiAnsicht() {
       // Kleine Modelle lassen beim Zusammenfassen Wichtiges weg. Der Wortlaut steht deshalb immer dabei.
       m.text && !m.stand && m.quellen.some(q => q.wortlaut) && h("details", { class: "wortlaut", open: true }, h("summary", {}, t.wortlaut),
         m.quellen.map((q, i) => q.wortlaut && h("blockquote", {}, h("a", { class: "klein", ...ziel(q) }, `${i + 1}. ${q.titel}${stelle(q, t)}`), h("p", { dir: "auto" }, q.wortlaut))))); })
-      : [h("p", { class: "leise" }, fern ? o.startFern : o.startLokal)]));
+      : [h("p", { class: "leise" }, ohne ? o.ohneModell : fern ? o.startFern : o.startLokal)]));
     los.textContent = rechnet ? o.anhalten : o.fragen; wechsel.disabled = gpu.disabled = !!rechnet || laedt; if (!gpuMoeglich()) gpu.disabled = true;
     eltern.scrollTop = oben; // Wer liest, soll nicht verschoben werden
   };
@@ -242,19 +242,21 @@ export async function kiAnsicht() {
     const d = await api(`stellen?sprache=${meine}${nach.checked ? "" : "&nur=sprache"}&frage=` + encodeURIComponent(f)).catch(() => null);
     a.sprache = d?.sprache || meine;
     if (d?.ernst || d?.stellen?.length) {
-      Object.assign(a, { stand: "", stellen: d.stellen, ernst: d.ernst, liest: d.liest });
+      Object.assign(a, { stand: "", stellen: d.stellen, ernst: d.ernst, notruf: d.notruf, liest: d.liest });
       if (d.liest) warteAufHandbuecher(a, f);
-      if (!d.ernst || !d.stellen.length) a.weiter = () => { delete a.weiter; frageModus(a, f, fruehere, vorher); };
+      if (!ohne && (!d.ernst || !d.stellen.length)) a.weiter = () => { delete a.weiter; frageModus(a, f, fruehere, vorher); };
       aktuell?.();
-    } else frageModus(a, f, fruehere, vorher);
+    } else if (ohne) { Object.assign(a, { stand: "", stellen: [] }); aktuell?.(); }
+    else frageModus(a, f, fruehere, vorher);
   };
   aktuell = male;
   los.addEventListener("click", senden);
   feld.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!rechnet) senden(); } });
-  seite(h("h1", {}, o.titel), haftungLink(meine), abgestuerzt && h("div", { class: "hinweis" }, o.absturz), status.container && fern && !status.assistent && containerKi(), strom,
+  seite(h("h1", {}, o.titel), haftungLink(meine), abgestuerzt && h("div", { class: "hinweis" }, o.absturz), status.container && fern && !ohne && !status.assistent && containerKi(), strom,
     h("div", { class: "fuss eingabe" }, h("div", { class: "zeile" }, feld, los),
-      h("details", { class: "klein" }, h("summary", {}, o.einstellungen), h("div", { class: "zeile" }, h("label", {}, nach, " " + o.nach), !fern && h("label", {}, gpu, " " + o.gpu), !fern && h("label", {}, o.modell + " ", wechsel), h("button", { class: "still", onclick: () => { if (!rechnet) { verlauf.length = 0; male(); } } }, o.loeschen))),
-      h("p", { class: "leise klein" }, o.warnung)));
+      h("details", { class: "klein" }, h("summary", {}, o.einstellungen), h("div", { class: "zeile" }, h("label", {}, nach, " " + o.nach), !ohne && !fern && h("label", {}, gpu, " " + o.gpu), !ohne && !fern && h("label", {}, o.modell + " ", wechsel), h("button", { class: "still", onclick: () => { if (!rechnet) { verlauf.length = 0; male(); } } }, o.loeschen))),
+      h("p", { class: "leise klein" }, o.warnung)),
+    ohne && [h("h2", {}, o.freiTitel), h("p", {}, o.modellFehlt), status.lokal ? await extrasListe("modell") : h("p", {}, o.modellFern)]);
   male();
 }
 let aktuell = null;

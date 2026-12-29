@@ -90,6 +90,17 @@ Krizde korku normaldir. Bir şey yapmak iyi gelir: belli saatler, herkese küç�
 
 Almanya'da telefonla ruhsal destek, gece gündüz ücretsiz: 0800 1110111, 0800 1110222 veya 116 123.
 
+## Artık yaşamak istemiyorsan
+Bunu söylemen iyi. Bunu tek başına atlatmak zorunda değilsin. Tek bir telefonla başla.
+- **Biriyle konuş, gece gündüz, ücretsiz ve isimsiz:** Almanya'da 0800 1110111, 0800 1110222 veya 116 123, çocuklar ve gençler için 116 111. Müslüman destek hattı (Almanya): 030 443509821.
+- **Şu anda kendine zarar verme tehlikesi varsa, kendini yaraladıysan ya da bir şey yuttuysan:** 112'yi ara veya en yakın acil servise git.
+- **Yalnız kalma.** Güvendiğin birine git ya da gelmesini iste. Açıkça söyle: “Hayatıma son vermeyi düşünüyorum.”
+- **Hiçbir telefon çalışmıyorsa:** komşulara, itfaiyeye, polise veya hastaneye git.
+- **Kendine zarar verebileceğin her şeyden uzak dur.** Onları birine ver ya da başka bir yere git.
+- **Alkol ve uyuşturucu alma.** Şimdi yalnızca önündeki birkaç saati düşün, sonrasını değil.
+
+**Söz konusu olan başka biriyse:** Sakince ve doğrudan sor: “Hayatına son vermeyi mi düşünüyorsun?” Bu soru kimsenin aklına bu fikri sokmaz. Yargılamadan dinle. Kişiyi yalnız bırakma, tehlikeli şeyleri uzaklaştır ve birlikte yardım arayın. Hemen tehlike varsa 112'yi ara.
+
 ## Kaynaklar
 Almanca rehbere ve herkese açık şu belgelere (çoğu Almanca) dayanır.
 - [BBK: Vorsorgen für Krisen und Katastrophen, Ausgabe 11/2025](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile)
@@ -100,4 +111,15 @@ Almanca rehbere ve herkese açık şu belgelere (çoğu Almanca) dayanır.
 - [Oregon State University: Sanitation](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management)
 - [National Park Service: Human Waste](https://www.nps.gov/gaar/planyourvisit/human-waste.htm)
 - [CDC: About Handwashing](https://www.cdc.gov/Clean-Hands/About/)
+- [Bundesregierung: Hilfs- und Krisentelefone](https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-2009712)
+- [Land Berlin: Nothilfenummern](https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/psychosoziale-nothilfenummern-in-berlin-927035.php)
+- [TelefonSeelsorge: Suizidgefährdeten helfen](https://telefonseelsorge.de/wp-content/uploads/2024/06/Suizidgefaehrdeten_helfen.pdf)
+- [Gesundheitsportal Österreich: Suizidprävention](https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten)
+- [NIMH: 5 Action Steps](https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide)
+- [NHS: Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+- [Spanien 024](https://www.sanidad.gob.es/linea024/home.htm)
+- [Frankreich 3114](https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide)
+- [Ukraine 7333](https://loda.gov.ua/news/59915)
+- [Indien 14416](https://pib.gov.in/PressReleasePage.aspx?PRID=2022057)
+- [China 12356](https://www.news.cn/politics/20250508/b45e439c15bb4732858ad5c7640e9ba9/c.html)
 - Açık kaynağı yok, lütfen kendin kontrol et: yatağın üstüne çadır, az suyla yıkanma, üçer kez vurma
